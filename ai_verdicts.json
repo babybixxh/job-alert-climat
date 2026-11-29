@@ -1,46 +1,4 @@
 {
-  "chargé de mission attractivité, prospective métiers et développement des talents f/h|la gazette des communes": {
-    "keep": false,
-    "reason": "Chargé de mission attractivité (poste RH/stratégie territoriale)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable de service - citoyenneté, politique de la ville, développement local h/f|la gazette des communes": {
-    "keep": false,
-    "reason": "Responsable de service développement local (poste administratif)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chef de projet fabriques d'avenir (f/h)|la gazette des communes": {
-    "keep": false,
-    "reason": "Chef de Projet Fabriques d'avenir (poste administratif)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "gestionnaire paie h/f|drhg-direction paie": {
-    "keep": false,
-    "reason": "Gestionnaire paie (poste RH/finance)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable développement foncier | marseille | f/h|nacarat": {
-    "keep": false,
-    "reason": "Responsable Développement Foncier (Nacarat) : hors climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "moniteur marché h/f|coopérative biocoop": {
-    "keep": false,
-    "reason": "Moniteur marché (Biocoop) : hors climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "chef.fe de projet efficience vie série packaging h/f|groupe l'occitane": {
     "keep": false,
     "reason": "Chef.fe de projet efficience vie série Packaging (L'Occitane) : RSE générique",
@@ -20995,6 +20953,48 @@
   "senior sre / infrastructure engineer (m/f/d)|simscale gmbh": {
     "keep": false,
     "reason": "SRE/infrastructure, dev logiciel pur",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "contrôleur de gestion environnement h/f|ortec group": {
+    "keep": false,
+    "reason": "Contrôleur de gestion : poste finance/contrôle de gestion, même avec 'environnement' dans l'intitulé (ressemble à du pilotage financier, pas conseil/stratégie climat)",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projets risques esg senior h/f|bpce sa": {
+    "keep": true,
+    "reason": "Chef de projets risques ESG senior chez BPCE à Paris : risque climatique/ESG potentiellement pertinent (climate risk, scenario analysis), mais description incomplète et angle risque bancaire/compliance possible ; à vérifier",
+    "borderline": true,
+    "score": 50,
+    "v": 10
+  },
+  "archiviste f/h|banque de france": {
+    "keep": false,
+    "reason": "Archiviste CDD : aucun lien avec le climat ni la durabilité",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior counsel, emea employment|veeamsoftware": {
+    "keep": false,
+    "reason": "Poste juridique (Senior Counsel) dans un éditeur logiciel : aucun lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "clinical research associate ii/ senior clinical research associate|precisionmedicinegroup": {
+    "keep": false,
+    "reason": "Clinical Research Associate : domaine clinique/santé, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior clinical research associate|precisionmedicinegroup": {
+    "keep": false,
+    "reason": "Senior Clinical Research Associate : domaine clinique/santé, hors profil",
     "borderline": false,
     "score": 0,
     "v": 10
