@@ -1,179 +1,4 @@
 {
-  "chef.fe de projet efficience vie série packaging h/f|groupe l'occitane": {
-    "keep": false,
-    "reason": "Chef.fe de projet efficience vie série Packaging (L'Occitane) : RSE générique",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable de pôle maître d'oeuvre en hydraulique urbaine h/f|suez": {
-    "keep": false,
-    "reason": "Hydraulique urbaine hors climat/stratégie, pas de lien avec le profil",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "professeur eps f/h|cmar paca": {
-    "keep": false,
-    "reason": "Poste d'enseignant EPS, hors domaine",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable matériel etablissement - génie civil - cdi f/h|eiffage route": {
-    "keep": false,
-    "reason": "Responsable matériel génie civil, hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur études - chaudières & équipements sous pression h/f|iota group": {
-    "keep": false,
-    "reason": "Ingénieur études chaudières, hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "mécanicien (f/h)|eiffage route": {
-    "keep": false,
-    "reason": "Mécanicien, poste terrain/junior, hors profil",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur conduite d'opérations de bâtiments (h/f) - département des alpes-maritimes|fonction publique territoriale": {
-    "keep": false,
-    "reason": "Conduite d'opérations bâtiments, hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "employé d'immeubles - f/h|icf habitat": {
-    "keep": false,
-    "reason": "Employé d'immeubles, hors domaine",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé(e) de mission - fabrique des politiques et valorisation|sciences po": {
-    "keep": false,
-    "reason": "Chargé de mission politiques publiques hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "csr project manager|avril": {
-    "keep": false,
-    "reason": "CSR Project Manager (RSE générique), rejeté en amont",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business developper organisme de formation - spécialisé énergies h/f|enov": {
-    "keep": false,
-    "reason": "Business Developer énergies, commercial pur, hors profil",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "manager be génie mécanique|solve recrutement": {
-    "keep": false,
-    "reason": "Manager BE génie mécanique, hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "coordinateur technique nsss f/h|edf": {
-    "keep": false,
-    "reason": "Coordinateur technique NSSS, hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "délégué(e) aux affaires techniques & développement durable (h/f)|turnpoint executive search | supply chain, logistics & transport - and the technologies driving them": {
-    "keep": true,
-    "reason": "Délégué·e aux Affaires Techniques & Développement Durable : titre générique mais mention supply chain/logistique (secteur cible pour scope 3). À Paris, donc sélectif : pas de preuve claire de dimension climat stratégique (risque RSE générique)",
-    "borderline": true,
-    "score": 50,
-    "v": 10
-  },
-  "responsable partenariats énergies renouvelables (h/f)|hello watt": {
-    "keep": false,
-    "reason": "Responsable partenariats énergies renouvelables : poste opérationnel/stratégie énergie, pas spécifiquement climat/carbone ou conseil stratégique climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable energy management system (ems) h/f|groupe idec enr": {
-    "keep": false,
-    "reason": "Poste trop opérationnel (Energy Management System) sans dimension conseil/stratégie climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé(e) d'exploitation et supervision (h/f)|enoe care": {
-    "keep": false,
-    "reason": "Chargé(e) d'exploitation et supervision : poste opérationnel terrain, maintenance photovoltaïque.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chef(fe) de projet en maîtrise d'oeuvre hydraulique fluviale|l'usine nouvelle": {
-    "keep": false,
-    "reason": "Chef(fe) de projet en Maîtrise d'oeuvre Hydraulique Fluviale : poste technique/terrain, hors conseil climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "inspecteur qualité pièces élémentaires f/h|daher": {
-    "keep": false,
-    "reason": "Inspecteur qualité Pièces élémentaires : poste technique industriel, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "cheffe - chef de projet commercial h/f|engie": {
-    "keep": false,
-    "reason": "Cheffe - Chef de Projet Commercial : poste commercial pur, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "technico commercial|heidelberg materials france": {
-    "keep": false,
-    "reason": "TECHNICO COMMERCIAL : poste commercial pur, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé de relations médias débutant h/f|totalenergies": {
-    "keep": false,
-    "reason": "Chargé de Relations Médias : poste communication, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "contrat doctoral – décarboner l’industrie par la finance|emerging scholars council": {
-    "keep": false,
-    "reason": "Contrat doctoral : doctorat requis, niveau trop élevé et hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable du développement f/h|eureka education": {
-    "keep": false,
-    "reason": "Responsable du développement = rôle commercial/générique.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable de mission - transformation des organisations et rh (h/f)|semaphores": {
-    "keep": false,
-    "reason": "Responsable de mission - Transformation des organisations et RH = pas climat/carbone.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "chef du service transition energétique f/h|la gazette des communes": {
     "keep": false,
     "reason": "Chef du Service Transition Energétique = poste administratif en collectivité (pas conseil/stratégie climat senior).",
@@ -20995,6 +20820,181 @@
   "senior clinical research associate|precisionmedicinegroup": {
     "keep": false,
     "reason": "Senior Clinical Research Associate : domaine clinique/santé, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "stagiaire environnement f/h|razel-bec | fayat group": {
+    "keep": false,
+    "reason": "Stage, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé.e de projets immobilier durable f/h|esset property management": {
+    "keep": false,
+    "reason": "Immobilier durable à Courbevoie (Paris/IDF) : gestion de projets immobiliers, pas conseil/stratégie climat ni décarbonation interne",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "energy-water manager airbus helicopters marignane h/f|airbus helicopters": {
+    "keep": true,
+    "reason": "Energy-Water Manager chez Airbus Helicopters à Marignane (PACA) : poste énergie/environnement en entreprise, niveau manager, dimension climat/décarbonation plausible mais pas certaine",
+    "borderline": true,
+    "score": 55,
+    "v": 10
+  },
+  "energy data analyst h/f|gazelenergie": {
+    "keep": false,
+    "reason": "Energy Data Analyst chez un énergéticien à Courbevoie : data énergie/trading, pas de dimension climat explicite ; Paris hors conseil climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projet réseaux de chaleur et energies renouvelables|n/a": {
+    "keep": true,
+    "reason": "Chef de projet réseaux de chaleur et ENR à Aix-en-Provence (PACA) : transition énergétique, mais plutôt ingénierie projet ; société d'ingénierie/recrutement",
+    "borderline": true,
+    "score": 45,
+    "v": 10
+  },
+  "senior sustainability consultant|fm": {
+    "keep": true,
+    "reason": "Senior Sustainability Consultant à Paris : conseil durabilité niveau senior, dimension climat à confirmer (risque de RSE générique)",
+    "borderline": true,
+    "score": 58,
+    "v": 10
+  },
+  "chef.fe de projet \"data biomasse energie industrie\" f/h|ademe": {
+    "keep": true,
+    "reason": "ADEME, chef de projet data biomasse énergie industrie : agence publique, analyse de données énergie/climat, à fort potentiel quantitatif ; localisation France à vérifier",
+    "borderline": false,
+    "score": 68,
+    "v": 10
+  },
+  "chargé de recouvrement - cdd h/f|deepki": {
+    "keep": false,
+    "reason": "Chargé de recouvrement : finance/comptabilité, hors cible",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "marketing manager, france & belgium - paris|marsh mclennan": {
+    "keep": false,
+    "reason": "Marketing : rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "technico-commercial(e) tpe-pme international h/f|marsh mclennan": {
+    "keep": false,
+    "reason": "Technico-commercial : commercial pur",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé de comptes production senior – aerospace – cdi h/f|wtw": {
+    "keep": false,
+    "reason": "Chargé de comptes assurance aérospatiale : commercial/courtage, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "gestionnaire technique h/f|icf habitat": {
+    "keep": false,
+    "reason": "Gestionnaire technique logement : poste technique/maintenance, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "customer care agent h/f|roquette": {
+    "keep": false,
+    "reason": "Customer Care Agent : support, hors cible",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "electromecanicien h/f|savencia": {
+    "keep": false,
+    "reason": "Électromécanicien : technicien maintenance, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "stagiaire sécurité environnement h/f|groupe savencia": {
+    "keep": false,
+    "reason": "Stage, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable contrôle de gestion h/f/x - cdi|sodiaal": {
+    "keep": false,
+    "reason": "Contrôle de gestion : finance, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé-e des archives électroniques|cerema": {
+    "keep": false,
+    "reason": "Archives électroniques : administratif, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "werkstudent e-commerce operations & digital projects (m/w/d) 100 % homeoffice, flexible arbeitszeit|nutrition-plus gmbh": {
+    "keep": false,
+    "reason": "Werkstudent e-commerce : étudiant, hors cible",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior paid social manager|spread group": {
+    "keep": false,
+    "reason": "Paid social : marketing, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "native advertising manager (gn)|everlife gmbh (november)": {
+    "keep": false,
+    "reason": "Native advertising : marketing, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "account manager performance marketing (m/w/d)|spctr. gmbh": {
+    "keep": false,
+    "reason": "Account Manager performance marketing à Berlin, commercial/marketing sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "technical product owner matrix (m/f/d)|famedly gmbh": {
+    "keep": false,
+    "reason": "Technical Product Owner healthtech à Berlin, aucun lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "managing consultant cyber security (m/w/d)|bits&birds gmbh": {
+    "keep": false,
+    "reason": "Managing Consultant cybersécurité à Hambourg, hors climat et hors zone",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "économiste/analyste des politiques - politique numérique - services et infrastructures de connectivité|oecd": {
+    "keep": false,
+    "reason": "Économiste/analyste politique numérique (connectivité) à l'OCDE, sans dimension climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "economist/policy analyst – digital policy - connectivity services and infrastructures|oecd": {
+    "keep": false,
+    "reason": "Economist/Policy Analyst en politique numérique (connectivité) à l'OCDE, sans dimension climat",
     "borderline": false,
     "score": 0,
     "v": 10
