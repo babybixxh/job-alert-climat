@@ -1,193 +1,4 @@
 {
-  "leader, division gouvernance publique & performance|oecd": {
-    "keep": false,
-    "reason": "Poste de gouvernance publique pure (OECD) sans lien climat/durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chef de division – indicateurs et performances en matière de gouvernance|oecd": {
-    "keep": false,
-    "reason": "Poste de gouvernance publique pure (OECD) sans lien climat/durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "compte-clé foodservice (h/f)|groupe bel": {
-    "keep": false,
-    "reason": "Poste commercial pur (compte-clé) sans lien climat/durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "electromécanicien mécanicien h/f|bonduelle": {
-    "keep": false,
-    "reason": "Poste technique (électromécanicien) sans lien avec le climat ou la stratégie.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "conducteur machines h/f|bonduelle": {
-    "keep": false,
-    "reason": "Poste terrain/technique (conducteur machines) sans lien climat/durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chef de secteur brest f/h|savencia produits laitiers france": {
-    "keep": false,
-    "reason": "Poste terrain commercial (chef de secteur) sans lien climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chef de secteur compiegne (h/f)|groupe savencia": {
-    "keep": false,
-    "reason": "Poste terrain commercial (chef de secteur) sans lien climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "assist. trader oleagineux h/f|soufflet negoce by invivo": {
-    "keep": false,
-    "reason": "Assistant trader, finance/négoce, sans lien climat",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "technico-commercial services en productions végétales (f/h)|terrena": {
-    "keep": false,
-    "reason": "Poste commercial terrain (technico-commercial) sans lien climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "vendeur conseil f/h|terrena": {
-    "keep": false,
-    "reason": "Poste commercial (vendeur conseil) sans lien climat/décarbonation.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "key account manager (responsable grands comptes) f/h|purecontrol": {
-    "keep": false,
-    "reason": "Poste commercial pur (key account manager) sans lien climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "senior implementation manager (hospital) (m/w/d)|recare deutschland gmbh": {
-    "keep": false,
-    "reason": "Poste santé-tech sans lien climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "nebenberuflicher job als assistenz im finanzbereich (m/w/d)|finanzexperte vor ort": {
-    "keep": false,
-    "reason": "Poste financier sans lien climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "senior qa manager - fully remote|softgames": {
-    "keep": false,
-    "reason": "Poste QA technique sans lien climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "produktmanager (m/w/d) in hamburg oder remote|demv systems gmbh": {
-    "keep": false,
-    "reason": "Product manager pour courtiers en assurance à Hambourg : sans lien climat, en allemand",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "senior business analyst (credit technology)|icap energy as": {
-    "keep": false,
-    "reason": "hors sujet (finance/brokerage énergétique)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "staff applied scientist (distribution center)|afresh technologies": {
-    "keep": false,
-    "reason": "hors sujet (IA alimentaire, pas climat)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "senior applied scientist (store solutions)|afresh technologies": {
-    "keep": false,
-    "reason": "hors sujet (IA alimentaire, pas climat)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur essais référent vibrations et climatiques f/h|randstad professional": {
-    "keep": false,
-    "reason": "hors sujet (essais techniques, pas stratégie climat)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur essais référent vibrations et climatiques f/h|hellowork": {
-    "keep": false,
-    "reason": "Poste technique (Chargé d'Affaires Plomberie CVC) sans dimension climat/stratégie. Rejeté car hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "manager bu conseil & formation sûreté f/h|groupe cnpp": {
-    "keep": false,
-    "reason": "Poste technique (Responsable d'agence CVC) sans dimension conseil/stratégie climat. Rejeté car hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "consultant logistique – mission f/h|matches - search & transition": {
-    "keep": false,
-    "reason": "Consultant logistique (audit flux), hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "gb energies - ingenieur be génie climatique f/h|g.b.": {
-    "keep": false,
-    "reason": "Poste technique (Ingénieur BE Génie Climatique) sans dimension conseil/stratégie climat. Rejeté car hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "analyste security operation center f/h|ethicity - becitizen - eveio": {
-    "keep": false,
-    "reason": "Analyste Security Operation Center (cybersécurité), hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "analyste rh f/h|zz_confidentiel": {
-    "keep": false,
-    "reason": "Analyste RH : ressources humaines, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "trade finance - guarantees analyst f/h|proaxian": {
-    "keep": false,
-    "reason": "Poste en finance/trade (back office garanties), hors climat/décarbonation et niveau junior (alternance)",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "ingénieur géologue risques naturels f/h|cadremploi": {
-    "keep": false,
-    "reason": "Poste en risques naturels (terrain/technique), hors climat/décarbonation et niveau non stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
   "ingénieur géologue risques naturels f/h|brgm": {
     "keep": false,
     "reason": "Ingénieur géologue risques naturels : risques naturels (hors climat physique/stratégie), pas de lien clair avec adaptation/résilience stratégique.",
@@ -2037,11 +1848,11 @@
     "v": 10
   },
   "e t consultant|world bank group": {
-    "keep": true,
-    "reason": "ET Consultant au World Bank Group (Paris) : économie/climat, niveau senior. Expatriation possible pour une institution internationale climat.",
+    "keep": false,
+    "reason": "Consultant juridique (secteur Legal) à la Banque mondiale, sans lien climat",
     "borderline": false,
-    "score": 80,
-    "v": 9
+    "score": 0,
+    "v": 10
   },
   "cloud infrastructure engineer (f/d/m)|kooku": {
     "keep": false,
@@ -20995,6 +20806,195 @@
   "senior infrastructure solutions engineer|planetlabs": {
     "keep": false,
     "reason": "Solutions Engineer infrastructure chez Planet, poste technique d'infrastructure, pas un rôle climat ni conseil/méthodo carbone",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "un conseiller(e) energie - climat (h/f)|agence locale de l'énergie et du climat de paris oue": {
+    "keep": false,
+    "reason": "Conseiller énergie-climat en ALEC à Suresnes (Paris IDF) : conseil de proximité aux particuliers/copropriétés, rénovation énergétique, pas de stratégie climat senior ; hors zone prioritaire",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projets performances energétiques à lyon ou paris - (f/h) ant210|antea group - france": {
+    "keep": false,
+    "reason": "Chef de projets performances énergétiques (bureau d'études, Lyon/Paris) : ingénierie énergétique technique, pas climat/stratégie",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projets performances energétiques à lyon ou paris - (f/h)|antea group - france": {
+    "keep": false,
+    "reason": "Doublon de l'offre 1 : performances énergétiques en ingénierie, pas conseil climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "consultant manager de transition atelier de production chimie pharma|axsant": {
+    "keep": false,
+    "reason": "Consulting en performance industrielle pharma/chimie, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "manager - conduite du changement - transport et mobilités - île-de-france|sopra steria next": {
+    "keep": false,
+    "reason": "Conduite du changement transport/mobilités, pas de dimension climat explicite",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "conseiller transition (h/f)|agence nationale pour la formation profe": {
+    "keep": false,
+    "reason": "Conseiller transition professionnelle à l'Afpa (formation/emploi), pas transition écologique",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ingenieur genie climatique (h/f)|groupe projex": {
+    "keep": false,
+    "reason": "Ingénieur génie climatique (CVC) en bureau d'études : technique bâtiment, pas stratégie climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ingenieur genie climatique (h/f)|projex ingénierie": {
+    "keep": false,
+    "reason": "Ingénieur génie climatique (CVC) : doublon, technique bâtiment",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projet adaptation aux changements climatiques h/f|rivp": {
+    "keep": true,
+    "reason": "Chef de projet adaptation au changement climatique chez un bailleur parisien : programme stratégique d'adaptation, cœur du sweet spot (adaptation/risque physique)",
+    "borderline": false,
+    "score": 80,
+    "v": 10
+  },
+  "chef de projet carbone (h/f)|siaap": {
+    "keep": true,
+    "reason": "Chef de projet carbone au SIAAP : poste interne à forte dominante carbone/décarbonation, accepté à Paris",
+    "borderline": false,
+    "score": 78,
+    "v": 10
+  },
+  "juriste en droit privé/public des affaires f/h|ademe": {
+    "keep": false,
+    "reason": "Juriste en droit des affaires : poste juridique, pas climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé.e de mission électrification des engins agricoles f/h|ademe": {
+    "keep": false,
+    "reason": "Électrification des engins agricoles à l'ADEME : sujet technique énergie/agri plutôt que stratégie climat, lieu France non précisé ; rejeté faute de preuve d'un angle climat stratégique",
+    "borderline": true,
+    "score": 0,
+    "v": 10
+  },
+  "responsable développement grands comptes – garantie automobile – cdi h/f|wtw": {
+    "keep": false,
+    "reason": "Développement grands comptes en garantie automobile : commercial, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "reporting standards specialist|scor gie informatique": {
+    "keep": false,
+    "reason": "Reporting Standards Specialist chez SCOR : reporting/standards financiers (type IFRS), sans lien climat explicite",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "gestionnaire d'immeubles - f/h|icf habitat": {
+    "keep": false,
+    "reason": "Gestionnaire d'immeubles : gestion locative, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "sap business modules functional consultant f/h (cdi)|afd technologies": {
+    "keep": false,
+    "reason": "Consultant fonctionnel SAP : IT, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "automaticien(ne) f/h (cdi)|groupe bel": {
+    "keep": false,
+    "reason": "Automaticien : poste technique industriel, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "promoteur merchandiseur 93 - 95 h/f|savencia": {
+    "keep": false,
+    "reason": "Promoteur merchandiseur : terrain commercial",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "promoteur merchandiseur orly h/f|savencia": {
+    "keep": false,
+    "reason": "Promoteur merchandiseur : terrain commercial",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé de gestion ga-paye|cerema": {
+    "keep": false,
+    "reason": "Gestion paie/RH à Lyon, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "cdp projet 36m - responsable de la structuration de projets d'invest. habitat senior h/f - caisse des dépôts et consignations|caisse des dépôts et consignations": {
+    "keep": false,
+    "reason": "Structuration de projets d'investissement habitat senior (finance/immobilier), sans dimension climat centrale",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "cdi - responsable de ruche / responsable pédagogique à marseille|alveus": {
+    "keep": false,
+    "reason": "Responsable de ruche / pédagogique : poste de pédagogie/ops, sans angle climat stratégique",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "detection engineer|artemis": {
+    "keep": false,
+    "reason": "Detection Engineer en cybersécurité : technique, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "attaché à la promotion du médicament - responsable sell-out h/f|repsco recrutement": {
+    "keep": false,
+    "reason": "Poste commercial pharmaceutique, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "werkstudent als founders associate in einem start-up (m/w/d)|cbam estimator gmbh": {
+    "keep": false,
+    "reason": "Poste d'étudiant (Werkstudent) à Stuttgart, junior/stage-like, hors zone, malgré le thème CBAM",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "call center agent (m/w/d) – teilzeit im 100 % homeoffice bei o2 telefonica|rize deutschland gmbh": {
+    "keep": false,
+    "reason": "Call center, sans lien avec le climat (RIZE Deutschland n'est pas Rize carbon farming)",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior sales executive (uk) - dionach by nomios|nomios": {
+    "keep": false,
+    "reason": "Poste commercial de cybersécurité, sans lien avec le climat",
     "borderline": false,
     "score": 0,
     "v": 10
