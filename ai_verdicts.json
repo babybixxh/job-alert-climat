@@ -1,207 +1,4 @@
 {
-  "ingénieur géologue risques naturels f/h|brgm": {
-    "keep": false,
-    "reason": "Ingénieur géologue risques naturels : risques naturels (hors climat physique/stratégie), pas de lien clair avec adaptation/résilience stratégique.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingenieur icpe & risques industriels f/h|hellowork": {
-    "keep": false,
-    "reason": "Poste technique ICPE/risques industriels, hors conseil climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable d'affaires cvc f/h|pmejob": {
-    "keep": false,
-    "reason": "Poste technique CVC (génie climatique) sans lien explicite avec le climat/stratégie. Hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "assistant de laboratoire en santé des plantes f/h|zz_confidentiel": {
-    "keep": false,
-    "reason": "Assistant de laboratoire en santé des plantes (recherche technique), hors scope.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "contrôleur de gestion f/h|cadremploi": {
-    "keep": false,
-    "reason": "Poste financier (contrôleur de gestion). Hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "responsable financements et trésorerie (h / f) f/h|est metropole habitat": {
-    "keep": false,
-    "reason": "Responsable financements et trésorerie (finance), hors scope.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant energy & utilities f/h|irex consulting": {
-    "keep": true,
-    "reason": "consultant Energy & Utilities senior à Paris, correspond au profil conseil climat/énergie",
-    "borderline": false,
-    "score": 85,
-    "v": 10
-  },
-  "ingénieur supply chain - approvisionnement f/h|segula technologies": {
-    "keep": false,
-    "reason": "Ingénieur Supply Chain (logistique), hors scope.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "pilote qualité fournisseurs f/h|hellowork": {
-    "keep": false,
-    "reason": "Pilote qualité fournisseurs (qualité industrielle), hors scope.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "growth marketing manager f/h|bluethink": {
-    "keep": false,
-    "reason": "poste marketing pur sans lien climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "pricing analyst pièces de rechange véhicule f/h|hellowork": {
-    "keep": false,
-    "reason": "Pricing Analyst (finance), hors scope.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant energie et chargé de mission monitoring f/h|jobs_that_makesense": {
-    "keep": true,
-    "reason": "Consultant énergie et chargé de mission monitoring dans une structure engagée climat (SMART), mais titre générique (énergie > climat). Correspond à la séniorité et au niveau conseil/stratégie transition écologique",
-    "borderline": false,
-    "score": 75,
-    "v": 9
-  },
-  "chargé de mission \" bouge ton réseau\" f/h|ass reg organismes hlm champ ardenne": {
-    "keep": true,
-    "reason": "Chargé de mission stratégie bas carbone et adaptation climat en collectivité (CCI), correspond au profil senior en collectivité publique (PACA éligible)",
-    "borderline": false,
-    "score": 80,
-    "v": 9
-  },
-  "chef de projet accompagnement et transitions des entreprises f/h|france active": {
-    "keep": false,
-    "reason": "Accompagnement entreprises : RSE générique sans focus climat/décarbonation stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "formateur/animateur environnement f/h|fredon": {
-    "keep": false,
-    "reason": "Formateur/animateur environnement, poste pédagogie hors climat pur (rejet absolu)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable d'affaires - génie climatique f/h|eimi": {
-    "keep": false,
-    "reason": "Poste technique CVC (génie climatique) sans lien explicite avec le climat/stratégie. Hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "technico commercial itinérant fabricant climatisation sud idf f/h|anthropy thermo conseils": {
-    "keep": false,
-    "reason": "Technico Commercial Itinérant : rôle commercial pur, hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "responsable d'agence lyon f/h|terx": {
-    "keep": false,
-    "reason": "Poste de management d'agence (Responsable d'Agence) sans lien avec le climat ou la durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "responsable commercial collectivités f/h|amo consultants": {
-    "keep": false,
-    "reason": "Poste commercial pur, hors climat/développement durable",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "responsable commercial grands comptes emballages verre f/h|michael page international france": {
-    "keep": false,
-    "reason": "Responsable commercial grands comptes (poste commercial pur, hors cible climat/stratégie)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé.e d'études en bâtiment durable f/h|vizea": {
-    "keep": false,
-    "reason": "Chargé d'études bâtiment durable sans preuve explicite de dimension climat/stratégie senior (borderline)",
-    "borderline": true,
-    "score": 30,
-    "v": 10
-  },
-  "chargé d'affaires en santé - f/h|le cabrh": {
-    "keep": false,
-    "reason": "Poste commercial pur (santé), hors climat/développement durable",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé de mission senior f/h|hays france": {
-    "keep": false,
-    "reason": "hors domaine climat/durabilité (expertise comptable)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé d'affaires industrie électrique f/h|hellowork": {
-    "keep": false,
-    "reason": "hors domaine climat/durabilité (industrie électrique)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "sub-saharan africa program coordinator – temporary|oecd": {
-    "keep": true,
-    "reason": "coordination de programme climat en Afrique subsaharienne (stratégie publique climat)",
-    "borderline": false,
-    "score": 75,
-    "v": 9
-  },
-  "ingénieur(e) senior en intelligence artificielle|oecd": {
-    "keep": false,
-    "reason": "IA pure (ingénieur senior IA)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "senior ai engineer|oecd": {
-    "keep": false,
-    "reason": "IA pure (Senior AI Engineer)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "architecte de solutions d’ia (collaboration avec les métiers)|oecd": {
-    "keep": false,
-    "reason": "IA pure (architecte solutions IA)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ai solutions architect (business engagement)|oecd": {
-    "keep": false,
-    "reason": "IA pure (AI Solutions Architect)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "ingénieur(e) web orienté(e) produit|oecd": {
     "keep": false,
     "reason": "Ingénieur(e) web orienté(e) produit : poste technique pur (développement), hors sujet.",
@@ -20995,6 +20792,209 @@
   "senior sales executive (uk) - dionach by nomios|nomios": {
     "keep": false,
     "reason": "Poste commercial de cybersécurité, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "analyste transition et décarbonation, chef de projet esg (f/h)|groupe bpce": {
+    "keep": true,
+    "reason": "Poste interne à Paris avec dimension transition/décarbonation, mais intitulé ESG orienté finance bancaire ; à vérifier",
+    "borderline": true,
+    "score": 60,
+    "v": 10
+  },
+  "cdd - cifre migrations climatiques et environnementales h/f|agence française de développement afd": {
+    "keep": false,
+    "reason": "CIFRE (thèse doctorale) sur migrations climatiques, profil recherche/doctorat, pas conseil senior",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "assistant/associate professor in strategy, entrepreneurship, and sustainability (balanced profile teaching/research)|kedge business school": {
+    "keep": false,
+    "reason": "Poste académique de professeur assistant, hors cible",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "un(e) stagiaire -construire le guide des leviers d’adaptation au dérèglement climatique pour les agriculteurs ultramarins|chambres d'agriculture france": {
+    "keep": false,
+    "reason": "Stage, rejeté",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargée de mission environnement f/h|vinci": {
+    "keep": false,
+    "reason": "Chargée de mission environnement chez VINCI à Nanterre : environnement générique, hors Paris stratégie climat, sans dominante carbone",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ambassadeur/rice biodiversité entomologie|lpo provence-alpes-côte d'azur - paca": {
+    "keep": false,
+    "reason": "Ambassadeur biodiversité/entomologie, terrain/sensibilisation, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projet it – environnement cybersécurité (h/f)|amiltone": {
+    "keep": false,
+    "reason": "Chef de projet IT cybersécurité, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ingénieur d'études maintenance énergétique h/f|tpf ingénierie": {
+    "keep": false,
+    "reason": "Ingénieur maintenance énergétique, technicien/maintenance exclu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projet carbone (h/f)|syndicat interdepartemental pour l assai": {
+    "keep": true,
+    "reason": "Chef de projet carbone (bilan carbone/décarbonation) dans un syndicat public à Paris, correspond au profil interne forte dominante carbone",
+    "borderline": false,
+    "score": 72,
+    "v": 10
+  },
+  "ingénieur infrastructure f/h|tennaxia": {
+    "keep": false,
+    "reason": "Ingénieur infrastructure/MCO SI, poste IT hors liste climate-tech",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "customer success associate - sweep h/f|sweep": {
+    "keep": true,
+    "reason": "Customer Success chez Sweep (entreprise ciblée), rôle accompagnement client sur produit carbone, dans la liste fermée ; niveau Associate",
+    "borderline": false,
+    "score": 74,
+    "v": 10
+  },
+  "senior broker réassurance non-vie télétravail & croissance|aon corporation": {
+    "keep": false,
+    "reason": "Broker réassurance senior, courtage commercial sans lien climat explicite",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "commercial santé individuelle - cdi h/f|wtw": {
+    "keep": false,
+    "reason": "Commercial santé individuelle, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "manager reserving - cdi h/f|wtw": {
+    "keep": false,
+    "reason": "Reserving actuariat, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable data f/h (cdi)|icf habitat": {
+    "keep": false,
+    "reason": "Responsable Data logement, sans dimension climat centrale",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projet études ferroviaires h/f|wsp en france": {
+    "keep": false,
+    "reason": "Études ferroviaires, ingénierie classique sans angle climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projet r&d cdi h/f|savencia": {
+    "keep": false,
+    "reason": "Chef de projet R&D agroalimentaire, hors climat, localisé hors zone",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "electrotechnicien h/f|terrena": {
+    "keep": false,
+    "reason": "Electrotechnicien, maintenance/technicien",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "employé de vente - spécialisation végétal f/h|terrena": {
+    "keep": false,
+    "reason": "Employé de vente CDD, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "stagiaire en agronomie f/h|terrena": {
+    "keep": false,
+    "reason": "Stage en agronomie, rejeté",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "conseiller technique et développement volaille label (h/f)- deux sèvre (79) et sud 49|terrena": {
+    "keep": false,
+    "reason": "Conseiller technique élevage volaille, poste terrain agricole sans dimension climat, malgré l'entreprise ciblée Terrena",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "business analyst senior f/h|banque de france": {
+    "keep": false,
+    "reason": "Business analyst IT/digital à la Banque de France, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé(e) en résolution de crises bancaires f/h|banque de france": {
+    "keep": false,
+    "reason": "Résolution de crises bancaires, finance/prudentiel sans angle climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable de structure d’éducation à l’environnement littoral et marin - commune de marseille|fonction publique": {
+    "keep": true,
+    "reason": "Responsable de structure d'éducation à l'environnement à Marseille (collectivité), zone prioritaire et niveau responsable, mais orientation pédagogie/sensibilisation plutôt que stratégie climat",
+    "borderline": true,
+    "score": 52,
+    "v": 10
+  },
+  "ingénieur hse & icpe (h/f) - syndicat mixte d'élimination des déchets du moyen pays|fonction publique": {
+    "keep": false,
+    "reason": "Ingénieur HSE & ICPE dans un syndicat de déchets, poste réglementaire/technique et non stratégie climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior clinical research associate (netherlands)|wepclinical": {
+    "keep": false,
+    "reason": "Recherche clinique, hors domaine",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "staff site reliability engineer|adikteev": {
+    "keep": false,
+    "reason": "Staff SRE, développement logiciel/infra pur, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "(senior) engineering manager, infrastructure (all genders)|distribusion technologies": {
+    "keep": false,
+    "reason": "Engineering Manager infrastructure, tech pure sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "safety operations|fal ai": {
+    "keep": false,
+    "reason": "Safety Operations dans une entreprise d'IA générative, sans lien climat",
     "borderline": false,
     "score": 0,
     "v": 10

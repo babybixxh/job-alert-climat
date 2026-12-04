@@ -36,15 +36,27 @@
     "is_new": false
   },
   {
-    "id": "https://fr.linkedin.com/jobs/view/responsable-d-activit%C3%A9-energie-climat-at-egis-en-france-4496762405",
-    "title": "Responsable d'activité Energie & Climat",
-    "company": "Egis en France",
-    "location": "Montreuil",
-    "url": "https://fr.linkedin.com/jobs/view/responsable-d-activit%C3%A9-energie-climat-at-egis-en-france-4496762405",
+    "id": "https://fr.linkedin.com/jobs/view/consultant-senior-consultant-energy-transition-utilities-at-capgemini-invent-4498270706",
+    "title": "Consultant / Senior Consultant - Energy Transition & Utilities",
+    "company": "Capgemini Invent",
+    "location": "Issy-les-Moulineaux",
+    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-consultant-energy-transition-utilities-at-capgemini-invent-4498270706",
     "description": "",
     "source": "LinkedIn",
     "borderline": false,
-    "score": 72,
+    "score": 78,
+    "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/consulting-consultant-confirm%C3%A9-senior-energie-industrie-paris-h-f-at-talan-4496299042",
+    "title": "Consulting - Consultant Confirmé / Senior Energie & Industrie - Paris (H/F)",
+    "company": "Talan",
+    "location": "Paris",
+    "url": "https://fr.linkedin.com/jobs/view/consulting-consultant-confirm%C3%A9-senior-energie-industrie-paris-h-f-at-talan-4496299042",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 75,
     "is_new": false
   },
   {
@@ -98,15 +110,27 @@
     "is_new": false
   },
   {
-    "id": "https://fr.linkedin.com/jobs/view/engagement-manager-en-energie-h-f-at-y%C3%A9l%C3%A9-consulting-4495554418",
+    "id": "https://fr.linkedin.com/jobs/view/engagement-manager-en-energie-h-f-at-y%C3%A9l%C3%A9-consulting-4498259492",
     "title": "Engagement Manager en Energie (H/F)",
     "company": "Yélé Consulting",
     "location": "Paris",
-    "url": "https://fr.linkedin.com/jobs/view/engagement-manager-en-energie-h-f-at-y%C3%A9l%C3%A9-consulting-4495554418",
+    "url": "https://fr.linkedin.com/jobs/view/engagement-manager-en-energie-h-f-at-y%C3%A9l%C3%A9-consulting-4498259492",
     "description": "",
     "source": "LinkedIn",
     "borderline": false,
     "score": 75,
+    "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4496278719",
+    "title": "Chef de projet carbone (H/F)",
+    "company": "SIAAP",
+    "location": "Paris",
+    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4496278719",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 78,
     "is_new": false
   },
   {
@@ -174,15 +198,28 @@
     "is_new": false
   },
   {
-    "id": "https://recrutement.ademe.fr/offre-de-emploi/emploi-chef-fe-de-projet-data-biomasse-energie-industrie-f-h_4851.aspx",
-    "title": "Chef.fe de projet \"Data Biomasse Energie Industrie\" F/H",
+    "id": "https://recrutement.ademe.fr/offre-de-emploi/emploi-chef-fe-de-projet-financement-de-la-transition-ecologique-des-batiments-f-h_4860.aspx",
+    "title": "Chef.fe de projet financement de la transition écologique des bâtiments F/H",
     "company": "ADEME",
     "location": "France",
-    "url": "https://recrutement.ademe.fr/offre-de-emploi/emploi-chef-fe-de-projet-data-biomasse-energie-industrie-f-h_4851.aspx",
+    "url": "https://recrutement.ademe.fr/offre-de-emploi/emploi-chef-fe-de-projet-financement-de-la-transition-ecologique-des-batiments-f-h_4860.aspx",
     "description": "",
     "source": "ADEME",
-    "borderline": false,
-    "score": 68,
+    "borderline": true,
+    "score": 65,
+    "is_new": false
+  },
+  {
+    "id": "5988984861",
+    "title": "Consultant Carbone Senior - German Speaker - Nooco - CDI H/F",
+    "company": "Deepki",
+    "location": "Paris, Ile-de-France",
+    "url": "https://www.adzuna.fr/details/5988984861?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "Date de démarrage : 4 Janvier 2027 Nooco est une société française d'édition de logiciel SaaS, spécialiste de la mesure de lempreinte carbone des proj...",
+    "source": "Adzuna",
+    "company_watch": true,
+    "borderline": true,
+    "score": 65,
     "is_new": false
   },
   {
@@ -353,29 +390,40 @@
     "is_new": false
   },
   {
-    "id": "5987212232",
-    "title": "Chef de Projet Adaptation aux Changements Climatiques H/F",
-    "company": "RIVP",
-    "location": "Paris, Ile-de-France",
-    "url": "https://www.adzuna.fr/details/5987212232?utm_medium=api&utm_source=ae8a5ffa",
-    "description": "Rattaché(e) au sous-directeur travaux et réhabilitation de la Direction du Patrimoine, vous pilotez un programme stratégique de la RIVP en matière d'a...",
-    "salary": "55 k€ – 60 k€",
-    "date": "2026-12-03T04:52:39Z",
-    "source": "Adzuna",
-    "borderline": false,
-    "score": 80,
-    "is_new": true
-  },
-  {
-    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4496278719",
+    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4497141159",
     "title": "Chef de projet carbone (H/F)",
-    "company": "SIAAP",
-    "location": "Paris",
-    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4496278719",
+    "company": "SYNDICAT INTERDEPARTEMENTAL POUR L ASSAI",
+    "location": "Paris et périphérie",
+    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4497141159",
     "description": "",
     "source": "LinkedIn",
     "borderline": false,
-    "score": 78,
+    "score": 72,
+    "is_new": true
+  },
+  {
+    "id": "5977766466",
+    "title": "Customer Success Associate - Sweep H/F",
+    "company": "Sweep",
+    "location": "Paris, Ile-de-France",
+    "url": "https://www.adzuna.fr/details/5977766466?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "As a Customer Success Associate in the CSM team, you will help customers continuously realise value from Sweep after implementation and contribute to ...",
+    "source": "Adzuna",
+    "company_watch": true,
+    "borderline": false,
+    "score": 74,
+    "is_new": true
+  },
+  {
+    "id": "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-de-structure-dducation-a-lenvironnement-littoral-et-marin---commune-de-marseille-reference-O013261202001286/",
+    "title": "Responsable de Structure d’Éducation à l’Environnement Littoral et Marin - COMMUNE DE MARSEILLE",
+    "company": "Fonction publique",
+    "location": "Bouches-du-Rhône (Marseille)",
+    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-de-structure-dducation-a-lenvironnement-littoral-et-marin---commune-de-marseille-reference-O013261202001286/",
+    "description": "",
+    "source": "Service Public",
+    "borderline": true,
+    "score": 52,
     "is_new": true
   }
 ]
