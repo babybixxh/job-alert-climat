@@ -1,81 +1,4 @@
 {
-  "chargé de développement pilotage stratégique h/f|crédit agricole provence côte d'azur": {
-    "keep": false,
-    "reason": "Chargé de développement pilotage stratégique (Crédit Agricole) hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant fonctionnel plm 3dx|sociacom": {
-    "keep": false,
-    "reason": "Consultant fonctionnel PLM 3DX hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "manager sap finance - f/h|pwc france": {
-    "keep": false,
-    "reason": "Manager SAP Finance (finance) hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "manager sap manufacturing - f/h|pwc france": {
-    "keep": false,
-    "reason": "Manager SAP Manufacturing (industrie) hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst – fonds semi-liquides (h/f)|taleo consulting": {
-    "keep": false,
-    "reason": "Business Analyst fonds semi-liquides (finance) hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst credit risk|capgemini": {
-    "keep": false,
-    "reason": "Business Analyst Credit Risk (finance) hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst aml/ctf – cash management - h/f|synchrone fr": {
-    "keep": false,
-    "reason": "Business Analyst AML/CTF (finance) hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst risque de crédit - h/f|synchrone fr": {
-    "keep": false,
-    "reason": "Business Analyst Risque de Crédit (finance) hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst efront (fia)|global market solutions": {
-    "keep": false,
-    "reason": "Business Analyst eFront (finance) hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst (h/f)|it mates": {
-    "keep": false,
-    "reason": "Business Analyst (générique) hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst salesforce (h/f)|scalian": {
-    "keep": false,
-    "reason": "Business Analyst Salesforce (IT) hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "architecte solutions data & ia (h/f)|klanik": {
     "keep": false,
     "reason": "Architecte Solutions Data & IA (tech pur) hors climat/durabilité",
@@ -20995,6 +20918,83 @@
   "legal advisor|oecd": {
     "keep": false,
     "reason": "Poste juridique, hors périmètre",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "conseiller en transition énergétique et écologique en santé f/h|dgafp": {
+    "keep": false,
+    "reason": "Poste en hôpital (AP-HP) à Paris, transition énergétique en santé : plutôt interne/gestion, pas conseil/stratégie climat senior ni décarbonation en entreprise",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable de structure d’éducation à l’environnement littoral et marin - commune de marseille|fonction publique territoriale": {
+    "keep": false,
+    "reason": "Responsable de structure d'éducation à l'environnement littoral : pédagogie/animation, hors profil conseil climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargée de mission environnement f/h|vinci energies": {
+    "keep": false,
+    "reason": "Chargée de mission environnement chez VINCI Energies à Nanterre : environnement générique, sans dominante climat/décarbonation, hors zone prioritaire",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable grands comptes – transport de voyageurs & mobilité électrique (h/f)|bureau des talents": {
+    "keep": false,
+    "reason": "Poste commercial (grands comptes) en mobilité électrique, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable logistique et développement durable h/f|ministère de la culture": {
+    "keep": false,
+    "reason": "Responsable logistique et développement durable à Paris : logistique/RSE générique, sans angle climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé de clientèle assurance de personnes - cdi h/f|wtw": {
+    "keep": false,
+    "reason": "Chargé de clientèle assurance de personnes : gestion de portefeuille clients, aucun lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "reporting standards specialist|scor": {
+    "keep": false,
+    "reason": "Reporting Standards Specialist chez SCOR : reporting/standards comptables internes, pas de dimension climat explicite",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé(e) de commercialisation - f/h|icf habitat": {
+    "keep": false,
+    "reason": "Chargé de commercialisation logement : commercial, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "stagiaire ingénieur r&d packaging - fhx|sodiaal": {
+    "keep": false,
+    "reason": "Stage R&D packaging : stage et hors périmètre climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable études économiques atl (allocation et trading du lait) f/h|sodiaal": {
+    "keep": false,
+    "reason": "Études économiques allocation et trading du lait : finance/pilotage de performance, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé-e de projets d'animation régionale qualité de la construction - économie circulaire|dreal occitanie": {
+    "keep": false,
+    "reason": "Chargé de projets économie circulaire/qualité construction à Toulouse : hors zone (Occitanie) et hors cible, poste en DREAL sans télétravail",
     "borderline": false,
     "score": 0,
     "v": 10
