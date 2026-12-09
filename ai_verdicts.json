@@ -1,179 +1,4 @@
 {
-  "quality assurance (qa) specialist|vexnovate ventures": {
-    "keep": false,
-    "reason": "Poste de QA Specialist, hors climate-tech hybride",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "product manager|klir": {
-    "keep": false,
-    "reason": "Poste de Product Manager hors climat/carbone",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "onboarding success manager|klir": {
-    "keep": false,
-    "reason": "Poste de Onboarding Success Manager hors climate-tech hybride",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "enterprise environmental customer success manager|encamp": {
-    "keep": false,
-    "reason": "Poste de Customer Success Manager hors climate-tech hybride",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "cbam consultant|isometric": {
-    "keep": true,
-    "reason": "Poste de CBAM Consultant (climat/carbone réglementaire), correspond au profil senior et au domaine",
-    "borderline": false,
-    "score": 85,
-    "v": 9
-  },
-  "sustainability ai consultant - us|pulsora, inc.": {
-    "keep": false,
-    "reason": "Poste de Sustainability AI Consultant hors climat/carbone pur",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "technico-commercial / chargé d'affaires f/h|progeclim services": {
-    "keep": false,
-    "reason": "Poste commercial/technico-commercial (Chargé d'affaires) sans lien climat/stratégie. Rejeté car hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "data analyst - cib f/h|natixis": {
-    "keep": false,
-    "reason": "Data Analyst CIB (finance) - hors climat, rôle technique pur.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "project manager officer f/h|dalkia": {
-    "keep": false,
-    "reason": "Poste en project management (énergie), hors climat/décarbonation et niveau non stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé d'affaires cvc f/h|nova talent": {
-    "keep": false,
-    "reason": "Chargé d'affaires CVC - poste technique terrain (chantier) sans lien stratégique climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable commercial (produits structurés) f/h|fed finance": {
-    "keep": false,
-    "reason": "Poste financier (produits structurés). Hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "sales specialist cloud f/h|groupe talents handicap": {
-    "keep": false,
-    "reason": "Sales Specialist Cloud - commercial pur (hors produit climat/carbone).",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé d'affaires professionnels expérimenté f/h|fed finance": {
-    "keep": false,
-    "reason": "poste commercial bancaire sans lien climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé de mission transition écologique f/h|cnam": {
-    "keep": true,
-    "reason": "Chargé de mission transition écologique (CNAM) - poste en collectivité publique, mais rôle administratif/gouvernance santé environnementale (peu stratégique climat).",
-    "borderline": true,
-    "score": 50,
-    "v": 9
-  },
-  "chargé d'affaires maintenance cvc f/h|le moniteur emploi": {
-    "keep": false,
-    "reason": "Chargé d'affaires maintenance CVC - poste technique terrain.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable de production centre de relation client f/h|ageelink": {
-    "keep": false,
-    "reason": "Responsable de production centre de relation client - hors climat, rôle opérationnel RH/management.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "conseiller spécialisé énergies renouvelables|marsh risk": {
-    "keep": false,
-    "reason": "Titre trop orienté énergies renouvelables sans lien explicite climat/carbone stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant cma conseil|cma cgm": {
-    "keep": false,
-    "reason": "Titre trop vague (consultant CMA Conseil) sans lien clair climat/carbone",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "cheffe / chef de projets environnement réglementaire|artelia": {
-    "keep": true,
-    "reason": "Poste de chef de projets environnement réglementaire à Marseille, aligné sur la transition écologique et la réglementation climat. Niveau senior adapté.",
-    "borderline": false,
-    "score": 85,
-    "v": 10
-  },
-  "association manager|european society of cardiology": {
-    "keep": false,
-    "reason": "Association manager : poste RH/gouvernance sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "sap pm consultant|recruit 121 group": {
-    "keep": false,
-    "reason": "SAP PM Consultant hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant pmo transformation (f/h)|migso-pcubed": {
-    "keep": false,
-    "reason": "Consultant PMO Transformation hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant(e) amoa/ged h/f|assystem": {
-    "keep": false,
-    "reason": "Consultant AMOA/GED hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant conduite du changement sécurité (h/f)|exakis nelite": {
-    "keep": false,
-    "reason": "Consultant conduite du changement sécurité hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst odoo h/f – marseille|smile": {
-    "keep": false,
-    "reason": "Business analyst Odoo hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "consultant(e) hubspot|mi4": {
     "keep": false,
     "reason": "Consultant HubSpot hors climat/durabilité",
@@ -4572,10 +4397,10 @@
   },
   "econome de flux smart building & sobriété énergétique f/h|département du val d'oise": {
     "keep": false,
-    "reason": "Économe de flux Smart building & sobriété énergétique : poste technique opérationnel, hors stratégie climat.",
+    "reason": "Économe de flux / smart building : technique et hors zone (Val d'Oise)",
     "borderline": false,
     "score": 0,
-    "v": 9
+    "v": 10
   },
   "energy optimization project manager | climate tech|thermosphr": {
     "keep": true,
@@ -20995,6 +20820,181 @@
   "responsable commercial epi h/f|rh partners": {
     "keep": false,
     "reason": "Poste commercial dans les EPI, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé(e) de projet irve - mobilité electrique - marseille f/h|tohmo": {
+    "keep": false,
+    "reason": "Projet IRVE / mobilité électrique : plutôt technique/déploiement, pas conseil ni stratégie climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ecofi investissements - analyste isr/esg (f/h)|crédit coopératif": {
+    "keep": false,
+    "reason": "Analyste ISR/ESG en finance/gestion d'actifs : finance, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé de missions bilan carbone h/f|vyv 3": {
+    "keep": true,
+    "reason": "Chargé de missions Bilan Carbone à Paris : poste interne à forte dominante carbone, correspond au profil",
+    "borderline": false,
+    "score": 72,
+    "v": 10
+  },
+  "chargé de missions bilan carbone h/f|vyv 3 ile de france": {
+    "keep": true,
+    "reason": "Chargé de mission Bilan Carbone dans le cadre d'une stratégie climat, Paris : bon match GHG/bilan carbone",
+    "borderline": false,
+    "score": 74,
+    "v": 10
+  },
+  "finance manager (start-up énergie)|gardner": {
+    "keep": false,
+    "reason": "Finance Manager : finance, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "assistant(e) de direction développement durable & coordinateur/coordonnatrice développement durable|imerys": {
+    "keep": false,
+    "reason": "Assistant(e) de direction / coordination DD : poste assistant, RSE générique à Paris",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé(e) de mission pilotage de l'irrigation et gestion de l'eau (h/f)|centre de ressource et d innovation pour": {
+    "keep": true,
+    "reason": "Chargé de mission irrigation/gestion de l'eau en PACA (Carpentras) : angle agro et adaptation, mais séniorité et nature (potentiellement terrain) incertaines",
+    "borderline": true,
+    "score": 50,
+    "v": 10
+  },
+  "responsable qualité et environnement (f/h)|delta plus north europe": {
+    "keep": false,
+    "reason": "Responsable Qualité et Environnement industriel : qualité/HSE, pas climat stratégique",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "coordinateur environnement de travail h/f|manpower france": {
+    "keep": false,
+    "reason": "Coordinateur environnement de travail : HSE/RH, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "customer success manager - paris - cdi - (f/h/x)|deepki": {
+    "keep": true,
+    "reason": "Customer Success Manager chez Deepki (entreprise ciblée, SaaS durabilité) : rôle autorisé de la liste climate-tech",
+    "borderline": false,
+    "score": 66,
+    "v": 10
+  },
+  "courtier assurance construction – développement & risques (remote)|aon plc": {
+    "keep": false,
+    "reason": "Courtier assurance construction : courtage, pas de dimension climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projet marketing & développement filières durables (h/f) f/h|invivo": {
+    "keep": false,
+    "reason": "Chef de projet marketing & filières durables : marketing, rejeté même chez entreprise ciblée",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ingenieur technique international f/h|sodiaal": {
+    "keep": false,
+    "reason": "Ingénieur technique international en site industriel : sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "cariste manutentionnaire h/f|terrena": {
+    "keep": false,
+    "reason": "Cariste : poste terrain",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projet méthodes alternative à la gammagraphie|cerema": {
+    "keep": false,
+    "reason": "Méthodes alternatives à la gammagraphie : technique/nucléaire-radiographie industrielle, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable du pôle éducation – transition écologique|employeur ess": {
+    "keep": false,
+    "reason": "Responsable pôle éducation transition écologique : pédagogie, hors zone (Grand Est)",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "customer success manager (ai deployments)|logistica os": {
+    "keep": false,
+    "reason": "Customer Success logistique : sans lien climat, Berlin",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "expansion manager, dach|hubber limited": {
+    "keep": false,
+    "reason": "Expansion Manager : business development, sans lien climat explicite",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "security operations manager|joko": {
+    "keep": false,
+    "reason": "Security Operations Manager : sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "it operations manager|joko": {
+    "keep": false,
+    "reason": "IT Operations Manager chez Joko : ops IT génériques, aucun lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "expansion manager|hubber limited": {
+    "keep": false,
+    "reason": "Expansion Manager chez Hubber : développement de sites et P&L, sans dimension climat/durabilité centrale",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "seo & geo manager (m/w/d) i ai search & ki-sichtbarkeit - 100 % remote|leadeffect gmbh": {
+    "keep": false,
+    "reason": "SEO & GEO Manager : marketing, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "germany | working student in financial consulting|true north partners llp": {
+    "keep": false,
+    "reason": "Working Student en conseil financier : poste étudiant (junior), finance, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior global telco commercial planning manager|sonyinteractiveentertainmentglobal": {
+    "keep": false,
+    "reason": "Telco Commercial Planning Manager chez Sony : planification commerciale, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior sales executive|nomios": {
+    "keep": false,
+    "reason": "Senior Sales Executive : commercial pur, sans lien avec le climat",
     "borderline": false,
     "score": 0,
     "v": 10

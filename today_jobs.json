@@ -1,17 +1,5 @@
 [
   {
-    "id": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-energie-et-carbone-cdi-hf-at-greenflex-4486763297",
-    "title": "Consultant senior Industrie - Energie et carbone (CDI) - HF",
-    "company": "GreenFlex",
-    "location": "Ville de Paris",
-    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-energie-et-carbone-cdi-hf-at-greenflex-4486763297",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": false,
-    "score": 92,
-    "is_new": false
-  },
-  {
     "id": "https://fr.linkedin.com/jobs/view/consultant-senior-consultant-energy-transition-utilities-at-capgemini-invent-4498270706",
     "title": "Consultant / Senior Consultant - Energy Transition & Utilities",
     "company": "Capgemini Invent",
@@ -21,30 +9,6 @@
     "source": "LinkedIn",
     "borderline": false,
     "score": 78,
-    "is_new": false
-  },
-  {
-    "id": "https://fr.linkedin.com/jobs/view/charg%C3%A9-d%E2%80%99affaires-energie-environnement-f-h-at-bpifrance-4457088721",
-    "title": "Chargé d’Affaires Energie Environnement F/H",
-    "company": "Bpifrance",
-    "location": "Marseille",
-    "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-d%E2%80%99affaires-energie-environnement-f-h-at-bpifrance-4457088721",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": false,
-    "score": 75,
-    "is_new": false
-  },
-  {
-    "id": "https://fr.linkedin.com/jobs/view/chef-fe-de-projet-transition-%C3%A9cologique-f-h-at-ademe-4497502567",
-    "title": "Chef.fe de projet transition écologique F/H",
-    "company": "ADEME",
-    "location": "Valbonne",
-    "url": "https://fr.linkedin.com/jobs/view/chef-fe-de-projet-transition-%C3%A9cologique-f-h-at-ademe-4497502567",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": false,
-    "score": 90,
     "is_new": false
   },
   {
@@ -60,6 +24,66 @@
     "is_new": false
   },
   {
+    "id": "https://fr.linkedin.com/jobs/view/charg%C3%A9-d%E2%80%99affaires-energie-environnement-f-h-at-bpifrance-4457088721",
+    "title": "Chargé d’Affaires Energie Environnement F/H",
+    "company": "Bpifrance",
+    "location": "Marseille",
+    "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-d%E2%80%99affaires-energie-environnement-f-h-at-bpifrance-4457088721",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 75,
+    "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-de-missions-amo-conseil-environnement-marseille-cdi-f-h-at-arep-4499006273",
+    "title": "Chargé.e de missions AMO conseil environnement - Marseille (CDI) - F/H",
+    "company": "AREP",
+    "location": "Marseille",
+    "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-de-missions-amo-conseil-environnement-marseille-cdi-f-h-at-arep-4499006273",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": true,
+    "score": 55,
+    "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/chef-fe-de-projet-transition-%C3%A9cologique-f-h-at-ademe-4497502567",
+    "title": "Chef.fe de projet transition écologique F/H",
+    "company": "ADEME",
+    "location": "Valbonne",
+    "url": "https://fr.linkedin.com/jobs/view/chef-fe-de-projet-transition-%C3%A9cologique-f-h-at-ademe-4497502567",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 90,
+    "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/consultant-senior-energie-f-h-at-y%C3%A9l%C3%A9-consulting-4498829069",
+    "title": "Consultant senior - Energie F/H",
+    "company": "Yélé Consulting",
+    "location": "Nanterre",
+    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-energie-f-h-at-y%C3%A9l%C3%A9-consulting-4498829069",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 75,
+    "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/manager-transition-environnementale-et-%C3%A9conomique-h-f-at-julhiet-sterwen-4499418307",
+    "title": "Manager Transition Environnementale et Économique H/F",
+    "company": "julhiet sterwen",
+    "location": "Paris",
+    "url": "https://fr.linkedin.com/jobs/view/manager-transition-environnementale-et-%C3%A9conomique-h-f-at-julhiet-sterwen-4499418307",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 80,
+    "is_new": false
+  },
+  {
     "id": "8777777",
     "title": "Responsable Adaptation Climatique & Résilience H/F",
     "company": "SOM Siège",
@@ -69,6 +93,18 @@
     "source": "France Travail",
     "borderline": false,
     "score": 95,
+    "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/engagement-manager-en-energie-h-f-at-y%C3%A9l%C3%A9-consulting-4498259492",
+    "title": "Engagement Manager en Energie (H/F)",
+    "company": "Yélé Consulting",
+    "location": "Paris",
+    "url": "https://fr.linkedin.com/jobs/view/engagement-manager-en-energie-h-f-at-y%C3%A9l%C3%A9-consulting-4498259492",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 75,
     "is_new": false
   },
   {
@@ -96,15 +132,15 @@
     "is_new": false
   },
   {
-    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4497141159",
-    "title": "Chef de projet carbone (H/F)",
-    "company": "SYNDICAT INTERDEPARTEMENTAL POUR L ASSAI",
-    "location": "Paris et périphérie",
-    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4497141159",
+    "id": "https://fr.linkedin.com/jobs/view/charg%C3%A9-de-performance-environnementale-groupe-f-h-at-knds-france-4433974880",
+    "title": "Chargé de performance environnementale groupe F/H",
+    "company": "KNDS France",
+    "location": "Versailles",
+    "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-de-performance-environnementale-groupe-f-h-at-knds-france-4433974880",
     "description": "",
     "source": "LinkedIn",
-    "borderline": false,
-    "score": 72,
+    "borderline": true,
+    "score": 60,
     "is_new": false
   },
   {
@@ -129,6 +165,32 @@
     "source": "ADEME",
     "borderline": true,
     "score": 50,
+    "is_new": false
+  },
+  {
+    "id": "5988984861",
+    "title": "Consultant Carbone Senior - German Speaker - Nooco - CDI - Deepki H/F",
+    "company": "Deepki",
+    "location": "Paris, Ile-de-France",
+    "url": "https://www.adzuna.fr/details/5988984861?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "Date de démarrage : 4 Janvier 2027 Nooco est une société française d'édition de logiciel SaaS, spécialiste de la mesure de lempreinte carbone des proj...",
+    "source": "Adzuna",
+    "company_watch": true,
+    "borderline": false,
+    "score": 85,
+    "is_new": false
+  },
+  {
+    "id": "5995657690",
+    "title": "Chef statisticien(ne) de l'AIE, Paris",
+    "company": "OECD - Organisation for Economic Co-operation and Development",
+    "location": "Paris, Ile-de-France",
+    "url": "https://www.adzuna.fr/details/5995657690?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "L’OCDE – Qui nous sommes, ce que nous faisons L’Organisation de coopération et de développement économiques (OCDE ) est une organisation international...",
+    "source": "Adzuna",
+    "company_watch": true,
+    "borderline": false,
+    "score": 72,
     "is_new": false
   },
   {
@@ -206,18 +268,6 @@
     "is_new": false
   },
   {
-    "id": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-pilotage-et-suivi--de-la-spl-energie-reference-O013261106001208/",
-    "title": "Chargé de mission pilotage et suivi de la SPL Energie",
-    "company": "Fonction publique",
-    "location": "Bouches-du-Rhône (Marseille)",
-    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/charge-de-mission-pilotage-et-suivi--de-la-spl-energie-reference-O013261106001208/",
-    "description": "",
-    "source": "Service Public",
-    "borderline": false,
-    "score": 80,
-    "is_new": false
-  },
-  {
     "id": "sr-OECD-744000163524534",
     "title": "Transport Policy Analysts",
     "company": "OECD",
@@ -284,55 +334,54 @@
     "is_new": false
   },
   {
-    "id": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-de-missions-amo-conseil-environnement-marseille-cdi-f-h-at-arep-4499006273",
-    "title": "Chargé.e de missions AMO conseil environnement - Marseille (CDI) - F/H",
-    "company": "AREP",
-    "location": "Marseille",
-    "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-de-missions-amo-conseil-environnement-marseille-cdi-f-h-at-arep-4499006273",
+    "id": "5995086981",
+    "title": "Chargé de missions Bilan Carbone H/F",
+    "company": "VYV 3",
+    "location": "Paris, Ile-de-France",
+    "url": "https://www.adzuna.fr/details/5995086981?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "VYV 3, en tant que 1er opérateur privé à but non lucratif, agit au quotidien, avec l'ensemble des acteurs du groupe, pour renforcer l'accès aux soins ...",
+    "salary": "",
+    "date": "2026-12-09T01:41:15Z",
+    "source": "Adzuna",
+    "borderline": false,
+    "score": 72,
+    "is_new": true
+  },
+  {
+    "id": "9610303",
+    "title": "Chargé de missions Bilan Carbone H/F",
+    "company": "VYV 3 Ile de France",
+    "location": "75 - Paris 14e Arrondissement",
+    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9610303",
+    "description": "RESPONSABILITÉS : \n\nDans le cadre de sa stratégie climat, VYV 3 Île-de-France recrute un(e) Chargé(e) de mission Bilan Carbone pour contribuer à la me...",
+    "source": "France Travail",
+    "borderline": false,
+    "score": 74,
+    "is_new": true
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-de-mission-pilotage-de-l-irrigation-et-gestion-de-l-eau-h-f-4499309212",
+    "title": "Chargé(e) de mission pilotage de l'irrigation et gestion de l'eau (H/F)",
+    "company": "CENTRE DE RESSOURCE ET D INNOVATION POUR",
+    "location": "Carpentras",
+    "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-de-mission-pilotage-de-l-irrigation-et-gestion-de-l-eau-h-f-4499309212",
     "description": "",
     "source": "LinkedIn",
     "borderline": true,
-    "score": 55,
+    "score": 50,
     "is_new": true
   },
   {
-    "id": "5994606699",
-    "title": "Modélisation des risques climatiques appliquée à l'immobilier",
-    "company": "EDF",
-    "location": "Paris, Ile-de-France",
-    "url": "https://www.adzuna.fr/details/5994606699?utm_medium=api&utm_source=ae8a5ffa",
-    "description": "En tant qu'organisateur de forums de recrutement, Talents Handicap accompagne de très nombreuses entreprises & organisations en France dans leurs recr...",
-    "salary": "",
-    "date": "2026-12-08T14:20:56Z",
+    "id": "5983732944",
+    "title": "Customer Success Manager - Paris - CDI - (F/H/X)",
+    "company": "Deepki",
+    "location": "11ème Arrondissement, Paris",
+    "url": "https://www.adzuna.fr/details/5983732944?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "Fondée en 2014, Deepki est la solution SaaS de référence en matière de durabilité dans le secteur immobilier. Elle accompagne les acteurs de l’immobil...",
     "source": "Adzuna",
+    "company_watch": true,
     "borderline": false,
-    "score": 85,
-    "is_new": true
-  },
-  {
-    "id": "5994005451",
-    "title": "Analyste Transition et Décarbonation Chef de Projet Esg H/F",
-    "company": "BPCE SA",
-    "location": "Paris, Ile-de-France",
-    "url": "https://www.adzuna.fr/details/5994005451?utm_medium=api&utm_source=ae8a5ffa",
-    "description": "Description de l'entreprise Rejoignez le Groupe BPCE, et plus de 100 000 collaborateurs, au coeur du développement de nos territoires et résolument to...",
-    "salary": "",
-    "date": "2026-12-08T04:34:26Z",
-    "source": "Adzuna",
-    "borderline": false,
-    "score": 78,
-    "is_new": true
-  },
-  {
-    "id": "https://fr.linkedin.com/jobs/view/manager-transition-environnementale-et-%C3%A9conomique-h-f-at-julhiet-sterwen-4499418307",
-    "title": "Manager Transition Environnementale et Économique H/F",
-    "company": "julhiet sterwen",
-    "location": "Paris",
-    "url": "https://fr.linkedin.com/jobs/view/manager-transition-environnementale-et-%C3%A9conomique-h-f-at-julhiet-sterwen-4499418307",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": false,
-    "score": 80,
+    "score": 66,
     "is_new": true
   }
 ]
