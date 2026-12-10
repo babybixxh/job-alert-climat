@@ -1,137 +1,4 @@
 {
-  "consultant(e) hubspot|mi4": {
-    "keep": false,
-    "reason": "Consultant HubSpot hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "pmo it (h/f)|scalian": {
-    "keep": false,
-    "reason": "PMO IT hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "senior project manager|capgemini": {
-    "keep": false,
-    "reason": "Senior project manager hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "🌐 senior care ops|alan": {
-    "keep": false,
-    "reason": "Senior Care Ops hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant amoa ssi (h/f)|davidson consulting": {
-    "keep": false,
-    "reason": "Consultant AMOA SSI hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant(e) - energies et utilities h/f|mc2i": {
-    "keep": false,
-    "reason": "Conseil AMOA / SI digitalisé pour le secteur des utilities chez mc2i, sans volet stratégie climat ou durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "analyste vulnérabilité f/h|thales": {
-    "keep": true,
-    "reason": "Analyste Vulnérabilité chez Thales : lien possible avec risque climatique physique, mais titre trop générique et contexte industriel (hors conseil/stratégie climat)",
-    "borderline": true,
-    "score": 50,
-    "v": 9
-  },
-  "fincrime analyst (relocation to luxembourg)|satispay": {
-    "keep": false,
-    "reason": "Fincrime Analyst hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "monitoring & oversight analyst (relocation to luxembourg)|satispay": {
-    "keep": false,
-    "reason": "Monitoring & Oversight Analyst hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "deal desk analyst, chargé des appels d’offres publics f/h|lexisnexis": {
-    "keep": false,
-    "reason": "Deal Desk Analyst hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "analyste parfumeur h/f|manpower france": {
-    "keep": false,
-    "reason": "hors domaine climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "oliver wyman - actuaire senior consultant - paris|fr008 oliver wyman snc": {
-    "keep": false,
-    "reason": "actuariat pur, hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "analyste quantitatif expérimenté expert quant marché f/h|ey": {
-    "keep": false,
-    "reason": "analyse quantitative financière, hors climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "manager analyste quantitatif expérimenté expert quant crédit f/h fy27|ey": {
-    "keep": false,
-    "reason": "analyse quantitative financière, hors climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chef.fe de projets amo et certifications environnementales bâtiments|arp astrance": {
-    "keep": false,
-    "reason": "bâtiment durable générique, hors stratégie climat",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant.e stagiaire - energie environnement transports et industrie|colombus consulting": {
-    "keep": false,
-    "reason": "stage en énergie/environnement, junior",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé de mission \"logistique 4.0\" f/h|ademe": {
-    "keep": true,
-    "reason": "chargé de mission logistique 4.0 à l'ADEME (collectivité publique), lien avec transition écologique et innovation, niveau senior",
-    "borderline": false,
-    "score": 75,
-    "v": 9
-  },
-  "thèse - redistribution des cultures en france face au changement climatique : rôle de la diversification dans la réduction des risques climatiques|inrae": {
-    "keep": false,
-    "reason": "thèse académique, hors conseil/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable technique - cdi - toulon f/h|1001 vies habitat": {
-    "keep": false,
-    "reason": "technicien habitat, hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "analyste quantitatif risques (f/h)|groupe bpce": {
     "keep": false,
     "reason": "Analyste quantitatif risques : finance, hors climat.",
@@ -20995,6 +20862,139 @@
   "senior sales executive|nomios": {
     "keep": false,
     "reason": "Senior Sales Executive : commercial pur, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "consultant sénior en stratégie et transformation - secteur energie h/f|inetum": {
+    "keep": false,
+    "reason": "Conseil stratégie/transformation secteur énergie, pas explicitement climat, et localisé en Île-de-France (Saint-Ouen-l'Aumône) : hors cible",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé d'études environnementales|oasiis": {
+    "keep": true,
+    "reason": "Chargé d'études environnementales à Aubagne (zone PACA) : pertinent environnement, mais niveau et dimension climat/stratégie incertains",
+    "borderline": true,
+    "score": 45,
+    "v": 10
+  },
+  "experte/expert métier - performance énergétique (h/f)|engie solutions france": {
+    "keep": true,
+    "reason": "Expert métier performance énergétique chez ENGIE à Bouc-Bel-Air (PACA) : lien transition énergétique, niveau expert, mais peut être technique ; à vérifier",
+    "borderline": true,
+    "score": 50,
+    "v": 10
+  },
+  "consultant(e) paie généraliste de transition (h/f)|xerus conseil": {
+    "keep": false,
+    "reason": "Paie : RH, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "contrôleur de gestion groupe - opex/esg (h/f/n)|ekimetrics": {
+    "keep": false,
+    "reason": "Contrôle de gestion : finance, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé de missions bilan carbone h/f|vyv3": {
+    "keep": true,
+    "reason": "Chargé de mission Bilan Carbone dans le cadre d'une stratégie climat, à Paris ; correspond au profil (CDD, donc score modéré)",
+    "borderline": false,
+    "score": 68,
+    "v": 10
+  },
+  "responsable adjoint d'exploitation - déchetterie professionnelle (h/f)|neriva dpcm": {
+    "keep": false,
+    "reason": "Exploitation déchetterie : poste terrain/opérationnel",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "bénévolat : j'accompagne les jeunes dans leur pouvoir d’agir pour protéger l’environnement et les plus démunis !|jeveuxaider.gouv.fr": {
+    "keep": false,
+    "reason": "Bénévolat, pas un emploi",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de projet électricité bt/tbt et performance énergétique f/h|michael page international france": {
+    "keep": false,
+    "reason": "Chef de projet électricité BT/TBT : technique/ingénierie électrique, pas climat stratégique",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef-fe de projets construction durable (h/f)|n/a": {
+    "keep": true,
+    "reason": "Chef de projets construction durable à Paris, conseil environnemental bâtiment ; conseil mais domaine bâtiment, moins central climat",
+    "borderline": true,
+    "score": 50,
+    "v": 10
+  },
+  "cdi - responsable développement durable - modèle social, santé et sécurité (h/f)|hermès": {
+    "keep": false,
+    "reason": "RSE sociale/santé-sécurité à Paris, sans dimension climat : RSE générique",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable qualité et environnement (f/h)|deltaplus usa": {
+    "keep": false,
+    "reason": "Qualité et environnement industriel (QSE), pas climat/stratégie",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable qualité et environnement (f/h)|delta plus argentina": {
+    "keep": false,
+    "reason": "Qualité et environnement industriel (QSE), pas climat/stratégie",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "bénévolat : je suis référent précarité énergétique|jeveuxaider.gouv.fr": {
+    "keep": false,
+    "reason": "Bénévolat, pas un emploi",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "stagiaire category manager enseigne h/f|savencia": {
+    "keep": false,
+    "reason": "Stage category manager : stage et commercial",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ingénieur planification matière première laitière cdd f/h|sodiaal": {
+    "keep": false,
+    "reason": "Planification supply chain, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "werkstudent customer support erneuerbare energien (m/w/d)|pluginenergy gmbh": {
+    "keep": false,
+    "reason": "Werkstudent support client : étudiant, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior business development and sales manager (dach region)|itm power": {
+    "keep": false,
+    "reason": "Business development / ventes hydrogène en Allemagne : commercial pur",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior customer operations manager (m/w/d) – vollzeit, deutschlandweit im home office|hrmony gmbh": {
+    "keep": false,
+    "reason": "Customer operations générique, sans lien climat explicite",
     "borderline": false,
     "score": 0,
     "v": 10
