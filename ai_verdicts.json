@@ -1,137 +1,4 @@
 {
-  "chef d'équipe réseaux humides f/h|séché environnement": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste technique chef d'équipe réseaux humides",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "professeur de cuisine f/h|cmar paca": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste pédagogique",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "alt - conseiller clientèle de professionnels|société générale": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste commercial bancaire",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "adjoint(e) au responsable du service des politiques d’autonomie et de rénovation énergétique (spare) h/f|anah": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste administratif énergie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "monteur électricien industriel h/f|spie industrie": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste technique électricien industriel",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "charge(e) d’affaires electricite controle commande f/h|csti groupe": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste technique contrôle-commande",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "technico commercial f/h|4024": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste commercial terrain",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "contrôleur de gestion f/h|irisolaris groupe": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste finance/comptabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable ligne de produits (f/h)|eurenco": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste technique responsable ligne de produits",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chef de projet génie civil cdi f/h|amanora technologies": {
-    "keep": false,
-    "reason": "Poste de génie civil sans lien avec le climat ou la stratégie.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "ingénieur(e) support matières - région niçoise|consultys": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste technique support matières",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "coordinateur chef de projet (h/f)|ass patrimoniale plaine versailles...": {
-    "keep": false,
-    "reason": "hors domaine climat/stratégie, poste administratif coordination",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé / chargée de projet développement durable (h/f)|manpower": {
-    "keep": false,
-    "reason": "Poste éolien technique, hors stratégie climat",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "responsable hse france h/f/d|bosch france": {
-    "keep": false,
-    "reason": "Responsable HSE générique (hygiène/sécurité/environnement) sans focus climat/stratégie bas-carbone.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable environnement foncier|boisdron & associes": {
-    "keep": false,
-    "reason": "Responsable environnement foncier : poste technique/opérationnel sans lien avec conseil climat ou stratégie.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable développement & relations enseignes (b2b)|retail leaders": {
-    "keep": false,
-    "reason": "Responsable Développement & Relations Enseignes (B2B) : commercial pur, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable service support logistique exploitation h/f|eau d'azur": {
-    "keep": false,
-    "reason": "Responsable Service Support Logistique : poste opérationnel/terrain, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé(e) de gestion du marché et du développement économique (h/f)|mairie": {
-    "keep": false,
-    "reason": "Développement économique sans lien climat",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "[vo2 finance] - développeur sénior java swing|vo2 group": {
-    "keep": false,
-    "reason": "Développeur sénior Java Swing : poste tech pur (développement logiciel), hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "chef de projet dior spa|parfums christian dior": {
     "keep": false,
     "reason": "Chef de Projet Dior Spa : poste marketing/opérationnel, hors climat.",
@@ -20995,6 +20862,139 @@
   "audio-visual specialist|oecd": {
     "keep": false,
     "reason": "Audio-Visual Specialist : même poste en anglais, sans aucun lien avec le climat ou la durabilité",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ingénieur environnement f/h|altiora rh": {
+    "keep": true,
+    "reason": "Ingénieur environnement Paris, rattaché Environnement & Energie ; plutôt conformité/ISO que climat stratégique, doute donc borderline",
+    "borderline": true,
+    "score": 45,
+    "v": 10
+  },
+  "animateur·trice « copropriétés zéro déchet » f/h|l agence parisienne du climat": {
+    "keep": false,
+    "reason": "Animation de terrain zéro déchet en copropriétés à Paris, pas conseil/stratégie climat senior",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "agente/agent technique et de gestion des déchets professionnels|fonction publique territoriale": {
+    "keep": false,
+    "reason": "Agent technique de gestion des déchets professionnels, poste technique/terrain",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ingénieur commercial solutions décarbonation tertiaire - énergie h/f|alenta": {
+    "keep": false,
+    "reason": "Ingénieur commercial, commercial pur (cabinet de recrutement) hors liste fermée",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ingénieur d'affaires décarbonation - énergie & industrie (h/f)|alenta": {
+    "keep": false,
+    "reason": "Ingénieur d'affaires, commercial pur, hors liste fermée",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable indemnisation dommages entreprises — télétravail|howden": {
+    "keep": false,
+    "reason": "Indemnisation dommages, gestion de sinistres, sans lien climat central",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "oliver wyman - analyst/senior analyst - dna- paris|marsh mclennan": {
+    "keep": false,
+    "reason": "Analyst Data & Analytics généraliste chez Oliver Wyman, sans lien climat explicite, poste junior/analyste",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "coordinateur operations clients h/f|marsh mclennan": {
+    "keep": false,
+    "reason": "Coordination opérations clients, ops générique, hors localisation",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "généraliste senior des opérations rh - paris|marsh mclennan": {
+    "keep": false,
+    "reason": "RH, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "consultant(e) commercial(e) santé/prévoyance h/f|marsh mclennan": {
+    "keep": false,
+    "reason": "Consultant commercial santé/prévoyance, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé de comptes indemnisation rc - cdd (5 mois) h/f|wtw": {
+    "keep": false,
+    "reason": "Gestion de sinistres RC en CDD, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "operations analyst, global transaction team (gtt)|world bank group": {
+    "keep": false,
+    "reason": "Operations Analyst en investissement MIGA, sans lien climat explicite",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "conducteur de machine - secteur enrobage h/f|bonduelle": {
+    "keep": false,
+    "reason": "Conducteur de machine, poste terrain/production",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "stagiaire laboratoire / analyse de données (h/f) f/h|invivo": {
+    "keep": false,
+    "reason": "Stage, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "référent ssi h/f|sodiaal": {
+    "keep": false,
+    "reason": "Référent cybersécurité SI, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ingénieur·e de recherche en modélisation du climat urbain|cerema": {
+    "keep": true,
+    "reason": "Modélisation du climat urbain (Cerema), compétences modelling/climat proches du sweet spot ; profil recherche, localisation L'Isle-d'Abeau hors zone, exigence de diplôme inconnue d'où borderline",
+    "borderline": true,
+    "score": 62,
+    "v": 10
+  },
+  "sg-defi - mise en œuvre politique d’investissement responsable - h/f|banque de france": {
+    "keep": false,
+    "reason": "Stage, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "co-founder & cto (gn), industrial data for ai, paris|foodlabs": {
+    "keep": false,
+    "reason": "Co-Founder & CTO, poste tech/entrepreneurial trop haut, pas climat conseil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior technical business analyst|skycell ag": {
+    "keep": false,
+    "reason": "Technical Business Analyst chez SkyCell (logistique pharma), sans lien climat central",
     "borderline": false,
     "score": 0,
     "v": 10
