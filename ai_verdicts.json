@@ -1,81 +1,4 @@
 {
-  "chef de projet dior spa|parfums christian dior": {
-    "keep": false,
-    "reason": "Chef de Projet Dior Spa : poste marketing/opérationnel, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable de projets cvc (h/f)|epi etudes et projets industriels": {
-    "keep": false,
-    "reason": "Responsable de projets CVC (Chauffage Ventilation Climatisation) : poste technique opérationnel, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé.e de mission décarbonation de l'industrie f/h|ademe": {
-    "keep": true,
-    "reason": "Poste de consultant climat senior à l'ADEME, aligné sur la stratégie publique climat et la décarbonation de l'industrie. Niveau senior confirmé, sans exigence de 10+ ans ou PhD.",
-    "borderline": false,
-    "score": 95,
-    "v": 10
-  },
-  "chargé.e de mobilité/ électrification f/h|ademe": {
-    "keep": true,
-    "reason": "Chargé·e de mobilité/électrification à l'ADEME : poste public climat/énergie, niveau senior, pertinent pour la transition.",
-    "borderline": false,
-    "score": 85,
-    "v": 9
-  },
-  "conseiller spécialisé dommage|marsh mclennan": {
-    "keep": false,
-    "reason": "Conseiller Spécialisé Dommage : poste technique assurantiel, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant(e) assessment (conseil en transformation rh)|marsh mclennan": {
-    "keep": false,
-    "reason": "Consultant Assessment (Transformation RH) : poste RH/transformation générique, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "gestionnaire clientèle - f/h|icf habitat": {
-    "keep": false,
-    "reason": "Gestionnaire clientèle (logement) sans lien climat/développement durable",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "assistant de gestion f/h|crea partnear": {
-    "keep": false,
-    "reason": "Assistant de Gestion : poste administratif/junior, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "mécanicien stérilisation - equipe maintenance stérilisation h/f|bonduelle": {
-    "keep": false,
-    "reason": "Mécanicien stérilisation, poste technique terrain, hors scope conseil/stratégie climat",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "adjoint responsable flux f/h|invivo - soufflet - malterie": {
-    "keep": false,
-    "reason": "Adjoint Responsable Flux : poste logistique/opérationnel, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "planificateur approvisionnement lait f/h|sodiaal": {
-    "keep": false,
-    "reason": "Planificateur Approvisionnement Lait : poste logistique/opérationnel, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "conducteur process f/h|sodiaal": {
     "keep": false,
     "reason": "Poste terrain technique (conducteur process), hors cible",
@@ -20995,6 +20918,83 @@
   "senior technical business analyst|skycell ag": {
     "keep": false,
     "reason": "Technical Business Analyst chez SkyCell (logistique pharma), sans lien climat central",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable développement grands comptes – garantie automobile – cdi h/f|wtw group": {
+    "keep": false,
+    "reason": "Développement commercial grands comptes en garantie automobile, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "consultant ict - cdi h/f|wtw": {
+    "keep": false,
+    "reason": "Consultant en tarification assurance non-vie à Puteaux, sans dimension climat explicite",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "gardien d'immeubles h/f|icf habitat": {
+    "keep": false,
+    "reason": "Gardien d'immeubles : poste de terrain, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "regional industry manager, fig, europe|world bank group": {
+    "keep": false,
+    "reason": "Regional Industry Manager en institutions financières (IFC), rôle d'investissement ou commercial sans focus climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef de secteur brest (h/f)|groupe savencia": {
+    "keep": false,
+    "reason": "Chef de secteur à Brest : poste commercial terrain, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "référent ssi f/h|sodiaal": {
+    "keep": false,
+    "reason": "Référent SSI (sécurité informatique), sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "convoyeur d'animaux ovins caprins h/f|terrena": {
+    "keep": false,
+    "reason": "Convoyeur d'animaux : poste terrain, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "conducteur routier spl en tautliner avec chariot embarqué h/f|terrena": {
+    "keep": false,
+    "reason": "Conducteur routier : poste terrain, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "conducteur citerne aliment vrac © h/f|terrena": {
+    "keep": false,
+    "reason": "Conducteur citerne : poste terrain, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé-e de gestion du dialogue social|cerema": {
+    "keep": false,
+    "reason": "Gestion du dialogue social : poste RH, hors localisation et hors climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "gestionnaire d'informations économiques et financières - h/f|banque de france": {
+    "keep": false,
+    "reason": "Stage en information économique et financière, hors profil et hors climat",
     "borderline": false,
     "score": 0,
     "v": 10
