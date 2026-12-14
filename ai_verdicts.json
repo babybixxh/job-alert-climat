@@ -1,88 +1,4 @@
 {
-  "conducteur process f/h|sodiaal": {
-    "keep": false,
-    "reason": "Poste terrain technique (conducteur process), hors cible",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "electromécanicien h/f|sodiaal": {
-    "keep": false,
-    "reason": "Electromécanicien : poste technique terrain, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chef de projet technique it h/f|sodiaal": {
-    "keep": false,
-    "reason": "Chef de projet technique IT en DSI, sans lien climat, et hors zone géographique",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "platform data engineer|pvcase": {
-    "keep": false,
-    "reason": "Platform Data Engineer : poste tech pur (développement logiciel), hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "commercial leadership executive assistant|planet": {
-    "keep": false,
-    "reason": "Commercial Leadership Executive Assistant : poste administratif/commercial, hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur software f/h|bnp paribas": {
-    "keep": false,
-    "reason": "Ingénieur Software : poste tech pur (développement logiciel), hors climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "risk manager f/h|les peintures d'aquitaine": {
-    "keep": false,
-    "reason": "Poste en risk management (industrie), hors climat/décarbonation et niveau non stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé d'études bâtiments porcins f/h|chambre d'agriculture de bretagne": {
-    "keep": false,
-    "reason": "Poste en études agricoles (terrain/technique), hors climat/décarbonation et niveau non stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "responsable commercial (produits structurés) f/h|dogfinance (carrevolutis)": {
-    "keep": false,
-    "reason": "Poste financier (produits structurés). Hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "dessinateur cvc f/h|hellowork": {
-    "keep": false,
-    "reason": "poste technique terrain (dessinateur CVC) sans lien climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé de projet transition écologique et sociale ) f/h|emploi public": {
-    "keep": false,
-    "reason": "Poste administratif en collectivité sans lien clair avec le climat/stratégie (catégorie A/B territoriale)",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé(e) de mission \"pcaet - tete\" f/h|communaute d'agglomeration du bocage bressuirais": {
-    "keep": true,
-    "reason": "Chargé de mission PCAET (Plan Climat-Air-Énergie Territorial) : poste stratégique en collectivité avec dimension climat/transition écologique, niveau senior (catégorie A)",
-    "borderline": false,
-    "score": 75,
-    "v": 10
-  },
   "chargé de mission mobilité durable f/h|agence locale de l energie et du climat du departement de la loire": {
     "keep": true,
     "reason": "Chargé de mission mobilité durable : poste en collectivité publique, niveau senior, lié à la transition écologique (localisation Loire, hors PACA mais pertinent pour son ouverture aux agences publiques).",
@@ -20997,6 +20913,90 @@
     "reason": "Stage en information économique et financière, hors profil et hors climat",
     "borderline": false,
     "score": 0,
+    "v": 10
+  },
+  "cdi - energy manager|advizeo": {
+    "keep": false,
+    "reason": "Energy Manager (efficacité énergétique/pilotage énergétique) à Paris : pas conseil/stratégie climat ni décarbonation corporate explicite, hors cible",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "sustainability manager|data4": {
+    "keep": true,
+    "reason": "Sustainability Manager chez Data4 (datacenters) à Paris : niveau manager OK, probable dominante énergie/carbone mais description absente, risque RSE généraliste",
+    "borderline": true,
+    "score": 50,
+    "v": 10
+  },
+  "chef de projet qeb - batiment durable h/f|inddigo": {
+    "keep": true,
+    "reason": "Chef de projet QEB bâtiment durable chez Inddigo (cabinet conseil) à Paris : conseil environnemental pertinent, mais orienté bâtiment/QEB plus que climat stratégique",
+    "borderline": true,
+    "score": 55,
+    "v": 10
+  },
+  "ingénieur commercial solutions décarbonation tertiaire - énergie (h/f)|alenta": {
+    "keep": false,
+    "reason": "Ingénieur commercial (poste commercial pur) via cabinet de recrutement, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "experte - expert métier - performance énergétique h/f|engie": {
+    "keep": true,
+    "reason": "Expert métier performance énergétique ENGIE à Bouc-Bel-Air (PACA) : zone prioritaire, angle énergie/décarbonation, mais risque poste technique et périmètre flou",
+    "borderline": true,
+    "score": 45,
+    "v": 10
+  },
+  "chargé de comptes indemnisation rc - cdd h/f|wtw": {
+    "keep": false,
+    "reason": "Gestion de sinistres RC en CDD : assurance sans lien climat, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "gestionnaire clientèle - h/f|icf habitat": {
+    "keep": false,
+    "reason": "Gestionnaire clientèle logement : poste support/gestion sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable développement des ventes f/h|savencia fromage and dairy foodservice": {
+    "keep": false,
+    "reason": "Développement des ventes foodservice : commercial pur, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior engineer, epc & project delivery|build": {
+    "keep": false,
+    "reason": "Senior Engineer EPC & Project Delivery : delivery d'infrastructures, sans lien climat explicite",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "responsable marketing|sproclub": {
+    "keep": false,
+    "reason": "Responsable marketing dans une école en ligne : hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "financial analyst and project coordinator – temporary|oecd": {
+    "keep": false,
+    "reason": "Poste financier/coordination temporaire à l'OCDE : finance, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "program associate, superhot rock geothermal|clean air task force": {
+    "keep": true,
+    "reason": "Program Associate au Clean Air Task Force, think tank climat influent, en télétravail : niveau Associate OK, sujet géothermie/énergie propre lié au climat, mais orienté programme/politique énergie plutôt qu'adaptation ou agro",
+    "borderline": true,
+    "score": 55,
     "v": 10
   }
 }
