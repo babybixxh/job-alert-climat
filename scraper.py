@@ -1254,6 +1254,81 @@ _OPENC_TITLE_HINT_RE = re.compile(
     r"juriste|comptable|communication|scientifique|expert|gestionnaire", re.I)
 
 
+_RCJ_BASE = "https://www.remoteclimatejobs.co"
+# Lieux acceptés pour un poste en télétravail : Europe / France / monde entier.
+_RCJ_LOC_OK_RE = re.compile(
+    r"anywhere|worldwide|global|location not specified|europe|european|\beu\b|"
+    r"\bemea\b|france|french|cet\b|cest\b", re.IGNORECASE)
+
+
+def search_remoteclimatejobs():
+    """Remote Climate Jobs (newsletter Beehiiv, éditions mardi/vendredi).
+    Seule la partie GRATUITE de chaque édition est lue (~5 offres) — le contenu
+    premium n'est pas récupéré. On garde les postes télétravail ouverts à
+    l'Europe / la France / « anywhere », sans exigence de visa US."""
+    from bs4 import BeautifulSoup
+    headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0"}
+    exclusions = get_exclusions()
+    jobs = []
+    try:
+        r = requests.get(_RCJ_BASE + "/", headers=headers, timeout=20)
+        if r.status_code != 200:
+            print(f"  Remote Climate Jobs → HTTP {r.status_code}")
+            return []
+        posts = []
+        for m in re.finditer(r'href="(/p/remote-climate-jobs-[^"]+)"', r.text):
+            if m.group(1) not in posts:
+                posts.append(m.group(1))
+        # Les 2 dernières éditions suffisent (run quotidien + dédup des déjà-vues).
+        for path in posts[:2]:
+            pr = requests.get(_RCJ_BASE + path, headers=headers, timeout=20)
+            if pr.status_code != 200:
+                print(f"  Remote Climate Jobs {path} → HTTP {pr.status_code}")
+                continue
+            soup = BeautifulSoup(pr.text, "html.parser")
+            found = kept = 0
+            for h3 in soup.find_all("h3"):
+                a = h3.find("a", href=True)
+                if not a:
+                    continue
+                text = " ".join(a.get_text(" ", strip=True).split())
+                if " @ " not in text or not a["href"].startswith("http"):
+                    continue
+                found += 1
+                title, company = [x.strip() for x in text.rsplit(" @ ", 1)]
+                loc, visa, salary = "", False, ""
+                for sib in h3.find_next_siblings():
+                    if sib.name in ("h2", "h3"):
+                        break
+                    st = " ".join(sib.get_text(" ", strip=True).split())
+                    if "Work remotely" in st:
+                        loc = st.replace("🌎", "").strip()
+                    elif "Visa required" in st:
+                        visa = True
+                    elif "💵" in st:
+                        salary = st.replace("💵", "").strip()
+                if visa or not _RCJ_LOC_OK_RE.search(loc):
+                    continue
+                if title_has_exclusion(title, exclusions):
+                    log_excluded(title, company, loc, "Remote Climate Jobs", "mot-clé exclu")
+                    continue
+                kept += 1
+                jobs.append({
+                    "id": a["href"],
+                    "title": clean_text(title),
+                    "company": company,
+                    "location": f"Télétravail ({loc.replace('Work remotely', '').strip(' ()') or 'remote'})",
+                    "url": a["href"],
+                    "description": "",
+                    "salary": "" if salary.lower().startswith("not disclosed") else salary,
+                    "source": "Remote Climate Jobs",
+                })
+            print(f"  Remote Climate Jobs {path} → {found} offre(s) gratuite(s), {kept} ouverte(s) Europe/anywhere")
+    except Exception as e:
+        print(f"  EXCEPTION Remote Climate Jobs: {e}")
+    return jobs
+
+
 def search_open_c():
     """Fondation Open-C (Marseille, sciences de l'océan) : petite structure
     suivie, sa page carrières est scrapée directement. Entreprise ciblée
@@ -2899,7 +2974,7 @@ SOURCE_COLORS = {
     "ESS": "#5a8f3c", "Remote EU": "#1f7a99", "APEC": "#e2001a",
     "Greenhouse": "#1f8a5c", "Lever": "#5a4fcf", "LinkedIn": "#0a66c2",
     "ReliefWeb": "#c8102e", "SmartRecruiters": "#00b6b0", "UNjobs": "#009edb",
-    "Open-C": "#0a7d8c",
+    "Open-C": "#0a7d8c", "Remote Climate Jobs": "#2e7d32",
 }
 
 
@@ -3404,7 +3479,8 @@ if __name__ == "__main__":
                search_service_public, search_ess, search_remotive,
                search_arbeitnow, search_climatebase, search_apec,
                search_greenhouse, search_lever, search_reliefweb,
-               search_smartrecruiters, search_unjobs, search_open_c):
+               search_smartrecruiters, search_unjobs, search_open_c,
+               search_remoteclimatejobs):
         tasks.append((fn, ()))
 
     all_jobs = []
