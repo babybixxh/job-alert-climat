@@ -7,16 +7,11 @@ jobs:
   probe:
     runs-on: ubuntu-latest
     steps:
-      - name: Probe
+      - name: Probe post
         run: |
           UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0"
-          for u in https://www.remoteclimatejobs.co/ https://www.remoteclimatejobs.co/rss https://www.remoteclimatejobs.co/feed https://www.remoteclimatejobs.co/jobs.rss https://www.remoteclimatejobs.co/sitemap.xml https://www.remoteclimatejobs.co/robots.txt; do
-            echo "=== $u"; curl -sSL -A "$UA" -m 30 -o /tmp/p -w "HTTP %{http_code} type=%{content_type} size=%{size_download} final=%{url_effective}\n" "$u"; head -c 600 /tmp/p | tr '\n' ' '; echo
-          done
-          curl -sSL -A "$UA" -m 30 https://www.remoteclimatejobs.co/ -o home.html
-          echo "=== generator/platform"; grep -oiE '<meta[^>]+generator[^>]*>|webflow|niceboard|jobboardly|softr|bubble|ghost|airtable|next/|_next|nuxt|wix|framer|squarespace' home.html | sort | uniq -c | head -20
-          echo "=== alternate links"; grep -oiE '<link[^>]+(rss|atom|alternate)[^>]*>' home.html | head
-          echo "=== job-like links"; grep -oE 'href="[^"]*(job|position|opening|role)[^"]*"' home.html | sort | uniq -c | sort -rn | head -40
-          echo "=== link count"; grep -oE 'href="[^"]+"' home.html | wc -l
-          echo "=== text sample"; python3 -c "import re,html;t=open('home.html',encoding='utf-8',errors='ignore').read();t=re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>',' ',t);t=re.sub(r'<[^>]+>','\n',t);t=html.unescape(t);ls=[l.strip() for l in t.split('\n') if l.strip()];print('\n'.join(ls[:150]))"
-          echo "=== first job snippet"; python3 -c "import re;t=open('home.html',encoding='utf-8',errors='ignore').read();m=re.search(r'href=\"[^\"]*/(job|jobs|position)s?/[^\"]+\"',t);print(t[max(0,m.start()-1200):m.start()+1500] if m else 'NO JOB LINK')"
+          curl -sSL -A "$UA" -m 30 https://www.remoteclimatejobs.co/p/remote-climate-jobs-december-11th-2026 -o post.html -w "HTTP %{http_code} size=%{size_download}\n"
+          echo "=== paywall hints"; grep -oiE 'premium[^<]{0,80}|upgrade[^<]{0,60}|subscribe to read[^<]{0,40}|paywall' post.html | sort | uniq -c | head
+          echo "=== external links"; grep -oE 'href="https?://[^"]+"' post.html | grep -viE 'remoteclimatejobs|beehiiv|linkedin.com/company/remote|twitter|facebook|instagram' | sort | uniq | head -60
+          echo "=== text"; python3 -c "import re,html;t=open('post.html',encoding='utf-8',errors='ignore').read();t=re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>',' ',t);t=re.sub(r'<[^>]+>','\n',t);t=html.unescape(t);ls=[l.strip() for l in t.split('\n') if l.strip()];print('\n'.join(ls[:220]))"
+          echo "=== first external job snippet"; python3 -c "import re;t=open('post.html',encoding='utf-8',errors='ignore').read();ms=[m for m in re.finditer(r'href=\"https?://(?!www.remoteclimatejobs)[^\"]+\"',t)];m=ms[5] if len(ms)>5 else None;print(t[max(0,m.start()-900):m.start()+700] if m else 'none')"
