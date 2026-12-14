@@ -1,29 +1,5 @@
 [
   {
-    "id": "https://fr.linkedin.com/jobs/view/consultant-senior-d%C3%A9carbonation-du-num%C3%A9rique-h-f-at-davidson-consulting-4183122301",
-    "title": "Consultant Senior Décarbonation du Numérique (H/F)",
-    "company": "Davidson consulting",
-    "location": "Île-de-France, France",
-    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-d%C3%A9carbonation-du-num%C3%A9rique-h-f-at-davidson-consulting-4183122301",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": false,
-    "score": 82,
-    "is_new": false
-  },
-  {
-    "id": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-eau-energie-et-carbone-cdi-hf-paris-9e-at-greenflex-4495097724",
-    "title": "Consultant senior Industrie - Eau, Energie et carbone (CDI) - HF - Paris 9e",
-    "company": "GreenFlex",
-    "location": "Ville de Paris",
-    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-eau-energie-et-carbone-cdi-hf-paris-9e-at-greenflex-4495097724",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": false,
-    "score": 80,
-    "is_new": false
-  },
-  {
     "id": "https://fr.linkedin.com/jobs/view/charg%C3%A9-d-%C3%A9tudes-environnementales-at-oasiis-4498760476",
     "title": "Chargé d'études environnementales",
     "company": "OASIIS",
@@ -60,6 +36,30 @@
     "is_new": false
   },
   {
+    "id": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-de-mission-pilotage-de-l-irrigation-et-gestion-de-l-eau-h-f-4499309212",
+    "title": "Chargé(e) de mission pilotage de l'irrigation et gestion de l'eau (H/F)",
+    "company": "CENTRE DE RESSOURCE ET D INNOVATION POUR",
+    "location": "Carpentras",
+    "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-e-de-mission-pilotage-de-l-irrigation-et-gestion-de-l-eau-h-f-4499309212",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": true,
+    "score": 50,
+    "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-eau-energie-et-carbone-cdi-hf-paris-9e-at-greenflex-4495097724",
+    "title": "Consultant senior Industrie - Eau, Energie et carbone (CDI) - HF - Paris 9e",
+    "company": "GreenFlex",
+    "location": "Ville de Paris",
+    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-eau-energie-et-carbone-cdi-hf-paris-9e-at-greenflex-4495097724",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 80,
+    "is_new": false
+  },
+  {
     "id": "https://fr.linkedin.com/jobs/view/consultant-senior-energie-f-h-at-y%C3%A9l%C3%A9-consulting-4501542498",
     "title": "Consultant senior - Energie F/H",
     "company": "Yélé Consulting",
@@ -72,15 +72,15 @@
     "is_new": false
   },
   {
-    "id": "https://fr.linkedin.com/jobs/view/manager-transition-environnementale-et-%C3%A9conomique-h-f-at-julhiet-sterwen-4499418307",
-    "title": "Manager Transition Environnementale et Économique H/F",
-    "company": "julhiet sterwen",
-    "location": "Paris",
-    "url": "https://fr.linkedin.com/jobs/view/manager-transition-environnementale-et-%C3%A9conomique-h-f-at-julhiet-sterwen-4499418307",
+    "id": "https://fr.linkedin.com/jobs/view/consultant-senior-d%C3%A9carbonation-du-num%C3%A9rique-h-f-at-davidson-consulting-4183122301",
+    "title": "Consultant Senior Décarbonation du Numérique (H/F)",
+    "company": "Davidson consulting",
+    "location": "Île-de-France, France",
+    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-d%C3%A9carbonation-du-num%C3%A9rique-h-f-at-davidson-consulting-4183122301",
     "description": "",
     "source": "LinkedIn",
     "borderline": false,
-    "score": 80,
+    "score": 82,
     "is_new": false
   },
   {
@@ -96,18 +96,6 @@
     "is_new": false
   },
   {
-    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4499701150",
-    "title": "Chef de projet carbone (H/F)",
-    "company": "SIAAP",
-    "location": "Paris",
-    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4499701150",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": false,
-    "score": 78,
-    "is_new": false
-  },
-  {
     "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4500579678",
     "title": "Chef de projet carbone (H/F)",
     "company": "SYNDICAT INTERDEPARTEMENTAL POUR L ASSAI",
@@ -120,17 +108,15 @@
     "is_new": false
   },
   {
-    "id": "5999949114",
-    "title": "Chargé(e) de mission « Transition environnementale et résilience » H/F",
-    "company": "Choisir le Service Public",
-    "location": "Paris, Ile-de-France",
-    "url": "https://www.adzuna.fr/details/5999949114?utm_medium=api&utm_source=ae8a5ffa",
-    "description": "Informations générales Organisme de rattachement DIE-2A Doctrine et stratégie de l'immobilier de l'Etat Référence MEF_2026-34298 Date de début de diff...",
-    "salary": "",
-    "date": "2026-12-11T18:10:06Z",
-    "source": "Adzuna",
+    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4499701150",
+    "title": "Chef de projet carbone (H/F)",
+    "company": "SIAAP",
+    "location": "Paris",
+    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4499701150",
+    "description": "",
+    "source": "LinkedIn",
     "borderline": false,
-    "score": 72,
+    "score": 78,
     "is_new": false
   },
   {
@@ -143,6 +129,20 @@
     "source": "LinkedIn",
     "borderline": false,
     "score": 75,
+    "is_new": false
+  },
+  {
+    "id": "6003084302",
+    "title": "Experte - Expert Métier - Performance Énergétique H/F",
+    "company": "ENGIE",
+    "location": "Bouc-Bel-Air, Aix-en-Provence",
+    "url": "https://www.adzuna.fr/details/6003084302?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "Experte/Expert Métier - Performance Énergétique (H/F) Chez ENGIE, nous construisons chaque jour les infrastructures énergétiques de demain. Au sein de...",
+    "salary": "",
+    "date": "2026-12-14T04:39:39Z",
+    "source": "Adzuna",
+    "borderline": true,
+    "score": 45,
     "is_new": false
   },
   {
@@ -323,20 +323,6 @@
     "is_new": false
   },
   {
-    "id": "6003084302",
-    "title": "Experte - Expert Métier - Performance Énergétique H/F",
-    "company": "ENGIE",
-    "location": "Bouc-Bel-Air, Aix-en-Provence",
-    "url": "https://www.adzuna.fr/details/6003084302?utm_medium=api&utm_source=ae8a5ffa",
-    "description": "Experte/Expert Métier - Performance Énergétique (H/F) Chez ENGIE, nous construisons chaque jour les infrastructures énergétiques de demain. Au sein de...",
-    "salary": "",
-    "date": "2026-12-14T04:39:39Z",
-    "source": "Adzuna",
-    "borderline": true,
-    "score": 45,
-    "is_new": true
-  },
-  {
     "id": "https://clean-air-task-force.breezy.hr/p/5945d4cea249-program-associate-superhot-rock-geothermal",
     "title": "Program Associate, Superhot Rock Geothermal",
     "company": "Clean Air Task Force",
@@ -347,6 +333,6 @@
     "source": "Remote Climate Jobs",
     "borderline": true,
     "score": 55,
-    "is_new": true
+    "is_new": false
   }
 ]

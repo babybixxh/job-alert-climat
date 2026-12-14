@@ -1,53 +1,4 @@
 {
-  "chargé de mission mobilité durable f/h|agence locale de l energie et du climat du departement de la loire": {
-    "keep": true,
-    "reason": "Chargé de mission mobilité durable : poste en collectivité publique, niveau senior, lié à la transition écologique (localisation Loire, hors PACA mais pertinent pour son ouverture aux agences publiques).",
-    "borderline": false,
-    "score": 65,
-    "v": 10
-  },
-  "account manager senior – portefeuille clients f/h|jalios": {
-    "keep": false,
-    "reason": "Poste commercial pur (portefeuille clients), hors climat/développement durable",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé de mission mobilité durable f/h|actu environnement": {
-    "keep": false,
-    "reason": "Poste technique (Ingénieur HVAC) sans dimension conseil/stratégie climat. Rejeté car hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé(e) de communication|oecd": {
-    "keep": false,
-    "reason": "Chargé(e) de communication : poste communication générique, hors sujet.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "communications officer|oecd": {
-    "keep": false,
-    "reason": "Communications Officer : idem.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "product strategist|searoutes": {
-    "keep": true,
-    "reason": "Poste hybride produit/conseil climat (Product Strategist) chez un éditeur de solutions maritimes (Searoutes) — rôle technique et stratégique aligné avec son profil ingénieur + conseil carbone. Lieu Marseille (PACA) = élargissement des critères.",
-    "borderline": false,
-    "score": 85,
-    "v": 9
-  },
-  "consultant concertation (environnement)|egis en france": {
-    "keep": false,
-    "reason": "Consultant concertation environnementale (Egis) — poste trop générique (concertation) et sans lien clair avec climat/stratégie carbone. Même si lieu PACA, pas de filtre 'stratégie climat'.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "group environmental transition analyst (f/h) cdi|unibail-rodamco-westfield": {
     "keep": false,
     "reason": "Group Environmental Transition Analyst (Unibail-Rodamco-Westfield) — poste interne en entreprise (scope 1/2, pas scope 3/FLAG ou stratégie climat avancée). Niveau junior/confirmé mais hors cible (RSE générique).",
@@ -5230,10 +5181,10 @@
   },
   "senior sales engineer|veeamsoftware": {
     "keep": false,
-    "reason": "Poste technique (Sales Engineer) hors climat (Veeam = data backup).",
+    "reason": "Sales Engineer chez Veeam (sauvegarde de données) : aucun lien avec le climat/la durabilité",
     "borderline": false,
     "score": 0,
-    "v": 9
+    "v": 10
   },
   "sap fi einvoicing france expert (freelance, remote)|sidekick network gmbh & co. kg": {
     "keep": false,
@@ -20997,6 +20948,55 @@
     "reason": "Program Associate au Clean Air Task Force, think tank climat influent, en télétravail : niveau Associate OK, sujet géothermie/énergie propre lié au climat, mais orienté programme/politique énergie plutôt qu'adaptation ou agro",
     "borderline": true,
     "score": 55,
+    "v": 10
+  },
+  "consultant senior - conseil & stratégie esg / rep (min 2 ans d'expérience)|ecomètis": {
+    "keep": true,
+    "reason": "Consultant senior conseil & stratégie ESG/REP à Paris : conseil, niveau 2 ans+ adapté, mais ESG/REP (responsabilité élargie du producteur) plus générique que climat, sans angle carbone explicite",
+    "borderline": true,
+    "score": 55,
+    "v": 10
+  },
+  "esg reporting specialist|scor": {
+    "keep": false,
+    "reason": "ESG Reporting Specialist en réassureur : reporting/compliance RSE sans dimension climat explicite, à Paris, hors cible",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé.e de missions amo conseil environnement - pantin (cdi) - f/h|arep": {
+    "keep": true,
+    "reason": "Chargé de missions AMO conseil environnement chez AREP (Paris/Pantin) : conseil environnemental en bureau d'études, pertinent mais pas clairement climat/stratégie, niveau incertain",
+    "borderline": true,
+    "score": 50,
+    "v": 10
+  },
+  "senior pre-sales engineer|veeamsoftware": {
+    "keep": false,
+    "reason": "Pre-Sales Engineer chez Veeam (sauvegarde de données) : aucun lien avec le climat/la durabilité",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior gca infrastructure engineer (m/w/d)|virtual7 gmbh": {
+    "keep": false,
+    "reason": "Poste infrastructure IT, dev/ops pur, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "cloud devsecops engineer – software supply chain security (m/w/d)|virtual7 gmbh": {
+    "keep": false,
+    "reason": "DevSecOps engineer : dev/ops pur, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior service mesh engineer – linkerd & multicluster (m/w/d)|virtual7 gmbh": {
+    "keep": false,
+    "reason": "Service Mesh Engineer : dev/ops pur, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
     "v": 10
   }
 }
