@@ -1,186 +1,4 @@
 {
-  "group environmental transition analyst (f/h) cdi|unibail-rodamco-westfield": {
-    "keep": false,
-    "reason": "Group Environmental Transition Analyst (Unibail-Rodamco-Westfield) — poste interne en entreprise (scope 1/2, pas scope 3/FLAG ou stratégie climat avancée). Niveau junior/confirmé mais hors cible (RSE générique).",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant expérimenté en energie et utilities f/h|pwc france": {
-    "keep": false,
-    "reason": "Consultant énergie/utilities (PwC) — poste trop large (énergie) sans focus climat/risque physique. Niveau senior mais hors cible thématique.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "pmo fundings h/f|scalian": {
-    "keep": false,
-    "reason": "PMO Fundings : poste administratif/gestion de projet générique.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "consultant - hr & transformation|sia": {
-    "keep": false,
-    "reason": "Consultant Business Transformation : pas de lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé(e) d'accompagnement / consultant(e) conduite du changement erp (ifs) (f/h)|guaraní": {
-    "keep": false,
-    "reason": "Chargé d'Accompagnement ERP (GUARANÍ) — poste RH/transformation générique. Paris strict = rejet.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant senior en change management f/h - paris|ey": {
-    "keep": false,
-    "reason": "Consultant senior Change Management (EY) — poste RH/transformation générique. Paris strict = rejet.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant people & change / transformations sociales|toast": {
-    "keep": false,
-    "reason": "Consultant People & Change (Toast) — poste RH pur sans lien climat. Paris strict = rejet.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé de produits informatique f/h - air france klm|aerocontact.com": {
-    "keep": false,
-    "reason": "Chargé de Produits Informatique (Air France KLM) — poste technique pur (IT) sans lien climat. Lieu PACA mais hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "corporate automation ops|alan": {
-    "keep": false,
-    "reason": "Corporate Automation Ops (Alan) — poste technique/ops pur sans lien climat. Lieu PACA mais hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "hbce esg climate and nature risk manager (f/m/d)|hsbc": {
-    "keep": true,
-    "reason": "HBCE ESG Climate and Nature Risk Manager (HSBC) — poste climat/risque physique en finance (nature risk) — lien climat direct. Niveau senior mais hors Paris strict (Courbevoie = Île-de-France éligible).",
-    "borderline": false,
-    "score": 75,
-    "v": 9
-  },
-  "hbce esg risk generalist (f/m/d)|hsbc": {
-    "keep": false,
-    "reason": "HBCE ESG Risk Generalist (HSBC) — poste ESG générique (pas focus climat spécifique). Île-de-France mais hors cible thématique.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "cost controller|parlym": {
-    "keep": false,
-    "reason": "Cost Controller sans lien climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé-e de mission évaluation environnementale - icpe|choisir le service public": {
-    "keep": true,
-    "reason": "Chargé d’études actuarielles IARD (AXA) — poste technique (actuariat) mais AXA Climate est une entreprise ciblée. Cependant, le poste est purement technique (pas hybride conseil/produit) — borderline mais gardé car AXA est une cible potentielle.",
-    "borderline": false,
-    "score": 65,
-    "v": 9
-  },
-  "chargé d’études actuarielles iard dab f/h - cdd|axa en france": {
-    "keep": false,
-    "reason": "STAGIAIRE QUALITE (Carrefour) — stage = rejet absolu.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "stagiaire qualite|carrefour": {
-    "keep": false,
-    "reason": "Business Analyst (SII Group) — poste technique pur (business analysis) sans lien climat. Lieu PACA mais hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "consultant data scientist - energie & infrastructures - h/f|yélé consulting": {
-    "keep": false,
-    "reason": "Chargé d'études de prix (Eiffage Énergie) — poste technique/finance pur. Lieu PACA mais hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "project planner (f/h)|amentum": {
-    "keep": false,
-    "reason": "Project Planner terrain sans lien avec le climat ou la stratégie.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé d'études techniques fh|eiffage énergie systèmes": {
-    "keep": false,
-    "reason": "Poste technique (GTB/automaticien), pas de lien avec climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "sustainability performance manager (f/h) - cdi|unibail-rodamco-westfield": {
-    "keep": false,
-    "reason": "RSE générique (Sustainability Performance Manager), pas de focus climat/carbone stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé de mission transition écologique h/f|cnam": {
-    "keep": false,
-    "reason": "Poste santé environnement (pas climat/stratégie), hors cible",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé d'études gtb - automaticien (h/f)|metiga": {
-    "keep": false,
-    "reason": "Poste technique (GTB/automaticien), pas de lien avec climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "coordinateur environnement - secteur est (h/f)|grand paris seine & oise": {
-    "keep": false,
-    "reason": "Coordinateur environnement en collectivité (PACA) mais titre trop générique, pas de focus climat stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "renfort - coordinateur environnement - secteur centre (h/f)|grand paris seine & oise": {
-    "keep": false,
-    "reason": "Coordinateur environnement en collectivité (PACA) mais titre trop générique, pas de focus climat stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "coordinateur environnement - secteur est (h/f)|la gazette des communes": {
-    "keep": false,
-    "reason": "Coordinateur environnement en collectivité (PACA) mais titre trop générique, pas de focus climat stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé(e) de mission métiers, transition énergétique & innovation f/h|federation regionale du batiment paca": {
-    "keep": true,
-    "reason": "Poste en PACA (Marseille) sur transition énergétique/innovation dans le bâtiment, mais titre trop générique (pas climat pur)",
-    "borderline": true,
-    "score": 50,
-    "v": 9
-  },
-  "chef(fe) de projet transparence 2.0 (f/h)|aroma-zone": {
-    "keep": false,
-    "reason": "Poste technique (transparence 2.0), pas de lien avec climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "idex - responsable de site itinérant·e h/f|michael page": {
     "keep": false,
     "reason": "Poste opérationnel (Responsable de site itinérant), pas de lien avec climat/stratégie",
@@ -20995,6 +20813,188 @@
   "senior service mesh engineer – linkerd & multicluster (m/w/d)|virtual7 gmbh": {
     "keep": false,
     "reason": "Service Mesh Engineer : dev/ops pur, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé de projet agricole risques climatiques h/f|credit agricole cib": {
+    "keep": true,
+    "reason": "Chargé de projet agricole risques climatiques : sweet spot agro × risque climatique physique (assurance Pacifica/CA), Paris ; niveau à vérifier",
+    "borderline": true,
+    "score": 62,
+    "v": 10
+  },
+  "chef de projet senior, transformation digitale des services à l'environnement|veolia | ingénierie & conseil": {
+    "keep": false,
+    "reason": "Transformation digitale des services environnement : pas de dimension climat centrale, orienté IT/digital",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "analyste/enquêteur - marchés de gros de l’énergie|commission de régulation de l'énergie": {
+    "keep": false,
+    "reason": "Analyste/enquêteur marchés de gros de l'énergie : surveillance de marché/régulation, pas climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "formateur en agriculture urbaine à l'ecole de la transition écologique de paris  (h/f)|ecole de la transition écologique de paris": {
+    "keep": false,
+    "reason": "Formateur agriculture urbaine : pédagogie/formation, CDD remplacement, hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "un chef de projet stratégie énergie climat (h/f)|alec-mve": {
+    "keep": true,
+    "reason": "Chef de projet stratégie énergie climat en agence locale (ALEC), CDI ; stratégie climat territoriale, Paris/IDF",
+    "borderline": false,
+    "score": 72,
+    "v": 10
+  },
+  "chef.fe de projet infrastructures et mobilités f/h|setec organisation": {
+    "keep": false,
+    "reason": "Infrastructures et mobilités, conduite d'opération transport : pas climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "course instructor - global environmental policy (based in nice area)|ciee nice": {
+    "keep": false,
+    "reason": "Course Instructor : enseignement, pas conseil/stratégie climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chef(fe) de projet amélioration de la performance industrielle et environnementale (h/f)|fareva": {
+    "keep": true,
+    "reason": "Performance industrielle et environnementale : dimension environnement, angle climat/décarbonation à vérifier ; Paris",
+    "borderline": true,
+    "score": 50,
+    "v": 10
+  },
+  "chef.fe de projet décarbonation industrie f/h|ademe": {
+    "keep": true,
+    "reason": "Chef de projet décarbonation industrie à l'ADEME : agence publique, cœur de cible",
+    "borderline": false,
+    "score": 85,
+    "v": 10
+  },
+  "coordinateur.rice du pôle logistique f/h|ademe": {
+    "keep": false,
+    "reason": "Coordination du pôle logistique interne : fonction support, pas climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "coordinateur d'affaires internationales - cdi h/f|wtw": {
+    "keep": false,
+    "reason": "Coordination affaires internationales assurance : administratif, pas climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "cdp court - chargé.e de projet si et/ou d'application - caisse des dépôts et consignations|caisse des dépôts et consignations": {
+    "keep": false,
+    "reason": "Chargé de projet SI : IT, pas climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "analyste risques financiers - pole territorial sud-ouest f/h|caisse des dépôts groupe": {
+    "keep": false,
+    "reason": "Analyste risques financiers : finance, pas climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "concepteur technico-fonctionnel crm f/h|banque de france": {
+    "keep": false,
+    "reason": "Concepteur CRM : IT, pas climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "un·e chef·fe de projet stratégie énergie climat|alec-mve": {
+    "keep": true,
+    "reason": "Chef de projet stratégie énergie climat ALEC-MVE (doublon de l'offre 4), stratégie climat territoriale",
+    "borderline": false,
+    "score": 70,
+    "v": 10
+  },
+  "ai online growth marketing manager (m/w/d) für tax saas startup|boring.legal gmbh": {
+    "keep": false,
+    "reason": "Growth marketing, SaaS fiscal, Berlin : hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "senior consultant sap – retail, public & utilities (m/w/d)|mi.ro personalvermittlung": {
+    "keep": false,
+    "reason": "Consultant SAP : pas climat, Berlin",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "solutions manager emea - lifecycle & professional services|tes amm central europe gmbh": {
+    "keep": false,
+    "reason": "Solutions Manager IT services : pas climat",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "médecin|oecd": {
+    "keep": false,
+    "reason": "Poste médical : hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "medical doctor|oecd": {
+    "keep": false,
+    "reason": "Poste médical : hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "compensation and benefits officer|oecd": {
+    "keep": false,
+    "reason": "Poste RH (rémunération et avantages), hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "chargé(e) des rémunération et des avantages sociaux|oecd": {
+    "keep": false,
+    "reason": "Poste RH (rémunération et avantages sociaux), hors profil",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "gestionnaires de projet – stratégie relative à l’environnement de travail et maintenance des sites|oecd": {
+    "keep": false,
+    "reason": "Gestion de projet environnement de travail et maintenance de sites, sans dimension climat ni stratégie ; poste facility/ops",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "project managers – workplace strategy and site maintenance units|oecd": {
+    "keep": false,
+    "reason": "Project Managers workplace strategy et maintenance de sites : facility/ops, sans lien climat central",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "ingénieur·e(s) de projet|oecd": {
+    "keep": false,
+    "reason": "Ingénieur de projet technique (bâtiment/infrastructure), sans lien explicite avec le climat ; poste technique/maintenance",
+    "borderline": false,
+    "score": 0,
+    "v": 10
+  },
+  "project engineers|oecd": {
+    "keep": false,
+    "reason": "Project Engineers : poste technique de projet sur sites, sans lien explicite avec le climat",
     "borderline": false,
     "score": 0,
     "v": 10
