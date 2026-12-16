@@ -1,17 +1,5 @@
 [
   {
-    "id": "https://fr.linkedin.com/jobs/view/consultant-senior-d%C3%A9carbonation-du-num%C3%A9rique-h-f-at-davidson-consulting-4183122301",
-    "title": "Consultant Senior Décarbonation du Numérique (H/F)",
-    "company": "Davidson consulting",
-    "location": "Île-de-France, France",
-    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-d%C3%A9carbonation-du-num%C3%A9rique-h-f-at-davidson-consulting-4183122301",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": false,
-    "score": 82,
-    "is_new": false
-  },
-  {
     "id": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-eau-energie-et-carbone-cdi-hf-paris-9e-at-greenflex-4495097724",
     "title": "Consultant senior Industrie - Eau, Energie et carbone (CDI) - HF - Paris 9e",
     "company": "GreenFlex",
@@ -20,19 +8,19 @@
     "description": "",
     "source": "LinkedIn",
     "borderline": false,
-    "score": 80,
+    "score": 72,
     "is_new": false
   },
   {
-    "id": "https://fr.linkedin.com/jobs/view/charg%C3%A9-d-%C3%A9tudes-environnementales-at-oasiis-4498760476",
-    "title": "Chargé d'études environnementales",
-    "company": "OASIIS",
-    "location": "Aubagne",
-    "url": "https://fr.linkedin.com/jobs/view/charg%C3%A9-d-%C3%A9tudes-environnementales-at-oasiis-4498760476",
+    "id": "https://fr.linkedin.com/jobs/view/consultant-s%C3%A9nior-en-strat%C3%A9gie-et-transformation-secteur-energie-h-f-at-inetum-4492043839",
+    "title": "Consultant sénior en stratégie et transformation - secteur Energie H/F",
+    "company": "Inetum",
+    "location": "Saint-Ouen-l'Aumône",
+    "url": "https://fr.linkedin.com/jobs/view/consultant-s%C3%A9nior-en-strat%C3%A9gie-et-transformation-secteur-energie-h-f-at-inetum-4492043839",
     "description": "",
     "source": "LinkedIn",
     "borderline": true,
-    "score": 45,
+    "score": 55,
     "is_new": false
   },
   {
@@ -44,32 +32,60 @@
     "description": "",
     "source": "LinkedIn",
     "borderline": false,
-    "score": 80,
+    "score": 70,
     "is_new": false
   },
   {
-    "id": "https://fr.linkedin.com/jobs/view/consultant-concertation-environnement-at-egis-en-france-4501337335",
-    "title": "Consultant Concertation & Environnement",
-    "company": "Egis en France",
-    "location": "Marseille",
-    "url": "https://fr.linkedin.com/jobs/view/consultant-concertation-environnement-at-egis-en-france-4501337335",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": true,
-    "score": 50,
-    "is_new": false
+    "id": "6005733453",
+    "title": "Chargé de projet agricole risques climatiques H/F",
+    "company": "Crédit Agricole Assurances",
+    "location": "Paris, Ile-de-France",
+    "url": "https://www.adzuna.fr/details/6005733453?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "Pacifica, notre entité d'assurances Dommages, protège chaque client face aux aléas de la vie dans une démarche globale allant de la prévention à l'ind...",
+    "salary": "",
+    "date": "2026-12-16T04:58:21Z",
+    "source": "Adzuna",
+    "borderline": false,
+    "score": 88,
+    "is_new": true
   },
   {
-    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4500579678",
+    "id": "6005441073",
+    "title": "Chargé de projet agricole risques climatiques H/F",
+    "company": "Credit Agricole CIB",
+    "location": "Paris, Ile-de-France",
+    "url": "https://www.adzuna.fr/details/6005441073?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "Pacifica, notre entit\\u00e9 d\\u2019assurances Dommages, prot\\u00e8ge chaque client face aux al\\u00e9as de la vie dans une d\\u00e9marche globale allant...",
+    "salary": "",
+    "date": "2026-12-15T23:24:17Z",
+    "source": "Adzuna",
+    "borderline": false,
+    "score": 86,
+    "is_new": true
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4499701150",
     "title": "Chef de projet carbone (H/F)",
-    "company": "SYNDICAT INTERDEPARTEMENTAL POUR L ASSAI",
-    "location": "Paris et périphérie",
-    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4500579678",
+    "company": "SIAAP",
+    "location": "Paris",
+    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4499701150",
     "description": "",
     "source": "LinkedIn",
     "borderline": false,
-    "score": 72,
+    "score": 82,
     "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/analyste-%C3%A9conomie-finance-climat-h-f-at-banque-de-france-4497983594",
+    "title": "Analyste économie finance climat H/F",
+    "company": "Banque de France",
+    "location": "Paris",
+    "url": "https://fr.linkedin.com/jobs/view/analyste-%C3%A9conomie-finance-climat-h-f-at-banque-de-france-4497983594",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 85,
+    "is_new": true
   },
   {
     "id": "5999949114",
@@ -82,8 +98,20 @@
     "date": "2026-12-11T18:10:06Z",
     "source": "Adzuna",
     "borderline": false,
-    "score": 72,
+    "score": 74,
     "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/amo-environnement-%E2%80%93-ferroviaire-h-f-at-oxiam-4480791260",
+    "title": "AMO Environnement – Ferroviaire (H/F)",
+    "company": "Oxiam",
+    "location": "Marseille",
+    "url": "https://fr.linkedin.com/jobs/view/amo-environnement-%E2%80%93-ferroviaire-h-f-at-oxiam-4480791260",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": true,
+    "score": 50,
+    "is_new": true
   },
   {
     "id": "9383478",
@@ -98,6 +126,30 @@
     "is_new": false
   },
   {
+    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4500579678",
+    "title": "Chef de projet carbone (H/F)",
+    "company": "SYNDICAT INTERDEPARTEMENTAL POUR L ASSAI",
+    "location": "Paris et périphérie",
+    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4500579678",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 78,
+    "is_new": false
+  },
+  {
+    "id": "https://recrutement.ademe.fr/offre-de-emploi/emploi-chef-fe-de-projet-decarbonation-industrie-f-h_4935.aspx",
+    "title": "Chef.fe de projet Décarbonation Industrie F/H",
+    "company": "ADEME",
+    "location": "France",
+    "url": "https://recrutement.ademe.fr/offre-de-emploi/emploi-chef-fe-de-projet-decarbonation-industrie-f-h_4935.aspx",
+    "description": "",
+    "source": "ADEME",
+    "borderline": false,
+    "score": 72,
+    "is_new": false
+  },
+  {
     "id": "https://recrutement.ademe.fr/offre-de-emploi/emploi-chef-fe-de-projet-transition-ecologique-f-h_4926.aspx",
     "title": "Chef.fe de projet transition écologique F/H",
     "company": "ADEME",
@@ -105,9 +157,21 @@
     "url": "https://recrutement.ademe.fr/offre-de-emploi/emploi-chef-fe-de-projet-transition-ecologique-f-h_4926.aspx",
     "description": "",
     "source": "ADEME",
-    "borderline": false,
-    "score": 90,
+    "borderline": true,
+    "score": 55,
     "is_new": false
+  },
+  {
+    "id": "https://recrutement.ademe.fr/offre-de-emploi/emploi-charge-e-de-mission-electrification-des-engins-agricoles-f-h_4922.aspx",
+    "title": "Chargé.e de mission Électrification des engins agricoles F/H",
+    "company": "ADEME",
+    "location": "France",
+    "url": "https://recrutement.ademe.fr/offre-de-emploi/emploi-charge-e-de-mission-electrification-des-engins-agricoles-f-h_4922.aspx",
+    "description": "",
+    "source": "ADEME",
+    "borderline": false,
+    "score": 68,
+    "is_new": true
   },
   {
     "id": "https://recrutement.ademe.fr/offre-de-emploi/emploi-charge-e-de-mission-evaluation-environnementale-f-h_4928.aspx",
@@ -118,33 +182,31 @@
     "description": "",
     "source": "ADEME",
     "borderline": true,
-    "score": 62,
+    "score": 58,
     "is_new": false
   },
   {
-    "id": "5980255731",
-    "title": "Senior Product Manager H/F",
-    "company": "Ecovadis",
-    "location": "Paris, Ile-de-France",
-    "url": "https://www.adzuna.fr/details/5980255731?utm_medium=api&utm_source=ae8a5ffa",
-    "description": "As a Senior Product Manager for one of our Strategic Use Cases, you will own that use case end-to-end - from the customer problem and the data it depe...",
-    "source": "Adzuna",
-    "company_watch": true,
+    "id": "https://jobs.makesense.org/fr/jobs/alec-mve-une-cheffe-de-projet-strategie-energie-climat-is0niC16v90CbnfRcCyD#source=search",
+    "title": "Un·e chef·fe de projet stratégie énergie climat",
+    "company": "ALEC-MVE",
+    "location": "France",
+    "url": "https://jobs.makesense.org/fr/jobs/alec-mve-une-cheffe-de-projet-strategie-energie-climat-is0niC16v90CbnfRcCyD#source=search",
+    "description": "",
+    "source": "JTMS",
     "borderline": true,
     "score": 62,
     "is_new": false
   },
   {
-    "id": "6004753645",
-    "title": "Consultant Environnement – Chef de projet expérimenté dans le domaine des Data Centres",
-    "company": "Ramboll",
-    "location": "Rhône, Auvergne-Rhône-Alpes",
-    "url": "https://www.adzuna.fr/details/6004753645?utm_medium=api&utm_source=ae8a5ffa",
-    "description": "Description Du Poste Êtes‑vous enthousiaste à l'idée d'accompagner la réalisation de projets de développement dans les secteurs des Data Centers, de l...",
-    "source": "Adzuna",
-    "company_watch": true,
-    "borderline": false,
-    "score": 85,
+    "id": "https://jobs.makesense.org/fr/jobs/demarche-verte-devenez-acteur-de-la-transition-ecologique-des-entreprises-de-votre-territoire-5Yj7EH6CE0QTcFaLxxiY#source=search",
+    "title": "Devenez acteur de la transition écologique des entreprises de votre territoire !",
+    "company": "Démarche Verte",
+    "location": "Aix-en-Provence",
+    "url": "https://jobs.makesense.org/fr/jobs/demarche-verte-devenez-acteur-de-la-transition-ecologique-des-entreprises-de-votre-territoire-5Yj7EH6CE0QTcFaLxxiY#source=search",
+    "description": "",
+    "source": "JTMS",
+    "borderline": true,
+    "score": 52,
     "is_new": false
   },
   {
@@ -155,20 +217,8 @@
     "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-de-projet-eau-et-climat---sm-du-bassin-des-sorgues-reference-O084261123000116/",
     "description": "",
     "source": "Service Public",
-    "borderline": true,
-    "score": 55,
-    "is_new": false
-  },
-  {
-    "id": "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-de-structure-dducation-a-lenvironnement-littoral-et-marin---commune-de-marseille-reference-O013261202001286/",
-    "title": "Responsable de Structure d’Éducation à l’Environnement Littoral et Marin - COMMUNE DE MARSEILLE",
-    "company": "Fonction publique",
-    "location": "Bouches-du-Rhône (Marseille)",
-    "url": "https://choisirleservicepublic.gouv.fr/offre-emploi/responsable-de-structure-dducation-a-lenvironnement-littoral-et-marin---commune-de-marseille-reference-O013261202001286/",
-    "description": "",
-    "source": "Service Public",
-    "borderline": true,
-    "score": 52,
+    "borderline": false,
+    "score": 72,
     "is_new": false
   },
   {
@@ -180,7 +230,7 @@
     "description": "",
     "source": "Service Public",
     "borderline": true,
-    "score": 58,
+    "score": 55,
     "is_new": false
   },
   {
@@ -191,8 +241,8 @@
     "url": "https://unjobs.org/vacancies/1771950780116",
     "description": "",
     "source": "UNjobs",
-    "borderline": false,
-    "score": 90,
+    "borderline": true,
+    "score": 55,
     "is_new": false
   },
   {
@@ -205,43 +255,7 @@
     "salary": "$87k - $100k base salary",
     "source": "Remote Climate Jobs",
     "borderline": true,
-    "score": 55,
+    "score": 50,
     "is_new": false
-  },
-  {
-    "id": "9805847",
-    "title": "un chef de projet stratégie énergie climat (H/F)",
-    "company": "ALEC-MVE",
-    "location": "93 - Montreuil",
-    "url": "https://candidat.francetravail.fr/offres/recherche/detail/9805847",
-    "description": "L'Agence Locale de l'Energie et du Climat de l'Est parisien recrute\n\nun chef de projet stratégie énergie climat en CDI\n\n- Vous souhaitez vous engager ...",
-    "source": "France Travail",
-    "borderline": false,
-    "score": 72,
-    "is_new": true
-  },
-  {
-    "id": "https://recrutement.ademe.fr/offre-de-emploi/emploi-chef-fe-de-projet-decarbonation-industrie-f-h_4935.aspx",
-    "title": "Chef.fe de projet Décarbonation Industrie F/H",
-    "company": "ADEME",
-    "location": "France",
-    "url": "https://recrutement.ademe.fr/offre-de-emploi/emploi-chef-fe-de-projet-decarbonation-industrie-f-h_4935.aspx",
-    "description": "",
-    "source": "ADEME",
-    "borderline": false,
-    "score": 85,
-    "is_new": true
-  },
-  {
-    "id": "https://jobs.makesense.org/fr/jobs/alec-mve-une-cheffe-de-projet-strategie-energie-climat-is0niC16v90CbnfRcCyD#source=search",
-    "title": "Un·e chef·fe de projet stratégie énergie climat",
-    "company": "ALEC-MVE",
-    "location": "France",
-    "url": "https://jobs.makesense.org/fr/jobs/alec-mve-une-cheffe-de-projet-strategie-energie-climat-is0niC16v90CbnfRcCyD#source=search",
-    "description": "",
-    "source": "JTMS",
-    "borderline": false,
-    "score": 70,
-    "is_new": true
   }
 ]
