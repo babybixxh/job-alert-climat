@@ -1347,36 +1347,72 @@ _CONSEIL_TITLE_RE = re.compile(
     r"charg[ée] d.?[ée]tudes", re.I)
 
 
+def _apec_query(kw, size=20):
+    """Un appel à l'API de recherche APEC ; renvoie la liste brute des offres."""
+    body = {
+        "motsCles": kw,
+        "fonctions": [], "lieux": [], "typesContrat": [], "typesConvention": [],
+        "niveauxExperience": [], "secteursActivite": [], "statutPoste": [],
+        "typesTeletravail": [], "idsEtablissement": [], "sorts": [],
+        "activeFiltre": False,
+        "pagination": {"startIndex": 0, "range": size},
+    }
+    try:
+        r = requests.post("https://www.apec.fr/cms/webservices/rechercheOffre", json=body,
+                          headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/124.0",
+                                   "Content-Type": "application/json", "Accept": "application/json"},
+                          timeout=15)
+        if r.status_code != 200:
+            print(f"  APEC '{kw}' → HTTP {r.status_code}")
+            return []
+        return r.json().get("resultats", [])
+    except Exception as e:
+        print(f"  EXCEPTION APEC '{kw}': {e}")
+        return []
+
+
 def search_conseil_interne():
     """Postes de conseil interne chez SNCF (SNCF Consulting), EDF, RTE, Engie
-    (Engie Impact). LinkedIn + Adzuna, filtre employeur + intitulé conseil.
-    Marqués entreprise ciblée : section dédiée, filtre Paris levé, tri par l'IA."""
+    (Engie Impact). APEC + Adzuna + LinkedIn (1 requête/groupe, anti-bot),
+    filtre employeur + intitulé conseil/stratégie/transformation. Marqués
+    entreprise ciblée : section dédiée, filtre Paris levé, tri par l'IA."""
     exclusions = get_exclusions()
     jobs, seen = [], set()
 
-    def keep(title, company, location, url, source, salary=""):
-        if not company_re.search(company or "") or not _CONSEIL_TITLE_RE.search(title or ""):
-            return
-        if title_has_exclusion(title, exclusions):
-            return
-        key = (normalize_title(title), group)
-        if key in seen:
-            return
-        seen.add(key)
-        jobs.append({"id": url, "title": clean_text(title), "company": company,
-                     "location": location or "France", "url": url, "description": "",
-                     "salary": salary, "source": source, "company_watch": True})
-
     for group, company_re, queries in CONSEIL_INTERNE_TARGETS:
-        before = len(jobs)
+        before, raw, rejects = len(jobs), 0, []
+
+        def keep(title, company, location, url, source, salary=""):
+            nonlocal raw
+            raw += 1
+            if not company_re.search(company or ""):
+                rejects.append(f"employeur « {company} »")
+                return
+            if not _CONSEIL_TITLE_RE.search(title or "") or title_has_exclusion(title, exclusions):
+                rejects.append(f"intitulé « {title} »")
+                return
+            key = (normalize_title(title), group)
+            if key in seen:
+                return
+            seen.add(key)
+            jobs.append({"id": url, "title": clean_text(title), "company": company,
+                         "location": location or "France", "url": url, "description": "",
+                         "salary": salary, "source": source, "company_watch": True})
+
         for q in queries:
-            for j in search_linkedin(q, "France"):
-                keep(j["title"], j.get("company", ""), j.get("location", ""), j["url"], "LinkedIn")
+            for j in _apec_query(q):
+                num = str(j.get("numeroOffre") or "")
+                keep(j.get("intitule", ""), j.get("nomCommercial", ""), j.get("lieuTexte", ""),
+                     f"https://www.apec.fr/candidat/recherche-emploi.html/emploi/detail-offre/{num}",
+                     "APEC", j.get("salaireTexte", ""))
             for j in _enr_adzuna_query(q, "France"):
                 keep(j.get("title", ""), j.get("company", {}).get("display_name", ""),
                      j.get("location", {}).get("display_name", ""), j.get("redirect_url", ""),
                      "Adzuna", format_salary_range(j.get("salary_min"), j.get("salary_max")))
-        print(f"  Conseil interne {group} → {len(jobs) - before} poste(s)")
+        for j in search_linkedin(queries[0], "France"):
+            keep(j["title"], j.get("company", ""), j.get("location", ""), j["url"], "LinkedIn")
+        print(f"  Conseil interne {group} → {len(jobs) - before} poste(s) gardé(s) sur {raw} trouvé(s)"
+              + (f" ; écartés (ex.) : {' | '.join(rejects[:6])}" if rejects else ""))
     return jobs
 
 
