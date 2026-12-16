@@ -1,29 +1,5 @@
 [
   {
-    "id": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-eau-energie-et-carbone-cdi-hf-paris-9e-at-greenflex-4495097724",
-    "title": "Consultant senior Industrie - Eau, Energie et carbone (CDI) - HF - Paris 9e",
-    "company": "GreenFlex",
-    "location": "Ville de Paris",
-    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-eau-energie-et-carbone-cdi-hf-paris-9e-at-greenflex-4495097724",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": false,
-    "score": 72,
-    "is_new": false
-  },
-  {
-    "id": "https://fr.linkedin.com/jobs/view/consultant-s%C3%A9nior-en-strat%C3%A9gie-et-transformation-secteur-energie-h-f-at-inetum-4492043839",
-    "title": "Consultant sénior en stratégie et transformation - secteur Energie H/F",
-    "company": "Inetum",
-    "location": "Saint-Ouen-l'Aumône",
-    "url": "https://fr.linkedin.com/jobs/view/consultant-s%C3%A9nior-en-strat%C3%A9gie-et-transformation-secteur-energie-h-f-at-inetum-4492043839",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": true,
-    "score": 55,
-    "is_new": false
-  },
-  {
     "id": "https://fr.linkedin.com/jobs/view/responsable-activit%C3%A9-%C3%A9conomie-circulaire-transformation-des-mod%C3%A8les-h-f-at-ortec-group-4478780491",
     "title": "Responsable Activité Économie Circulaire & Transformation des Modèles H/F",
     "company": "Ortec Group",
@@ -33,6 +9,18 @@
     "source": "LinkedIn",
     "borderline": false,
     "score": 70,
+    "is_new": false
+  },
+  {
+    "id": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-eau-energie-et-carbone-cdi-hf-paris-9e-at-greenflex-4495097724",
+    "title": "Consultant senior Industrie - Eau, Energie et carbone (CDI) - HF - Paris 9e",
+    "company": "GreenFlex",
+    "location": "Ville de Paris",
+    "url": "https://fr.linkedin.com/jobs/view/consultant-senior-industrie-eau-energie-et-carbone-cdi-hf-paris-9e-at-greenflex-4495097724",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": false,
+    "score": 72,
     "is_new": false
   },
   {
@@ -47,7 +35,7 @@
     "source": "Adzuna",
     "borderline": false,
     "score": 88,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "6005441073",
@@ -61,7 +49,7 @@
     "source": "Adzuna",
     "borderline": false,
     "score": 86,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-at-siaap-4499701150",
@@ -76,16 +64,16 @@
     "is_new": false
   },
   {
-    "id": "https://fr.linkedin.com/jobs/view/analyste-%C3%A9conomie-finance-climat-h-f-at-banque-de-france-4497983594",
-    "title": "Analyste économie finance climat H/F",
-    "company": "Banque de France",
-    "location": "Paris",
-    "url": "https://fr.linkedin.com/jobs/view/analyste-%C3%A9conomie-finance-climat-h-f-at-banque-de-france-4497983594",
+    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4500579678",
+    "title": "Chef de projet carbone (H/F)",
+    "company": "SYNDICAT INTERDEPARTEMENTAL POUR L ASSAI",
+    "location": "Paris et périphérie",
+    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4500579678",
     "description": "",
     "source": "LinkedIn",
     "borderline": false,
-    "score": 85,
-    "is_new": true
+    "score": 78,
+    "is_new": false
   },
   {
     "id": "5999949114",
@@ -102,6 +90,18 @@
     "is_new": false
   },
   {
+    "id": "https://fr.linkedin.com/jobs/view/consultant-s%C3%A9nior-en-strat%C3%A9gie-et-transformation-secteur-energie-h-f-at-inetum-4492043839",
+    "title": "Consultant sénior en stratégie et transformation - secteur Energie H/F",
+    "company": "Inetum",
+    "location": "Saint-Ouen-l'Aumône",
+    "url": "https://fr.linkedin.com/jobs/view/consultant-s%C3%A9nior-en-strat%C3%A9gie-et-transformation-secteur-energie-h-f-at-inetum-4492043839",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": true,
+    "score": 55,
+    "is_new": false
+  },
+  {
     "id": "https://fr.linkedin.com/jobs/view/amo-environnement-%E2%80%93-ferroviaire-h-f-at-oxiam-4480791260",
     "title": "AMO Environnement – Ferroviaire (H/F)",
     "company": "Oxiam",
@@ -111,7 +111,7 @@
     "source": "LinkedIn",
     "borderline": true,
     "score": 50,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "9383478",
@@ -123,18 +123,6 @@
     "source": "France Travail",
     "borderline": true,
     "score": 55,
-    "is_new": false
-  },
-  {
-    "id": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4500579678",
-    "title": "Chef de projet carbone (H/F)",
-    "company": "SYNDICAT INTERDEPARTEMENTAL POUR L ASSAI",
-    "location": "Paris et périphérie",
-    "url": "https://fr.linkedin.com/jobs/view/chef-de-projet-carbone-h-f-4500579678",
-    "description": "",
-    "source": "LinkedIn",
-    "borderline": false,
-    "score": 78,
     "is_new": false
   },
   {
@@ -171,7 +159,7 @@
     "source": "ADEME",
     "borderline": false,
     "score": 68,
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "https://recrutement.ademe.fr/offre-de-emploi/emploi-charge-e-de-mission-evaluation-environnementale-f-h_4928.aspx",

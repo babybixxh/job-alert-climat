@@ -17235,10 +17235,10 @@
   },
   "cdi – analyste relations investisseurs esg (h/f)|hermès": {
     "keep": false,
-    "reason": "Relations investisseurs ESG, rôle finance/reporting, pas de dimension climat stratégique",
+    "reason": "Relations investisseurs ESG : poste finance/communication financière, RSE sans dimension climat centrale, Paris",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "chef - cheffe de projet adaptation au changement climatique du bâtiment h/f|pouget consultants": {
     "keep": true,
@@ -20175,10 +20175,10 @@
   },
   "contrôleur de gestion groupe - opex/esg (h/f/n)|ekimetrics": {
     "keep": false,
-    "reason": "Contrôle de gestion : finance, hors profil",
+    "reason": "Contrôle de gestion (finance) avec volet ESG/Opex : rejet finance/comptabilité, pas de poste climat stratégie/conseil",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "chargé de missions bilan carbone h/f|vyv3": {
     "keep": true,
@@ -20777,10 +20777,10 @@
   },
   "chef de projet senior, transformation digitale des services à l'environnement|veolia | ingénierie & conseil": {
     "keep": false,
-    "reason": "Transformation digitale des services environnement : pas de dimension climat centrale, orienté IT/digital",
+    "reason": "Transformation digitale des services à l'environnement (eau/déchets) : pas de focus climat/décarbonation, plutôt chef de projet digital, Aubervilliers",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "analyste/enquêteur - marchés de gros de l’énergie|commission de régulation de l'énergie": {
     "keep": false,
@@ -20812,10 +20812,10 @@
   },
   "course instructor - global environmental policy (based in nice area)|ciee nice": {
     "keep": false,
-    "reason": "Course Instructor : enseignement, pas conseil/stratégie climat",
+    "reason": "Poste d'enseignement (instructeur de cours) en politique environnementale : pédagogie, pas conseil/stratégie climat, proche des rejets formation",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "chef(fe) de projet amélioration de la performance industrielle et environnementale (h/f)|fareva": {
     "keep": false,
