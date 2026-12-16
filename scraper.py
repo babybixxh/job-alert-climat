@@ -3496,7 +3496,11 @@ def update_source_health(raw_counts):
     zéro). `raw_counts` = nb d'offres BRUTES par source sur ce run."""
     health = load_json(SOURCE_HEALTH_FILE, {})
     alerts = []
-    for source, count in raw_counts.items():
+    # Une source qui ne renvoie plus RIEN n'apparaît pas dans raw_counts : on
+    # parcourt donc aussi les sources déjà connues (sinon une panne totale, comme
+    # l'APEC en 403, ne déclenchait jamais d'alerte).
+    for source in sorted(set(health) | set(raw_counts)):
+        count = raw_counts.get(source, 0)
         streak = 0 if count > 0 else health.get(source, 0) + 1
         health[source] = streak
         if streak >= SOURCE_HEALTH_ALERT:
