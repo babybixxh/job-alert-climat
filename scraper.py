@@ -122,7 +122,7 @@ AI_VERDICTS_MAX = 3000
 # Version du prompt/règles IA. À incrémenter dès qu'on modifie le PROFILE ou les
 # règles de décision : les verdicts en cache d'une version antérieure sont alors
 # ré-évalués (sinon d'anciennes décisions périmées seraient rejouées).
-AI_PROMPT_VERSION = 10
+AI_PROMPT_VERSION = 11
 
 # Suivi de la santé des sources : pour chaque source, nombre de jours
 # consécutifs sans aucune offre brute (parseur potentiellement cassé).
@@ -1326,6 +1326,57 @@ def search_remoteclimatejobs():
             print(f"  Remote Climate Jobs {path} → {found} offre(s) gratuite(s), {kept} ouverte(s) Europe/anywhere")
     except Exception as e:
         print(f"  EXCEPTION Remote Climate Jobs: {e}")
+    return jobs
+
+
+# Conseil interne des grands groupes (cible demandée). On ne suit PAS ces groupes
+# en entier (des milliers d'offres terrain/commerciales) : recherche ciblée, puis on
+# ne garde que les postes conseil/stratégie/transformation chez le bon employeur.
+CONSEIL_INTERNE_TARGETS = [
+    ("SNCF", re.compile(r"\bsncf\b", re.I),
+     ["SNCF Consulting", "SNCF consultant interne"]),
+    ("EDF", re.compile(r"\bedf\b|électricité de france", re.I),
+     ["EDF consultant interne", "EDF conseil interne"]),
+    ("RTE", re.compile(r"\brte\b|réseau de transport d.électricité", re.I),
+     ["RTE consultant", "RTE conseil stratégie"]),
+    ("Engie", re.compile(r"\bengie\b", re.I),
+     ["Engie Impact", "Engie consultant interne"]),
+]
+_CONSEIL_TITLE_RE = re.compile(
+    r"consult|conseil|strat[ée]g|transformation|business analyst|"
+    r"charg[ée] d.?[ée]tudes", re.I)
+
+
+def search_conseil_interne():
+    """Postes de conseil interne chez SNCF (SNCF Consulting), EDF, RTE, Engie
+    (Engie Impact). LinkedIn + Adzuna, filtre employeur + intitulé conseil.
+    Marqués entreprise ciblée : section dédiée, filtre Paris levé, tri par l'IA."""
+    exclusions = get_exclusions()
+    jobs, seen = [], set()
+
+    def keep(title, company, location, url, source, salary=""):
+        if not company_re.search(company or "") or not _CONSEIL_TITLE_RE.search(title or ""):
+            return
+        if title_has_exclusion(title, exclusions):
+            return
+        key = (normalize_title(title), group)
+        if key in seen:
+            return
+        seen.add(key)
+        jobs.append({"id": url, "title": clean_text(title), "company": company,
+                     "location": location or "France", "url": url, "description": "",
+                     "salary": salary, "source": source, "company_watch": True})
+
+    for group, company_re, queries in CONSEIL_INTERNE_TARGETS:
+        before = len(jobs)
+        for q in queries:
+            for j in search_linkedin(q, "France"):
+                keep(j["title"], j.get("company", ""), j.get("location", ""), j["url"], "LinkedIn")
+            for j in _enr_adzuna_query(q, "France"):
+                keep(j.get("title", ""), j.get("company", {}).get("display_name", ""),
+                     j.get("location", {}).get("display_name", ""), j.get("redirect_url", ""),
+                     "Adzuna", format_salary_range(j.get("salary_min"), j.get("salary_max")))
+        print(f"  Conseil interne {group} → {len(jobs) - before} poste(s)")
     return jobs
 
 
@@ -2743,6 +2794,13 @@ ingénieur + conseil carbone. Liste FERMÉE des intitulés à garder :
 - Product Manager climat/carbone
 Ces postes-là NE sont PAS à rejeter comme « tech » ou « commercial ».
 
+CONSEIL INTERNE (cible explicite du candidat) : les cabinets de conseil internes des grands
+groupes — SNCF Consulting, EDF, RTE, Engie / Engie Impact. Pour une ENTREPRISE CIBLÉE de ces
+groupes, GARDE (keep=true) les postes de consultant interne / conseil / stratégie /
+transformation (confirmé, pas junior), MÊME sans le mot « climat » dans l'intitulé, y compris
+à Paris. Score plus élevé (75+) s'ils touchent la transition énergétique, la décarbonation,
+la mobilité bas-carbone, les réseaux ou le climat ; score moyen (60-70) sinon.
+
 REJETTE (keep=false), Y COMPRIS chez une ENTREPRISE CIBLÉE :
 - DEV LOGICIEL PUR : software / fullstack / backend / frontend / mobile engineer, data
   scientist / ML / data engineer, devops, SRE, QA, architecte technique. (« engineer » seul
@@ -3480,7 +3538,7 @@ if __name__ == "__main__":
                search_arbeitnow, search_climatebase, search_apec,
                search_greenhouse, search_lever, search_reliefweb,
                search_smartrecruiters, search_unjobs, search_open_c,
-               search_remoteclimatejobs):
+               search_remoteclimatejobs, search_conseil_interne):
         tasks.append((fn, ()))
 
     all_jobs = []
