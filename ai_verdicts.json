@@ -1,158 +1,4 @@
 {
-  "chargé(e) de mission / mission transition écologique h/f|cnam": {
-    "keep": true,
-    "reason": "Chargé de mission transition écologique en collectivité (Paris). Poste administratif/pilote sans garantie de lien climat stratégique.",
-    "borderline": true,
-    "score": 50,
-    "v": 9
-  },
-  "dgt-polsec3-fb - adjoint(e) au chef de bureau h/f|choisir le service public": {
-    "keep": false,
-    "reason": "Poste administratif de adjoint au chef de bureau (finance publique), sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "corporate water treatment manager (f/m)|nestlé": {
-    "keep": false,
-    "reason": "Poste HSE industriel (eau) sans focus climat/stratégie.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "hse manager – smulders projects france - cdic f/h|eiffage métal": {
-    "keep": false,
-    "reason": "Poste HSE industriel (maintenance) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "auditeur bio en productions agricoles f/h (dep 06)|ecocert france": {
-    "keep": false,
-    "reason": "Poste d'auditeur bio (agricole) technique, sans stratégie climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "cdi - organic growth manager f/h|groupe tf1": {
-    "keep": false,
-    "reason": "Poste de croissance organique (marketing/commercial) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé d'affaires couverture / étanchéité h/f|eri": {
-    "keep": false,
-    "reason": "Poste technique (étanchéité) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chef de projet achat responsable h/f|groupama - g2s": {
-    "keep": false,
-    "reason": "Poste achats responsables (RSE générique) sans focus climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "responsable business development europe|jimmy": {
-    "keep": false,
-    "reason": "Poste commercial (Business Development) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur préparation exploitation f/h|calogena": {
-    "keep": false,
-    "reason": "Poste technique (exploitation industrielle) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur installation générale et intégration f/h|calogena": {
-    "keep": false,
-    "reason": "Poste technique (ingénierie) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé(e) d'affaires - ensembles mécaniques f/h|csti groupe": {
-    "keep": false,
-    "reason": "Poste technique (chargé d'affaires mécanique) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "assistant ra electricite h/f mecanuc|equans": {
-    "keep": false,
-    "reason": "Poste technique (maintenance électrique) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "superviseur maintenance - nice f/h|consultys services": {
-    "keep": false,
-    "reason": "Poste technique (supervision maintenance) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur(e) métrologue - nice|vulcain belgium": {
-    "keep": false,
-    "reason": "Poste technique (métrologue) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "superviseur maintenance - nice|vulcain belgium": {
-    "keep": false,
-    "reason": "Poste technique (supervision maintenance) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé(e) de coordination hse confirmé - nice|vulcain belgium": {
-    "keep": false,
-    "reason": "Poste technique (HSE) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur(e) assurance qualité - nice|vulcain belgium": {
-    "keep": false,
-    "reason": "Poste technique (assurance qualité) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur(e) support matières - région niçoise|vulcain belgium": {
-    "keep": false,
-    "reason": "Poste technique (support matières) sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé(e) de contrôle qualité microbiologie confirmé- nice|vulcain belgium": {
-    "keep": false,
-    "reason": "Poste hors domaine climat/durabilité (microbiologie)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chef/cheffe de projet ingénierie - nice|vulcain belgium": {
-    "keep": false,
-    "reason": "Poste hors domaine climat/durabilité (ingénierie industrielle)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé(e) d'assurance de stérilité - nice|vulcain belgium": {
-    "keep": false,
-    "reason": "Poste hors domaine climat/durabilité (stérilité industrielle)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "chargé(e) de validation des procédés de nettoyage - région niçoise|vulcain belgium": {
     "keep": false,
     "reason": "Poste hors domaine climat/durabilité (validation procédés industriels)",
@@ -14470,10 +14316,10 @@
   },
   "responsable adaptation climatique & résilience h/f|ortec group": {
     "keep": true,
-    "reason": "Plein cœur de cible (adaptation au changement climatique et résilience) en ingénierie/conseil à Aix-en-Provence.",
+    "reason": "Responsable adaptation climatique & résilience à Aix : sweet spot risque physique/adaptation, zone PACA prioritaire",
     "borderline": false,
     "score": 92,
-    "v": 10
+    "v": 11
   },
   "stagiaire rse bilan carbone - 6 mois|advenis": {
     "keep": false,
@@ -15555,10 +15401,10 @@
   },
   "consultant energie (h/f)|magellan": {
     "keep": false,
-    "reason": "Conseil énergie généraliste à Paris, sans dimension climat/décarbonation explicite",
+    "reason": "Consultant énergie générique à Paris, pas de dimension climat/stratégie explicite",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "consultant senior energie (h/f)|magellan": {
     "keep": false,
@@ -18180,10 +18026,10 @@
   },
   "senior clinical research associate|precisionmedicinegroup": {
     "keep": false,
-    "reason": "Senior Clinical Research Associate : domaine clinique/santé, hors profil",
+    "reason": "Clinical Research Associate, secteur clinique sans lien climat",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "stagiaire environnement f/h|razel-bec | fayat group": {
     "keep": false,
@@ -18229,10 +18075,10 @@
   },
   "chef.fe de projet \"data biomasse energie industrie\" f/h|ademe": {
     "keep": true,
-    "reason": "ADEME, chef de projet data biomasse énergie industrie : agence publique, analyse de données énergie/climat, à fort potentiel quantitatif ; localisation France à vérifier",
+    "reason": "Chef de projet data biomasse/énergie/industrie à l'ADEME : agence publique, data énergie-climat, bon match analytique",
     "borderline": false,
-    "score": 68,
-    "v": 10
+    "score": 65,
+    "v": 11
   },
   "chargé de recouvrement - cdd h/f|deepki": {
     "keep": false,
@@ -20997,6 +20843,160 @@
     "reason": "SNCF Réseau (conseil interne cible) mais intitulé 'chargé d'études maintenance' plutôt technique ; description absente, garde par doute",
     "borderline": true,
     "score": 55,
+    "v": 11
+  },
+  "manager de projet environnement aménagement et infrastructure|arcadis": {
+    "keep": true,
+    "reason": "Manager projet environnement à Marseille chez Arcadis : conseil environnement, dimension climat incertaine",
+    "borderline": true,
+    "score": 55,
+    "v": 11
+  },
+  "ingénieur génie climatique confirmé – betem cote d’azur (h/f)|territorial consultants - groupe betem": {
+    "keep": false,
+    "reason": "Ingénieur génie climatique (CVC/bureau d'études technique), pas conseil climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "alec sud parisienne - conseiller/conseillère « transition énergétique des entreprises » (h/f)|agences locales de l'énergie et du climat": {
+    "keep": false,
+    "reason": "Poste ALEC en Essonne : accompagnement TPME hors zone, Île-de-France, conseil de terrain peu stratégique",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "consultant stagiaire - finance & environnement|bearingpoint france": {
+    "keep": false,
+    "reason": "Stage, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "chef de projet animation de la politique de transition écologique dans le parc immobilier|choisir le service public": {
+    "keep": false,
+    "reason": "Poste administratif à Paris sur parc immobilier public, pas conseil/stratégie climat senior",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "analyste financier - secteur energie - cdi|ohm energie": {
+    "keep": false,
+    "reason": "Analyste financier, finance exclue",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "ingénieur chargé d'affaires electrique / electrotechnique - energie h/f|alten": {
+    "keep": false,
+    "reason": "Chargé d'affaires électrique, technique, sans lien climat stratégique",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "consultant bilan carbone (cdd ou freelnce, 10 mois) - paris, france (h/f)|azoco": {
+    "keep": true,
+    "reason": "Consultant bilan carbone en cabinet de conseil à Paris, cœur de métier (CDD/freelance, 10 mois)",
+    "borderline": false,
+    "score": 72,
+    "v": 11
+  },
+  "local divison manager automation - energy industries|abb": {
+    "keep": false,
+    "reason": "Direction de division automation, poste commercial/opérationnel sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "adjoint(e) au chef du bureau du climat scolaire et relations parents dgesco c2-2|choisir le service public": {
+    "keep": false,
+    "reason": "Climat scolaire, sans rapport avec le climat environnemental",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "chargé de mission création de synergies faircarbon|école normale supérieure de lyon": {
+    "keep": true,
+    "reason": "Chargé de mission FairCarboN (recherche carbone) à l'ENS : lien climat, mais rôle de coordination/animation de recherche",
+    "borderline": true,
+    "score": 50,
+    "v": 11
+  },
+  "responsable du pôle conception environnementale, climat & décarbonation (h/f)|egis en france": {
+    "keep": true,
+    "reason": "Responsable pôle conception environnementale, climat & décarbonation chez Egis : climat fort, mais orienté bâtiment/infra et niveau management d'équipe",
+    "borderline": true,
+    "score": 68,
+    "v": 11
+  },
+  "chef·fe de projets construction durable|atelier franck boutté": {
+    "keep": true,
+    "reason": "Chef de projets construction durable à Paris : conseil en durabilité du bâti, dimension carbone probable mais non confirmée",
+    "borderline": true,
+    "score": 55,
+    "v": 11
+  },
+  "développeur immobilier - f/h (cdd)|icf habitat": {
+    "keep": false,
+    "reason": "Développeur immobilier, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "adjoint·e du secrétariat cem – énergies propres|oecd working group": {
+    "keep": true,
+    "reason": "Adjoint du Secrétariat CEM énergies propres à l'OCDE : institution internationale ciblée, politiques énergie propre, mais rôle de secrétariat/coordination",
+    "borderline": true,
+    "score": 60,
+    "v": 11
+  },
+  "assistant accueil et environnement de travail - f/h|groupe ares": {
+    "keep": false,
+    "reason": "Assistant accueil, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "engineering manager, architecture engineering: async|gitlab": {
+    "keep": false,
+    "reason": "Engineering Manager logiciel, dev pur",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "engineering manager, architecture engineering|gitlab": {
+    "keep": false,
+    "reason": "Engineering Manager logiciel (GitLab), dev/tech pur, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "e-commerce & operations manager|pahle gmbh": {
+    "keep": false,
+    "reason": "E-commerce & operations manager (saumon), sans lien climat, hors zone",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "chargé d'études en signalisation ferroviaire (f/h) - cdi - strasbourg|sncf réseau": {
+    "keep": false,
+    "reason": "Chargé d'études signalisation ferroviaire : poste technique d'ingénierie, pas conseil/stratégie interne, hors zone (Strasbourg)",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "chargé d'études en signalisation ferroviaire (f/h) - cdi - metz|sncf réseau": {
+    "keep": false,
+    "reason": "Chargé d'études signalisation ferroviaire : poste technique d'ingénierie, pas conseil/stratégie interne, hors zone (Metz)",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "chargé d'études signalisation (f/h) - cdi - rennes|sncf réseau": {
+    "keep": false,
+    "reason": "Chargé d'études signalisation : poste technique d'ingénierie, pas conseil/stratégie interne, hors zone (Rennes)",
+    "borderline": false,
+    "score": 0,
     "v": 11
   }
 }
