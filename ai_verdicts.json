@@ -1,81 +1,4 @@
 {
-  "chargé(e) de validation des procédés de nettoyage - région niçoise|vulcain belgium": {
-    "keep": false,
-    "reason": "Poste hors domaine climat/durabilité (validation procédés industriels)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "assistant-e chargé-e de projets culturels (h/f)|n/a": {
-    "keep": false,
-    "reason": "Culture sans lien climat",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "cdd - chargé(e) de mission environnement ligne f/h|société des grands projets": {
-    "keep": false,
-    "reason": "Poste hors domaine climat/durabilité (risques industriels)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé de mission risques industriels f/h|groupe keolis": {
-    "keep": false,
-    "reason": "Chargé de mission risques industriels, pas de lien avec décarbonation ou stratégie climat",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé.e de mission sobriété numérique et innovation f/h|ademe": {
-    "keep": false,
-    "reason": "Poste de chargé de mission sobriété numérique : numérique ≠ climat/décarbonation stratégique (sauf si lien explicite avec data-climat, non visible ici).",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé de clientèle adp secteur public région idf h/f cdi|wtw": {
-    "keep": false,
-    "reason": "Poste hors domaine climat/durabilité (assurance secteur public)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "chargé de comptes cyber - cdi h/f|wtw": {
-    "keep": false,
-    "reason": "Poste hors domaine climat/durabilité (cyber assurance)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "europe customer quality specialist h/f|roquette": {
-    "keep": false,
-    "reason": "Poste hors domaine climat/durabilité (qualité industrielle)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "magasinier/livreur en agrofourniture f/h|sodiaal": {
-    "keep": false,
-    "reason": "Magasinier/livreur (logistique) sans lien climat",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé(e) de mission dla|employeur ess": {
-    "keep": false,
-    "reason": "Poste DLA ESS trop générique sans focus climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "sr product manager|dataiku": {
-    "keep": false,
-    "reason": "Poste hors domaine climat/durabilité (Product Manager généraliste)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "senior business analyst & finance manager (m/w/d)|start to finish consulting gmbh": {
     "keep": false,
     "reason": "Poste hors domaine climat/durabilité (finance/consulting général)",
@@ -15009,10 +14932,10 @@
   },
   "consultant senior industrie - energie et carbone (cdi) - hf|greenflex": {
     "keep": true,
-    "reason": "Acteur de référence de la transition bas-carbone, consultant senior énergie et carbone dans l'industrie, en plein dans son cœur d'expertise.",
+    "reason": "Consultant senior énergie et carbone en cabinet de conseil reconnu (GreenFlex), clients industriels, décarbonation : très bon match",
     "borderline": false,
-    "score": 92,
-    "v": 10
+    "score": 82,
+    "v": 11
   },
   "responsable activité économie circulaire & transformation des modèles h/f|ortec group": {
     "keep": true,
@@ -15296,10 +15219,10 @@
   },
   "chargé.e de portefeuille projets f/h|ademe": {
     "keep": true,
-    "reason": "ADEME est une cible prioritaire, mais le poste est axé sur la gestion administrative/financière de portefeuille de projets plutôt que sur l'expertise technique climat.",
+    "reason": "Chargé de portefeuille projets à l'ADEME, agence publique ciblée ; intitulé générique, thématique et localisation à vérifier",
     "borderline": true,
-    "score": 55,
-    "v": 10
+    "score": 45,
+    "v": 11
   },
   "chargé.e de mission décarbonation industrie f/h|ademe": {
     "keep": true,
@@ -15386,18 +15309,18 @@
     "v": 10
   },
   "consultant energie (h/f)|magellan consulting": {
-    "keep": false,
-    "reason": "Conseil énergie généraliste à Paris, sans dimension climat/décarbonation explicite",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "keep": true,
+    "reason": "Consultant énergie en cabinet à Paris, sans mention explicite du climat/carbone dans l'intitulé ; niveau consultant, pertinence à confirmer",
+    "borderline": true,
+    "score": 45,
+    "v": 11
   },
   "consultant senior energie (h/f)|magellan consulting": {
-    "keep": false,
-    "reason": "Conseil énergie généraliste à Paris, sans dimension climat/décarbonation explicite",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "keep": true,
+    "reason": "Consultant senior énergie en cabinet de conseil à Paris ; proche du profil mais angle climat/décarbonation non établi",
+    "borderline": true,
+    "score": 50,
+    "v": 11
   },
   "consultant energie (h/f)|magellan": {
     "keep": false,
@@ -15583,10 +15506,10 @@
   },
   "consultant senior industrie - energie et carbone (cdi) - f/h|greenflex": {
     "keep": true,
-    "reason": "Consultant senior énergie et carbone pour industriels chez GreenFlex, conseil climat senior, match direct",
+    "reason": "Consultant senior énergie et carbone chez GreenFlex, doublon de l'offre 5 : conseil décarbonation industrielle, bon match",
     "borderline": false,
-    "score": 88,
-    "v": 10
+    "score": 82,
+    "v": 11
   },
   "ingénieur.e confirmé.e en maîtrise d'?uvre cvc et énergie f/h|manergy": {
     "keep": false,
@@ -17256,10 +17179,10 @@
   },
   "conseiller laitier h/f|sodiaal": {
     "keep": false,
-    "reason": "Conseiller laitier : poste terrain agricole, sans dimension climat stratégique",
+    "reason": "Conseiller laitier terrain, poste commercial/technique de terrain",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "stagiaire performance - projet matieres h/f|sodiaal": {
     "keep": false,
@@ -18117,10 +18040,10 @@
   },
   "customer care agent h/f|roquette": {
     "keep": false,
-    "reason": "Customer Care Agent : support, hors cible",
+    "reason": "Customer care, support hors liste climate-tech",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "electromecanicien h/f|savencia": {
     "keep": false,
@@ -19797,10 +19720,10 @@
   },
   "agente/agent technique et de gestion des déchets professionnels|fonction publique territoriale": {
     "keep": false,
-    "reason": "Agent technique de gestion des déchets professionnels, poste technique/terrain",
+    "reason": "Poste technique/opérationnel de gestion des déchets professionnels, pas de stratégie ni de conseil",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "ingénieur commercial solutions décarbonation tertiaire - énergie h/f|alenta": {
     "keep": false,
@@ -19888,10 +19811,10 @@
   },
   "ingénieur·e de recherche en modélisation du climat urbain|cerema": {
     "keep": true,
-    "reason": "Modélisation du climat urbain (Cerema), compétences modelling/climat proches du sweet spot ; profil recherche, localisation L'Isle-d'Abeau hors zone, exigence de diplôme inconnue d'où borderline",
+    "reason": "Modélisation du climat urbain au CEREMA : angle modélisation/adaptation en phase avec le profil, mais poste de recherche en Isère, loin des zones cibles, et profil ingénieur de recherche possiblement orienté PhD",
     "borderline": true,
-    "score": 62,
-    "v": 10
+    "score": 50,
+    "v": 11
   },
   "sg-defi - mise en œuvre politique d’investissement responsable - h/f|banque de france": {
     "keep": false,
@@ -20028,10 +19951,10 @@
   },
   "chargé de comptes indemnisation rc - cdd h/f|wtw": {
     "keep": false,
-    "reason": "Gestion de sinistres RC en CDD : assurance sans lien climat, hors profil",
+    "reason": "Gestion de sinistres RC, sans lien avec le climat",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "gestionnaire clientèle - h/f|icf habitat": {
     "keep": false,
@@ -20995,6 +20918,83 @@
   "chargé d'études signalisation (f/h) - cdi - rennes|sncf réseau": {
     "keep": false,
     "reason": "Chargé d'études signalisation : poste technique d'ingénierie, pas conseil/stratégie interne, hors zone (Rennes)",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "consultant senior stress tests climatiques / icaap|huxley": {
+    "keep": true,
+    "reason": "Stress tests climatiques/ICAAP, consultant senior à Paris : risque climatique et scenario analysis pertinents, mais orientation risques bancaires et mission indépendante",
+    "borderline": true,
+    "score": 55,
+    "v": 11
+  },
+  "chef de projet animation de la politique de transition écologique dans le parc immobilier|ministère de la justice": {
+    "keep": true,
+    "reason": "Chef de projet transition écologique dans le parc immobilier du Ministère de la justice : politique publique de transition, mais Paris, secteur public et orientation bâtiment",
+    "borderline": true,
+    "score": 50,
+    "v": 11
+  },
+  "chargé de produits assurance de personnes - cdi h/f|wtw": {
+    "keep": false,
+    "reason": "Produits assurance de personnes, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "hr specialist (h/f)|roquette": {
+    "keep": false,
+    "reason": "Poste RH, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "assistant(e) logistique|sodiaal": {
+    "keep": false,
+    "reason": "Assistant logistique, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "vendeur conseil - f/h|terrena": {
+    "keep": false,
+    "reason": "Vendeur conseil en distribution, poste commercial",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "analyste financier h/f|banque de france": {
+    "keep": false,
+    "reason": "Stage en analyse financière, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "product manager|skycell ag": {
+    "keep": false,
+    "reason": "Product Manager en logistique pharma, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "incident responder (cert) (m/w/d)|c.cure - geschäftsbereich der megamaris gmbh": {
+    "keep": false,
+    "reason": "Cybersécurité (CERT), sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "ai research engineer (agentic post-training) - 100% remote worldwide|tether operations limited": {
+    "keep": false,
+    "reason": "Recherche IA en finance numérique, développement ML, sans lien avec le climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "chef·fe de division, analyse, données et modélisation|oecd": {
+    "keep": false,
+    "reason": "Chef·fe de division = poste de direction (niveau Head/Director), hors de portée en séniorité malgré l'OCDE et la zone modélisation/données ; intitulé sans angle climat explicite.",
     "borderline": false,
     "score": 0,
     "v": 11
