@@ -1,144 +1,4 @@
 {
-  "chef(fe) de la division – renforcement des capacités et assistance technique|oecd": {
-    "keep": false,
-    "reason": "Chef(fe) de la Division – Renforcement des capacités et assistance technique : poste de direction, hors sujet climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chef(fe) de la division – suivi et évaluations par les pairs|oecd": {
-    "keep": false,
-    "reason": "Chef(fe) de la Division – Suivi et Évaluations par les Pairs : poste de direction, hors sujet.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chef·fe d’équipe d’administration du personnel|oecd": {
-    "keep": false,
-    "reason": "Chef·fe d’équipe d’administration du personnel : poste RH/administration, hors sujet.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "chargé de mission environnementale h/f|segula technologies": {
-    "keep": true,
-    "reason": "Chargé de mission Environnementale chez SEGULA Technologies : poste interne environnement/climat en entreprise (Marseille), niveau senior.",
-    "borderline": false,
-    "score": 70,
-    "v": 10
-  },
-  "esg advisor|skykapital europe": {
-    "keep": true,
-    "reason": "ESG Advisor à Paris : rôle de conseil stratégique climat/ESG senior, aligné avec la cible conseil/stratégie climat.",
-    "borderline": false,
-    "score": 85,
-    "v": 9
-  },
-  "responsable qse & pmo f/h|groupe keolis": {
-    "keep": false,
-    "reason": "Responsable QSE & PMO : QSE générique (qualité/sécurité/environnement) sans focus climat/stratégie. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "speeders project management officer|thales": {
-    "keep": false,
-    "reason": "Gestion de projet technique (Speeders) sans lien explicite avec le climat ou la durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "supply chain manager independant|🔵 prod-active": {
-    "keep": false,
-    "reason": "Supply Chain Manager : achats/logistique, hors climat. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "implementation consultant (m/f/d)|sofico": {
-    "keep": true,
-    "reason": "Implementation Consultant chez SOFICO (Avignon) : rôle hybride conseil/produit. Potentiellement pertinent si lié à un outil climat/carbone, mais intitulé générique.",
-    "borderline": true,
-    "score": 50,
-    "v": 9
-  },
-  "office manager à temps partagé (secteur btp)|pep’s advisory": {
-    "keep": false,
-    "reason": "Office Manager : RH/gestion, hors climat. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "cloud data engineer gcp (h/f)|davidson consulting": {
-    "keep": false,
-    "reason": "Cloud Data Engineer : dev pur, hors climat. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "développeur(se) ia atlassian|innova solutions": {
-    "keep": false,
-    "reason": "Développeur IA : dev pur, hors climat. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "cdi - architecte logiciel drones c++ (h/f)|naval group": {
-    "keep": false,
-    "reason": "Architecte Logiciel Drones : tech pur, hors climat. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "ingénieur/e pédagogique - hybridation|université côte d’azur": {
-    "keep": false,
-    "reason": "Ingénieur pédagogique sans lien avec le climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "architecte data & ia h/f|ea pharma": {
-    "keep": false,
-    "reason": "Architecte Data & IA : tech pur, hors climat. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst|christian dior couture": {
-    "keep": false,
-    "reason": "Business Analyst : générique, hors climat. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst|ultra": {
-    "keep": false,
-    "reason": "Business Analyst : générique, hors climat. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst / consultant fonctionnel|itech people": {
-    "keep": false,
-    "reason": "Business Analyst : générique, hors climat. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
-  "business analyst f/h|cgi": {
-    "keep": false,
-    "reason": "Business Analyst : pas de lien avec le climat ou la durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
-  },
-  "responsable de projet commercial|azur cover": {
-    "keep": false,
-    "reason": "Responsable de projet commercial : vente, hors climat. Rejeté.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
-  },
   "analyste « interconnexions et réglementation européenne »|commission de régulation de l'énergie": {
     "keep": true,
     "reason": "Analyste réglementation européenne (énergie) à Paris : lien avec politiques climatiques et transition énergétique, niveau senior.",
@@ -13504,10 +13364,10 @@
   },
   "ingénieur projet environnement ferroviaire h/f- 13|ortec group": {
     "keep": false,
-    "reason": "Poste d'ingénierie de chantier/projet ferroviaire opérationnel chez Ortec, sans volet stratégique climat ou décarbonation.",
+    "reason": "Ingénieur projet environnement ferroviaire : poste d'ingénierie de projet/terrain, pas conseil ni stratégie climat",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "consultante/consultant energy transition & utility h/f|n/a": {
     "keep": true,
@@ -15009,10 +14869,10 @@
   },
   "climate officer|rexel": {
     "keep": true,
-    "reason": "Poste interne de Climate Officer dans un grand groupe, cible prioritaire en décarbonation corporate",
+    "reason": "Climate Officer chez Rexel à Paris : poste interne à dominante climat/décarbonation, niveau Officer dans la fourchette",
     "borderline": false,
-    "score": 88,
-    "v": 10
+    "score": 68,
+    "v": 11
   },
   "stagiaire décarbonation & stratégie environnementale|cma cgm": {
     "keep": false,
@@ -15674,10 +15534,10 @@
   },
   "responsable d'équipe production minibabybel - week-end x/f/h|groupe bel": {
     "keep": false,
-    "reason": "Responsable d'équipe production usine, poste terrain/industriel",
+    "reason": "Responsable d'équipe production : poste industriel/ops, sans lien climat",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "conducteur de machine - ensacheuse h/f|bonduelle": {
     "keep": false,
@@ -18313,10 +18173,10 @@
   },
   "gestionnaire d'immeubles - f/h|icf habitat": {
     "keep": false,
-    "reason": "Gestionnaire d'immeubles : gestion locative, sans lien climat",
+    "reason": "Gestionnaire d'immeubles : poste ops, sans lien climat, Toulouse",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "v": 11
   },
   "sap business modules functional consultant f/h (cdi)|afd technologies": {
     "keep": false,
@@ -20995,6 +20855,146 @@
   "senior design engineer, aec (data centers)|build": {
     "keep": false,
     "reason": "Senior Design Engineer data centers, ingénierie/conception sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "consultant ingénieur énergie & finance|galileo rh": {
+    "keep": false,
+    "reason": "Consultant ingénieur énergie & finance via cabinet RH, sans angle climat explicite ; finance, pas stratégie climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "dgt-polezerocarbone- phtk - adjoint(e) au chef de bureau h/f|choisir le service public": {
+    "keep": true,
+    "reason": "Pôle Zéro Carbone de la DGT : politiques publiques climat, adjoint chef de bureau, Paris, poste public stratégique en phase avec le profil",
+    "borderline": false,
+    "score": 72,
+    "v": 11
+  },
+  "dgt-polezerocarbone- fc - adjoint(e) au chef de bureau h/f|choisir le service public": {
+    "keep": true,
+    "reason": "Pôle Zéro Carbone de la DGT : politiques publiques climat, adjoint chef de bureau, Paris, poste public stratégique en phase avec le profil",
+    "borderline": false,
+    "score": 72,
+    "v": 11
+  },
+  "chargé(e) d'études empreinte carbone – siège ap-hp f/h|choisir le service public": {
+    "keep": true,
+    "reason": "Chargé d'études empreinte carbone à l'AP-HP : forte dominante carbone, Paris, mais niveau et séniorité incertains",
+    "borderline": true,
+    "score": 55,
+    "v": 11
+  },
+  "chargé(e) d'études empreinte carbone – siège ap-hp f/h|assistance hôpitaux de paris": {
+    "keep": false,
+    "reason": "La description mentionne un stage : rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "chargé(e) d'études empreinte carbone – siège ap-hp f/h|ap-hp": {
+    "keep": true,
+    "reason": "Chargé d'études empreinte carbone à l'AP-HP : forte dominante carbone, Paris, mais niveau et séniorité incertains",
+    "borderline": true,
+    "score": 55,
+    "v": 11
+  },
+  "responsable transition écologique et environnement (h/f)|mairie": {
+    "keep": false,
+    "reason": "Poste en Essonne (Juvisy-sur-Orge), hors zone cible ; mairie, hors Paris et PACA",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "senior regenerative agriculture/agroecology manager (m/f)|givaudan": {
+    "keep": false,
+    "reason": "Manager agriculture régénérative chez Givaudan à Argenteuil : poste orienté sourcing/terrain agronomique, Senior, sans angle clair de conseil climat, hors zone",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "vsc - chargé-e de mission transition ecologique f/h|ademe": {
+    "keep": false,
+    "reason": "VSC (volontariat service civique) : statut junior/volontariat, assimilé à un poste junior",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "senior sre h/f|sweep": {
+    "keep": false,
+    "reason": "Senior SRE : dev/infra pur, rejeté même chez Sweep",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "chargé de stratégie et placement affinitaire – europe (cdd)|marsh mclennan": {
+    "keep": false,
+    "reason": "Stratégie et placement affinitaire en assurance : sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "chef de projets appels d'offre iard - cdi h/f|wtw": {
+    "keep": false,
+    "reason": "Appels d'offres IARD : assurance classique, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "gestionnaire production en assurances - cdd h/f|wtw": {
+    "keep": false,
+    "reason": "Gestionnaire production en assurances : poste ops, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "développeur immobilier - f/h|icf habitat": {
+    "keep": false,
+    "reason": "Développeur immobilier : sans lien climat, ICF Habitat n'est pas du conseil interne ciblé",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "cdd - internal auditor (m/f)|danone": {
+    "keep": false,
+    "reason": "Auditeur interne : finance/audit, sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "electromécanicien mécanicien h/f|bonduelle": {
+    "keep": false,
+    "reason": "Électromécanicien : technicien maintenance, rejet absolu",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "operateur circuit de fabrication 6x8 (h/f)|roquette": {
+    "keep": false,
+    "reason": "Opérateur de production en usine, poste terrain/production sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "assistant(e) commercial adv f/h|invivo": {
+    "keep": false,
+    "reason": "Assistant commercial ADV, poste administratif/commercial sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "assistant(e) administratif f/h|invivo group": {
+    "keep": false,
+    "reason": "Assistant administratif, hors profil et sans lien climat",
+    "borderline": false,
+    "score": 0,
+    "v": 11
+  },
+  "contrôleur de gestion senior fp&a france - fhx|sodiaal": {
+    "keep": false,
+    "reason": "Contrôleur de gestion FP&A, poste finance sans lien climat",
     "borderline": false,
     "score": 0,
     "v": 11

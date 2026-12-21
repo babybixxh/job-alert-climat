@@ -24,6 +24,18 @@
     "is_new": false
   },
   {
+    "id": "https://fr.linkedin.com/jobs/view/manager-de-projet-environnement-am%C3%A9nagement-et-infrastructure-at-arcadis-4483425832",
+    "title": "Manager de projet environnement Aménagement et Infrastructure",
+    "company": "Arcadis",
+    "location": "Marseille",
+    "url": "https://fr.linkedin.com/jobs/view/manager-de-projet-environnement-am%C3%A9nagement-et-infrastructure-at-arcadis-4483425832",
+    "description": "",
+    "source": "LinkedIn",
+    "borderline": true,
+    "score": 55,
+    "is_new": false
+  },
+  {
     "id": "https://fr.linkedin.com/jobs/view/responsable-activit%C3%A9-%C3%A9conomie-circulaire-transformation-des-mod%C3%A8les-h-f-at-ortec-group-4478780491",
     "title": "Responsable Activité Économie Circulaire & Transformation des Modèles H/F",
     "company": "Ortec Group",
@@ -120,7 +132,7 @@
     "title": "Gestionnaire données environnementales F/H (CDI)",
     "company": "GAZOCEAN",
     "location": "Allauch, Marseille",
-    "url": "https://www.adzuna.fr/land/ad/6007378400?se=rh5tg2H88RGDYYfaVJH30w&utm_medium=api&utm_source=ae8a5ffa&v=0440B126900ACB0867B6FB430298E76CEA610D9B",
+    "url": "https://www.adzuna.fr/details/6007378400?utm_medium=api&utm_source=ae8a5ffa",
     "description": "GAZOCEAN, compagnie maritime spécialisée dans le transport de Gaz Liquéfiés (GNL/GPL), arme une flotte de navires et valorise son expertise en proposa...",
     "salary": "",
     "date": "2026-12-17T00:55:07Z",
@@ -175,18 +187,6 @@
     "source": "ADEME",
     "borderline": true,
     "score": 55,
-    "is_new": false
-  },
-  {
-    "id": "https://recrutement.ademe.fr/offre-de-emploi/emploi-charge-e-de-mission-electrification-des-engins-agricoles-f-h_4922.aspx",
-    "title": "Chargé.e de mission Électrification des engins agricoles F/H",
-    "company": "ADEME",
-    "location": "France",
-    "url": "https://recrutement.ademe.fr/offre-de-emploi/emploi-charge-e-de-mission-electrification-des-engins-agricoles-f-h_4922.aspx",
-    "description": "",
-    "source": "ADEME",
-    "borderline": false,
-    "score": 68,
     "is_new": false
   },
   {
@@ -277,5 +277,33 @@
     "borderline": true,
     "score": 55,
     "is_new": false
+  },
+  {
+    "id": "6012639806",
+    "title": "DGT-POLEZEROCARBONE- PHTK - Adjoint(e) au chef de bureau H/F",
+    "company": "Choisir le Service Public",
+    "location": "Paris, Ile-de-France",
+    "url": "https://www.adzuna.fr/details/6012639806?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "Informations générales Organisme de rattachement Direction générale du Trésor (DGT) Référence MEF_2026-34588 Date de début de diffusion 18/12/2026 Dat...",
+    "salary": "",
+    "date": "2026-12-20T18:13:26Z",
+    "source": "Adzuna",
+    "borderline": false,
+    "score": 72,
+    "is_new": true
+  },
+  {
+    "id": "6012618995",
+    "title": "DGT-POLEZEROCARBONE- FC - Adjoint(e) au chef de bureau H/F",
+    "company": "Choisir le Service Public",
+    "location": "Paris, Ile-de-France",
+    "url": "https://www.adzuna.fr/details/6012618995?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "Informations générales Organisme de rattachement Direction générale du Trésor (DGT) Référence MEF_2026-34591 Date de début de diffusion 18/12/2026 Dat...",
+    "salary": "",
+    "date": "2026-12-20T17:56:07Z",
+    "source": "Adzuna",
+    "borderline": false,
+    "score": 72,
+    "is_new": true
   }
 ]
