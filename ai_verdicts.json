@@ -24329,13 +24329,13 @@
   },
   "responsable de service transition ecologique (h/f) - pt 2584|communauté de communes du genevois": {
     "keep": false,
-    "reason": "Direction d'un service transition écologique en Haute-Savoie, hors zone cible ; télétravail complet non confirmé et annonce indisponible.",
+    "reason": "Management d'un service transition écologique basé à Archamps (Haute-Savoie), hors PACA et Paris ; le télétravail complet n'est pas confirmé.",
     "borderline": false,
     "score": 0,
-    "alert": "",
+    "alert": "Hors zone ; contrat de 3 ans si non titulaire",
     "remote": "inconnu",
-    "read": false,
-    "tries": 1,
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "ingénieur senior matériaux durables - f/h/d|biomérieux": {
