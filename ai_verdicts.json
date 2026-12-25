@@ -25208,5 +25208,21 @@
     "read": true,
     "tries": 1,
     "v": 12
+  },
+  "informaticien industriel|coperion": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "experte controlling - esg reporting (w/m/d)|dhl": {
+    "keep": false,
+    "reason": "Contrôle de gestion et reporting ESG/taxonomie pour la flotte DHL à Bonn : reporting réglementaire pur, annonce en allemand.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Allemand probablement exigé",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
   }
 }

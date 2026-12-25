@@ -1,1 +1,342 @@
-{}
+{
+  "climate strategy expert|greenly": {
+    "pay": {
+      "lo": 42.0,
+      "hi": 52.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "ingénieur projet environnement ferroviaire h/f- 13|ortec group": {
+    "pay": {
+      "lo": 38.0,
+      "hi": 46.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "senior regenerative agriculture manager (m/f)|givaudan": {
+    "pay": {
+      "lo": 65.0,
+      "hi": 80.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "programme officer – carbon markets, policy and market transitions|oecd-ocde": {
+    "pay": {
+      "lo": 65.0,
+      "hi": 80.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "appui valorisation carbone-animation dispositif info contribution carbone (h/f|geres": {
+    "pay": {
+      "lo": 30.0,
+      "hi": 36.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "animation d'une communaute sur l'adaptation de l'habitat a la chaleur extreme|geres": {
+    "pay": {
+      "lo": 30.0,
+      "hi": 37.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "responsable transition écologique et environnement (h/f)|mairie": {
+    "pay": {
+      "lo": 40.0,
+      "hi": 50.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "un chef de projet stratégie énergie climat (h/f)|alec-mve": {
+    "pay": {
+      "lo": 36.0,
+      "hi": 44.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "gestionnaire données environnementales f/h (cdi)|gazocean": {
+    "pay": {
+      "lo": 36.0,
+      "hi": 44.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "environmental performance manager (h/f/x)|bel": {
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "chargé.e de missions amo conseil environnement - marseille (cdi) (h/f)|arep": {
+    "pay": {
+      "lo": 45.0,
+      "hi": 50.0,
+      "unit": "an",
+      "stated": true,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "12839 - mid-level impact modeller – climate risks, energy systems and socio-economic resilience|cmcc foundation - centro euro mediterraneo sui cambiamenti climatici": {
+    "pay": {
+      "lo": 34.0,
+      "hi": 42.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "chargé.e de portefeuille projets f/h|ademe": {
+    "pay": {
+      "lo": 39.0,
+      "hi": 47.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "chef-fe de projet « transition écologique »|cerema": {
+    "pay": {
+      "lo": 37.0,
+      "hi": 46.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "chef de projet eau et climat|s.m. du bassin des sorgues": {
+    "pay": {
+      "lo": 36.0,
+      "hi": 44.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "ingénieur(e) énergie et performance du patrimoine immobilier (energy manager)|fonction publique": {
+    "pay": {
+      "lo": 31.0,
+      "hi": 38.0,
+      "unit": "an",
+      "stated": true,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "programme manager – partnerships, capacity building and knowledge exchange|oecd": {
+    "pay": {
+      "lo": 65.0,
+      "hi": 80.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "midterm evaluation (mte) of the caribbean organizations for a resilient environment (core) project, remote|unjobs (onu/institutions)": {
+    "pay": {
+      "lo": 0.45,
+      "hi": 0.6,
+      "unit": "jour",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "$"
+    },
+    "v": 1
+  },
+  "chargé(e) de mission adaptation au changement climatique|communauté d'agglomération sud ste baume - la cadiere d'azur": {
+    "pay": {
+      "lo": 37.0,
+      "hi": 46.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "chargé(e) de mission résilience des pratiques rizicoles|syndicat mixte de gestion du parc naturel régional de camargue": {
+    "pay": {
+      "lo": 31.0,
+      "hi": 37.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "climate finance specialist, country platform (home based, retainer) - maseru, lesotho|unops - united nations office for project services": {
+    "pay": {
+      "lo": 0.35,
+      "hi": 0.45,
+      "unit": "jour",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "$"
+    },
+    "v": 1
+  },
+  "spécialiste en finance climatique (basé(e) à domicile - modalité - retainer, bénin)|unops - united nations office for project services": {
+    "pay": {
+      "lo": 0.3,
+      "hi": 0.4,
+      "unit": "jour",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "$"
+    },
+    "v": 1
+  },
+  "early warning expert- uganda|undrr - united nations office for disaster risk reduction": {
+    "pay": {
+      "lo": 5.5,
+      "hi": 7.0,
+      "unit": "mois",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "$"
+    },
+    "v": 1
+  },
+  "project associate / researcher|unep - united nations environment programme": {
+    "pay": {
+      "lo": 4.8,
+      "hi": 6.0,
+      "unit": "mois",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "$"
+    },
+    "v": 1
+  },
+  "consultant.e senior financial services – sustainability|wavestone": {
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "scientific project reviewers|relae": {
+    "pay": null,
+    "v": 1
+  },
+  "senior climate officer|rexel": {
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "(senior) certification specialist (all genders)|klim": {
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "strategic customer success manager (all genders)|klim": {
+    "pay": {
+      "lo": 60.0,
+      "hi": 75.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  }
+}
