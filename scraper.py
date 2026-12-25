@@ -41,6 +41,18 @@ KEYWORDS = [
 ]
 
 LOCATIONS = ["Paris", "Marseille", "Aix-en-Provence", "Toulon", "Nice"]
+# LinkedIn limite le nombre de requêtes : une recherche régionale remplace Toulon et
+# Nice, ce qui libère de la place pour les recherches « à distance » ci-dessous.
+LINKEDIN_LOCATIONS = ["Paris", "Marseille", "Aix-en-Provence", "Provence-Alpes-Côte d'Azur, France"]
+
+# Télétravail total, partout en France / en Europe (priorité demandée).
+REMOTE_LINKEDIN = [(k, "France") for k in (
+    "climat", "consultant climat", "bilan carbone", "décarbonation", "transition écologique",
+    "développement durable", "adaptation changement climatique", "climate", "sustainability consultant",
+    "carbon")] + [(k, "European Union") for k in (
+    "climate policy", "climate risk", "carbon accounting", "sustainability consultant")]
+REMOTE_FR_KEYWORDS = ["climat", "carbone", "décarbonation", "transition écologique",
+                      "développement durable", "transition énergétique", "environnement", "ESG"]
 
 # Mots-clés FR + EN pour les offres 100% télétravail Europe (Remotive, Arbeitnow) :
 # l'utilisateur lit l'anglais et le français, donc on couvre les deux.
@@ -312,6 +324,7 @@ APPEL_EXCLUDE_TERMS = [
 # Score IA en dessous duquel une offre n'est PAS poussée en notif temps réel.
 # 85 était trop strict (plus aucune notif ne partait) → abaissé à 80.
 PRIORITY_SCORE = 80
+PRIORITY_SCORE_REMOTE = 70  # full télétravail : notifié plus tôt (priorité demandée)
 # À Paris (hors entreprises suivies), score IA minimal pour retenir une offre :
 # ne garde que le conseil/stratégie senior bien noté, pas le RSE générique.
 PARIS_MIN_SCORE = 70
@@ -1068,8 +1081,7 @@ def search_france_travail(keyword, location):
         url = "https://api.francetravail.io/partenaire/offresdemploi/v2/offres/search"
         params = {
             "motsCles": keyword,
-            "commune": commune,
-            "distance": 30,
+            **({"commune": commune, "distance": 30} if commune else {}),  # vide = France entière
             "typeContrat": "CDI,CDD",
             "range": "0-9",
         }
@@ -2338,7 +2350,16 @@ def _linkedin_throttle():
         _LINKEDIN_LAST[0] = time.time()
 
 
-def search_linkedin(keyword, location):
+def search_linkedin_remote(keyword, location):
+    """Recherche LinkedIn limitée aux offres « à distance ». Ce filtre est rempli
+    par l'employeur et souvent faux : c'est l'IA qui tranche en lisant l'annonce."""
+    jobs = search_linkedin(keyword, location, remote=True)
+    for job in jobs:
+        job["hint"] = "Affiché « à distance » sur LinkedIn (à confirmer dans l'annonce)"
+    return jobs
+
+
+def search_linkedin(keyword, location, remote=False):
     """LinkedIn via l'API « jobs-guest » (sans authentification) utilisée par
     le widget public d'offres. Fragile et soumise à l'anti-bot LinkedIn :
     se désactive proprement (retour []) sur tout statut non-200. Conservée
@@ -2358,6 +2379,8 @@ def search_linkedin(keyword, location):
             "f_TPR": "r604800",  # postées dans les 7 derniers jours
             "start": 0,
         }
+        if remote:
+            params["f_WT"] = "2"  # télétravail
         r = requests.get(url, params=params, headers=headers, timeout=15)
         if r.status_code == 429:
             # Trop de requêtes : on attend, puis UNE seule nouvelle tentative
@@ -3000,6 +3023,14 @@ EXIGÉ ; expérience obligatoire en pétrole-gaz, pharma, nucléaire ou défense
 majoritairement commercial ou de communication ; reporting réglementaire pur (CSRD, CBAM, VSME,
 audit ESG, notation extra-financière) ; stage, alternance, service civique, volontariat ; langue
 exigée autre que le français ou l'anglais.
+TÉLÉTRAVAIL TOTAL = PRIORITÉ N°1 du candidat (il vit à Marseille et peut travailler de chez lui) :
+- Renseigne "teletravail" : "complet" UNIQUEMENT si l'annonce dit clairement que le poste se fait à
+  100 % à distance ET qu'il est possible depuis la France (France, Europe/EMEA ou monde entier) ;
+  "partiel" si des jours sur site sont prévus (même 1 par semaine) ou si c'est hybride ; "non" si
+  présentiel ; "inconnu" si l'annonce n'en parle pas. L'étiquette d'un site (« Affiché à distance »)
+  ne suffit pas à elle seule. Des déplacements ponctuels restent compatibles avec "complet".
+- "complet" → critères ÉLARGIS comme pour la PACA, et +10 au score, où que soit l'employeur.
+- Télétravail réservé aux résidents d'un autre pays (US only, Germany only…) → REJETTE.
 ÉLÉMENTS NON BLOQUANTS, à signaler dans "alerte" : catégorie B de la fonction publique ; salaire
 annoncé inférieur à 45 k€ brut/an ; contrat de moins de 12 mois ; appel à consultant / freelance.
 
@@ -3079,8 +3110,9 @@ générique / borderline). Pour une offre rejetée, score = 0.
 Réponds UNIQUEMENT avec un JSON (sans texte avant/après, sans backticks).
 Chaque objet : index, keep (bool), borderline (bool), score (int 0-100), reason (UNE phrase
 concrète tirée de l'annonce : missions clés et adéquation, 160 caractères max), alerte (texte
-court comme "CDD 10 mois", "Catégorie B", "38 k€", ou "" si rien à signaler).
-[{{"index": 0, "keep": true, "borderline": false, "score": 90, "reason": "Pilote les stratégies bas-carbone de clients industriels ; 5 ans d'expérience demandés", "alerte": ""}}, ...]"""
+court comme "CDD 10 mois", "Catégorie B", "38 k€", ou "" si rien à signaler), teletravail
+("complet", "partiel", "non" ou "inconnu").
+[{{"index": 0, "keep": true, "borderline": false, "score": 90, "reason": "Pilote les stratégies bas-carbone de clients industriels ; 5 ans d'expérience demandés", "alerte": "", "teletravail": "partiel"}}, ...]"""
 
     decisions = _parse_json_list(_llm_chat(prompt))
 
@@ -3092,6 +3124,7 @@ court comme "CDD 10 mois", "Catégorie B", "38 k€", ou "" si rien à signaler)
         job = jobs[idx]
         judged.add(idx)
         alert = str(decision.get("alerte") or "").strip()[:60]
+        remote = str(decision.get("teletravail") or "inconnu").strip().lower()
         keep = bool(decision.get("keep"))
         borderline = bool(decision.get("borderline"))
         reason = decision.get('reason', '')
@@ -3103,11 +3136,11 @@ court comme "CDD 10 mois", "Catégorie B", "38 k€", ou "" si rien à signaler)
         if verdicts is not None:
             verdicts[ai_key(job)] = {"keep": keep, "reason": reason,
                                      "borderline": borderline, "score": score,
-                                     "alert": alert, "read": bool(_ai_text(job)),
+                                     "alert": alert, "remote": remote, "read": bool(_ai_text(job)),
                                      "tries": (verdicts.get(ai_key(job)) or {}).get("tries", 0) + 1,
                                      "v": AI_PROMPT_VERSION}
         if keep:
-            job.update(borderline=borderline, score=score, reason=reason, alert=alert)
+            job.update(borderline=borderline, score=score, reason=reason, alert=alert, remote=remote)
             kept.append(job)
         else:
             print(f"  IA exclu: {job['title']} → {reason}")
@@ -3143,13 +3176,15 @@ def filter_jobs_with_ai(jobs):
         # Une offre jugée sans son texte (LinkedIn en 429…) a droit à un 2e essai.
         unread = cached and not cached.get("read", True) and cached.get("tries", 1) < 2
         if (cached is None or cached.get("v") != AI_PROMPT_VERSION or cached.get("triage")
+                or (cached.get("keep") and "remote" not in cached)  # avant la question télétravail
                 or (unread and "linkedin.com" in job.get("url", ""))):
             # Jamais jugée, ou jugée sous d'anciennes règles → (ré)évaluer.
             to_evaluate.append(job)
         elif cached.get("keep"):
             job["borderline"] = cached.get("borderline", False)
             job["score"] = cached.get("score", DEFAULT_KEPT_SCORE)
-            job["reason"], job["alert"] = cached.get("reason", ""), cached.get("alert", "")
+            for field in ("reason", "alert", "remote"):
+                job[field] = cached.get(field, "")
             kept.append(job)
         else:
             log_excluded(job['title'], job['company'], job.get('location', ''),
@@ -3265,6 +3300,8 @@ def deduplicate(jobs):
             twin["full_text"] = job["full_text"]
         if job.get("company_watch"):
             twin["company_watch"] = True
+        if job.get("hint") and job["hint"] not in twin.get("hint", ""):
+            twin["hint"] = f"{twin.get('hint', '')} ; {job['hint']}".strip(" ;")
     return unique
 
 
@@ -3297,7 +3334,8 @@ SOURCE_COLORS = {
     "ReliefWeb": "#c8102e", "SmartRecruiters": "#00b6b0", "UNjobs": "#009edb",
     "Emploi-Territorial": "#1d4e89", "Impactpool": "#0072bc", "EuroBrussels": "#003399",
     "Coordination SUD": "#b5442c", "Emploi-Environnement": "#4c8c2b", "SNCF": "#82006e",
-    "Site carrières": "#37474f",
+    "Site carrières": "#37474f", "Himalayas": "#4b3fa7", "climate.jobs": "#0b7a53",
+    "Makesense": "#d0402b",
     "Open-C": "#0a7d8c", "Remote Climate Jobs": "#2e7d32",
 }
 
@@ -3367,6 +3405,10 @@ def section_html(title, emoji, jobs, color, sink=None):
             badges += _pill("🤖 NON VÉRIFIÉ IA", "#8a6d3b")
         elif job.get("borderline"):
             badges += _pill("⚠️ À VÉRIFIER", "#d99000")
+        if job.get("remote") == "complet":
+            badges += _pill("🏠 100 % TÉLÉTRAVAIL", "#1f7a99")
+        elif job.get("remote") == "partiel":
+            badges += _pill("🏢 Hybride", "#eef2ef", "#5a6b60")
         badges += _pill(source, sc) if source else ""
 
         meta = ""
@@ -3620,8 +3662,11 @@ def build_email(jobs, feedback_url, excluded_log=None, disappeared=None,
     appels = appels or []
     enr = enr or []
     today = datetime.now().strftime("%d/%m/%Y")
-    watchlist = [j for j in jobs if j.get("company_watch")]
-    geo_jobs = [j for j in jobs if not j.get("company_watch")]
+    # Le télétravail total confirmé par l'annonce passe avant tout le reste.
+    full_remote = [j for j in jobs if j.get("remote") == "complet"]
+    others = [j for j in jobs if j.get("remote") != "complet"]
+    watchlist = [j for j in others if j.get("company_watch")]
+    geo_jobs = [j for j in others if not j.get("company_watch")]
     marseille, paca, paris = categorize(geo_jobs)
     total = len(jobs)
     new_total = sum(1 for j in jobs if j.get("is_new"))
@@ -3666,7 +3711,7 @@ def build_email(jobs, feedback_url, excluded_log=None, disappeared=None,
       </div>
       <div style="padding:18px 20px 26px">
         <div style="font-size:12.5px;color:#6a756e;margin-bottom:12px">
-          🎯 {len(watchlist)} ciblées &nbsp;·&nbsp; 🔵 Marseille {len(marseille)} &nbsp;·&nbsp; 🟢 PACA {len(paca)} &nbsp;·&nbsp; 🏠 Hors-PACA/remote {len(paris)}
+          🏠 100 % télétravail {len(full_remote)} &nbsp;·&nbsp; 🎯 {len(watchlist)} ciblées &nbsp;·&nbsp; 🔵 Marseille {len(marseille)} &nbsp;·&nbsp; 🟢 PACA {len(paca)} &nbsp;·&nbsp; 🔴 Hors PACA {len(paris)}
         </div>
         <div style="margin:0 0 14px;padding:11px 14px;background:#fff8e6;border:1px solid #f0d98a;border-radius:8px;font-size:12.5px;color:#7a5b00;line-height:1.5">
           ℹ️ <strong>Filtre Paris</strong> — on n'y retient que le conseil/stratégie climat senior bien noté (score ≥ {PARIS_MIN_SCORE}) et toutes les offres de tes entreprises suivies. Marseille, PACA et télétravail ne sont pas filtrés.
@@ -3675,6 +3720,7 @@ def build_email(jobs, feedback_url, excluded_log=None, disappeared=None,
             👎 Signaler des offres non pertinentes
         </a>
     """
+    body += section_html("100 % télétravail", "🏠", full_remote, "#1f7a99")
     body += appels_section_html(appels)
     body += enr_section_html(enr)
 
@@ -3688,13 +3734,14 @@ def build_email(jobs, feedback_url, excluded_log=None, disappeared=None,
     # Section « Hors PACA » découpée en sous-catégories : télétravail, salaire
     # élevé, puis le reste (Paris & autres villes). Buckets exclusifs, dans cet
     # ordre de priorité (une offre remote bien payée va dans Télétravail).
-    remote_jobs = [j for j in paris if is_remote_location(j.get("location", ""))]
+    remote_jobs = [j for j in paris if is_remote_location(j.get("location", ""))
+                   and j.get("remote") not in ("partiel", "non")]
     used = {id(j) for j in remote_jobs}
     high_sal = [j for j in paris if id(j) not in used
                 and (salary_max_k(j.get("salary", "")) or 0) >= HIGH_SALARY_K]
     used |= {id(j) for j in high_sal}
     autres = [j for j in paris if id(j) not in used]
-    body += section_html("Télétravail / Remote", "🏠", remote_jobs, "#1f7a99")
+    body += section_html("Télétravail à confirmer", "🏡", remote_jobs, "#1f7a99")
     body += section_html(f"Salaire élevé (≥ {HIGH_SALARY_K} k€)", "💰", high_sal, "#7a5b00")
     body += section_html("Autres — Paris &amp; France", "🔴", autres, "#993c1d")
     body += disappeared_section_html(disappeared or [])
@@ -3729,9 +3776,10 @@ def send_email(html_body, job_count):
 # rien donné (Climatebase, bloqué dès le départ, passait inaperçu).
 EXPECTED_SOURCES = {"LinkedIn", "Adzuna", "France Travail", "ADEME", "Service Public", "JTMS",
                     "SmartRecruiters", "UNjobs", "APEC", "Climatebase", "Emploi-Territorial",
-                    "Impactpool", "EuroBrussels", "Emploi-Environnement", "Site carrières"}
+                    "Impactpool", "EuroBrussels", "Emploi-Environnement", "Site carrières", "Himalayas",
+                    "climate.jobs"}
 # Zéro offre y est normal (petite structure, filtre étroit) : pas d'alerte.
-MAY_BE_EMPTY = {"Open-C", "SNCF", "Coordination SUD", "Remote Climate Jobs", "Greenhouse", "Lever",
+MAY_BE_EMPTY = {"Makesense", "Open-C", "SNCF", "Coordination SUD", "Remote Climate Jobs", "Greenhouse", "Lever",
                 "Remote EU", "ESS"}
 
 
@@ -3761,7 +3809,8 @@ def send_priority_alert(jobs):
     nouvelles offres à très haut score. No-op silencieux si aucun secret de
     notif n'est configuré."""
     priority = [j for j in jobs
-                if j.get("is_new") and j.get("score", 0) >= PRIORITY_SCORE]
+                if j.get("is_new") and j.get("score", 0) >=
+                (PRIORITY_SCORE_REMOTE if j.get("remote") == "complet" else PRIORITY_SCORE)]
     top = max((j.get("score", 0) for j in jobs if j.get("is_new")), default=0)
     if not priority:
         print(f"  Notif prioritaire : aucune offre ≥{PRIORITY_SCORE} "
@@ -3770,7 +3819,8 @@ def send_priority_alert(jobs):
     priority.sort(key=lambda j: j.get("score", 0), reverse=True)
     lines = [f"🔥 {len(priority)} offre(s) climat à fort potentiel :"]
     for j in priority[:10]:
-        lines.append(f"• [{j.get('score')}/100] {j['title']} — {j['company']} ({j['location']})\n{j['url']}")
+        home = "🏠 100 % télétravail — " if j.get("remote") == "complet" else ""
+        lines.append(f"• [{j.get('score')}/100] {home}{j['title']} — {j['company']} ({j['location']})\n{j['url']}")
     text = "\n\n".join(lines)
 
     tg_token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
@@ -3797,7 +3847,8 @@ def send_priority_alert(jobs):
 # mot climat dans l'intitulé passent par un premier tri avant lecture complète.
 PREFILTER_SOURCES = {"Adzuna", "France Travail", "LinkedIn", "APEC", "Jooble", "Hellowork",
                      "Greenjob.fr", "Emploi-Territorial", "Emploi-Environnement", "EuroBrussels",
-                     "Impactpool", "Coordination SUD"}
+                     "Impactpool", "Coordination SUD", "Himalayas", "climate.jobs", "Makesense",
+                     "Remote EU"}
 
 
 def main():
@@ -3833,7 +3884,13 @@ def main():
         for location in LOCATIONS:
             tasks.append((search_adzuna, (keyword, location)))
             tasks.append((search_france_travail, (keyword, location)))
+        for location in LINKEDIN_LOCATIONS:
             tasks.append((search_linkedin, (keyword, location)))
+    for keyword in REMOTE_FR_KEYWORDS:
+        tasks.append((search_adzuna, (f"{keyword} télétravail", "France")))
+        tasks.append((search_france_travail, (f"{keyword},télétravail", "France")))
+    for args in REMOTE_LINKEDIN:
+        tasks.append((search_linkedin_remote, args))
     for fn in (search_ademe, search_adzuna_companies, search_jtms,
                search_service_public, search_ess, search_remotive,
                search_arbeitnow, search_climatebase, search_apec,
@@ -3912,6 +3969,9 @@ def main():
     # sous des viviers (« rosters ») et consultances lointaines à peine liés au profil.
     kept_after_paris = []
     for job in all_jobs:
+        if job.get("remote") == "complet":
+            kept_after_paris.append(job)  # priorité : aucun seuil de lieu
+            continue
         if (is_paris_location(job.get("location", "")) and not job.get("company_watch")
                 and job.get("score", 0) < PARIS_MIN_SCORE):
             log_excluded(job["title"], job["company"], job.get("location", ""),
@@ -3987,7 +4047,7 @@ def main():
     html = build_email(jobs, feedback_url, EXCLUDED_LOG, disappeared, health_alerts, appels, enr)
     if dry_run:
         for j in sorted(jobs, key=lambda x: -x.get("score", 0)):
-            print(f"  RETENUE {j.get('score')} [{j['source']}]{' NOUVEAU' if j['is_new'] else ''} "
+            print(f"  RETENUE {j.get('score')} [{j['source']}]{' NOUVEAU' if j['is_new'] else ''} <{j.get('remote', '?')}> "
                   f"{j['title']} — {j['company']} ({j['location']}) | {j.get('reason', '')} | {j.get('alert', '')}")
         return
     send_email(html, len(jobs))

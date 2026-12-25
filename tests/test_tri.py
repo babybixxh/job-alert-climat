@@ -220,3 +220,41 @@ def test_linkedin_429_nouvelle_tentative(monkeypatch):
     monkeypatch.setattr(s.requests, "get", get)
     monkeypatch.setattr(s.time, "sleep", lambda _: None)
     assert s.search_linkedin("climat", "Marseille") == [] and len(calls) == 2
+
+
+# ------------------------------------------------------------------ télétravail
+def test_himalayas_seulement_faisable_depuis_la_france():
+    mk = lambda t, where: {"title": t, "companyName": "C", "locationRestrictions": where,
+                           "applicationLink": "https://h/" + t, "description": "<p>x</p>"}
+    out = p.parse_himalayas({"jobs": [mk("a", []), mk("b", ["France"]), mk("c", ["Belgium", "France"]),
+                                      mk("d", ["United States"])]})
+    assert [j["location"] for j in out] == ["Télétravail — monde entier", "Télétravail — France",
+                                            "Télétravail — Europe"]
+
+
+def test_climate_jobs():
+    html = """<article class="cj-row"><a class="cj-rt" href="/company/x/y">Climate Analyst</a>
+    <p class="cj-rco">350.org</p><span class="cj-loc">Europe</span><span class="cj-chip cj-re">Remote</span>
+    <span class="cj-sal">€59K</span></article>"""
+    out = p.parse_climate_jobs(html)[0]
+    assert out["url"] == "https://climate.jobs/company/x/y" and out["location"] == "Télétravail — Europe"
+
+
+def test_makesense_ecarte_benevolat():
+    card = """<a class="job__link" href="/fr/jobs/{i}#s"><span class="job__company">C</span>
+    <h3 class="job__title">T{i}</h3><div class="meta__tag">{c}</div><div class="meta__tag">Lyon, France</div></a>"""
+    out = p.parse_makesense(card.format(i=1, c="CDI") + card.format(i=2, c="Bénévolat"))
+    assert [j["title"] for j in out] == ["T1"] and out[0]["location"] == "Télétravail — Lyon, France"
+
+
+def test_condense_garde_le_teletravail():
+    text = "Missions " + "a " * 3000 + "Ce poste est ouvert en full remote depuis toute la France." + " b" * 1500
+    assert "full remote depuis toute la France" in p.condense(text)
+
+
+def test_section_teletravail_en_tete():
+    a = job("Consultant A", location="Marseille", score=90, is_new=True, remote="partiel")
+    b = job("Consultant B", "Ciblée", "Paris", score=60, is_new=True, remote="complet", company_watch=True)
+    html = s.build_email([a, b], "https://x/feedback.html")
+    assert html.index("Consultant B") < html.index("Consultant A") and html.count("Consultant B") == 1
+    assert "100 % TÉLÉTRAVAIL" in html and "Hybride" in html

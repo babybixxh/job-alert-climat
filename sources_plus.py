@@ -142,7 +142,7 @@ def parse_impactpool(html):
 
 def search_impactpool():
     base = "https://www.impactpool.org/search?q="
-    pages = [base + quote_plus(q) + p for q in ("climate", "climate adaptation", "climate policy")
+    pages = [base + quote_plus(q) + p for q in ("climate", "climate adaptation", "climate policy", "climate home based")
              for p in ("", "&page=2")]
     return _run("Impactpool", pages, lambda r: parse_impactpool(r.text))
 
@@ -233,6 +233,83 @@ def parse_sncf(html):
 
 def search_sncf():
     return _run("SNCF", ["https://emploi.sncf.com/nos-offres"], lambda r: parse_sncf(r.text))
+
+
+# ---------------------------------------------------------------- Télétravail : Himalayas
+# API publique qui précise les pays autorisés : `country=FR` ne renvoie que les
+# offres faisables depuis la France (ou du monde entier).
+HIMALAYAS_QUERIES = ["climate", "sustainability", "carbon", "climate risk", "climate policy",
+                     "decarbonization", "ESG", "environmental", "climat", "resilience"]
+
+
+def parse_himalayas(data):
+    jobs = []
+    for j in data.get("jobs", []):
+        where = j.get("locationRestrictions") or []
+        if where and "France" not in where:
+            continue
+        zone = "monde entier" if not where else "France" if where == ["France"] else "Europe"
+        pay = ""
+        if j.get("minSalary") and (j.get("salaryPeriod") or "annual") == "annual":
+            pay = f"{j['minSalary'] // 1000}-{(j.get('maxSalary') or j['minSalary']) // 1000} k{j.get('currency') or ''}"
+        jobs.append(_job(" ".join(j["title"].split()), j.get("companyName"), f"Télétravail — {zone}",
+                         j.get("applicationLink") or j.get("guid"), "Himalayas", salary=pay,
+                         hint="Télétravail ouvert à la France selon Himalayas",
+                         full_text=html_to_text(j.get("description"))))
+    return jobs
+
+
+def search_himalayas():
+    base = "https://himalayas.app/jobs/api/search?country=FR&q="
+    return _run("Himalayas", [base + quote_plus(q) for q in HIMALAYAS_QUERIES],
+                lambda r: parse_himalayas(r.json()))
+
+
+# ---------------------------------------------------------------- climate.jobs (partie publique)
+def parse_climate_jobs(html):
+    soup, jobs = BeautifulSoup(html, "html.parser"), []
+    for row in soup.select("article.cj-row"):
+        a = row.select_one("a.cj-rt[href]")
+        if not a:
+            continue
+        place, remote = _txt(row.select_one(".cj-loc")), row.select_one(".cj-re")
+        if remote and not place:
+            place = "monde entier"
+        jobs.append(_job(_txt(a), _txt(row.select_one(".cj-rco")),
+                         f"Télétravail — {place}" if remote else place,
+                         urljoin("https://climate.jobs", a["href"]), "climate.jobs",
+                         salary=_txt(row.select_one(".cj-sal")), hint=_txt(row.select_one(".cj-g2"))))
+    return jobs
+
+
+def search_climate_jobs():
+    # Uniquement les pages « propres » autorisées par leur robots.txt.
+    return _run("climate.jobs", ["https://climate.jobs/jobs/location/france",
+                                 "https://climate.jobs/jobs/location/france/remote"],
+                lambda r: parse_climate_jobs(r.text))
+
+
+# ---------------------------------------------------------------- Makesense (télétravail total)
+def parse_makesense(html):
+    soup, jobs = BeautifulSoup(html, "html.parser"), []
+    for a in soup.select("a.job__link[href]"):
+        tags = [_txt(t) for t in a.select(".meta__tag")]
+        if re.search(r"b[ée]n[ée]volat|stage|alternance|service civique|m[ée]c[ée]nat|associ[ée]|autres",
+                     " ".join(tags), re.I) or not tags:
+            continue
+        place = next((t for t in tags if re.search(r"france|belgique|suisse|europe", t, re.I)), "France")
+        jobs.append(_job(_txt(a.select_one(".job__title")), _txt(a.select_one(".job__company")),
+                         f"Télétravail — {place}",
+                         urljoin("https://jobs.makesense.org", a["href"].split("#")[0]), "Makesense",
+                         hint="Affiché en télétravail total sur Makesense ; " + _txt(a.select_one(".job__mission"))[:200]))
+    return jobs
+
+
+def search_makesense():
+    base = "https://jobs.makesense.org/fr/s/jobs/all?remote=full&s="
+    return _run("Makesense", [base + quote_plus(q) for q in
+                              ("climat", "carbone", "transition écologique", "environnement", "énergie")],
+                lambda r: parse_makesense(r.text))
 
 
 # ---------------------------------------------------------------- Sites carrières d'entreprises suivies
@@ -393,16 +470,36 @@ _PROFILE_RE = re.compile(r"profil (?:recherch|souhait|du candidat)|votre profil|
                          r"qualifications|requirements|what you.ll bring", re.I)
 
 
+_REMOTE_RE = re.compile(r"t[ée]l[ée]travail|remote|home[- ]?(?:based|office)|[àa] distance|"
+                        r"work from (?:home|anywhere)|hybrid|jours? (?:de|en) pr[ée]sentiel", re.I)
+
+
+def remote_snippets(text, limit=450):
+    """Passages parlant du télétravail : souvent en fin d'annonce, ils décident
+    si le poste est vraiment 100 % à distance."""
+    out, last = [], -1
+    for m in _REMOTE_RE.finditer(text):
+        if m.start() < last:
+            continue
+        last = m.end() + 90
+        out.append(text[max(0, m.start() - 60):last].strip())
+        if sum(map(len, out)) > limit:
+            break
+    return " / ".join(out)[:limit]
+
+
 def condense(text, limit=FULL_TEXT_MAX):
-    """Raccourcit une annonce sans perdre l'essentiel : le début (missions) et le
-    passage « profil / expérience », souvent placé à la fin."""
+    """Raccourcit une annonce sans perdre l'essentiel : le début (missions), le
+    passage « profil / expérience » (souvent à la fin) et le télétravail."""
     text = re.sub(r"^.*?Synth[èe]se de l.offre", "", text or "", count=1).strip()
     if len(text) <= limit:
         return text
     head = int(limit * 0.6)
     m = _PROFILE_RE.search(text, head)
     start = m.start() if m else len(text) - (limit - head)
-    return f"{text[:head]} […] {text[start:start + limit - head]}"
+    out = f"{text[:head]} […] {text[start:start + limit - head]}"
+    remote = remote_snippets(text)
+    return f"{out} […] TÉLÉTRAVAIL : {remote}" if remote else out
 
 
 def extract_job_text(html):
@@ -469,5 +566,7 @@ ALL_SOURCES = [
     ("Emploi-Territorial", search_emploi_territorial), ("Impactpool", search_impactpool),
     ("EuroBrussels", search_eurobrussels), ("Coordination SUD", search_coordination_sud),
     ("Emploi-Environnement", search_emploi_environnement), ("SNCF", search_sncf),
+    ("Himalayas", search_himalayas), ("climate.jobs", search_climate_jobs),
+    ("Makesense", search_makesense),
     ("Site carrières", search_ats_boards), ("Alertes mail", search_email_alerts),
 ]
