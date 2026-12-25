@@ -14,19 +14,25 @@ jobs:
           import requests,re,gzip,base64
           from concurrent.futures import ThreadPoolExecutor
           H={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36","Accept-Language":"fr-FR,fr;q=0.9"}
-          U={"et":"https://www.emploi-territorial.fr/emploi-mobilite/?search-mots-cles=climat",
-          "imp":"https://www.impactpool.org/search?q=climate","eb":"https://www.eurobrussels.com/jobs/environment",
-          "csud":"https://www.coordinationsud.org/espace-emploi/","csrss":"https://www.coordinationsud.org/offre-emploi/feed/",
-          "sncf":"https://emploi.sncf.com/nos-offres/?q=consultant","engie":"https://jobs.engie.com/services/rss/job/?locale=fr_FR&keywords=(consultant)",
-          "engie2":"https://jobs.engie.com/search/?q=consultant","openc":"https://fondation-open-c.org/nous-rejoindre/",
-          "quantis":"https://apply.workable.com/api/v1/widget/accounts/quantis?details=true","eebrss":"https://www.emploi-environnement.com/fr/gestion_offre/rss.php4",
-          "reset":"https://api.ashbyhq.com/posting-api/job-board/reset","isometric":"https://api.ashbyhq.com/posting-api/job-board/isometric"}
+          import urllib.parse as up
+          Q=lambda d: up.urlencode(d)
+          F="search_offre_form"
+          ET="https://www.emploi-territorial.fr/emploi-mobilite/?"
+          U={"et_climat":ET+Q({F+"[advsearch]":"climat"}),"et_adv":ET+Q({"adv-search":"climat"}),
+          "sncf_kw":"https://emploi.sncf.com/nos-offres?query=consultant","sncf_kw2":"https://emploi.sncf.com/nos-offres?keyword=consultant","sncf_s":"https://emploi.sncf.com/nos-offres?search=consultant",
+          "openc_raw":"https://fondation-open-c.org/nous-rejoindre/",
+          "imp_d":"https://www.impactpool.org/jobs/1254690","eb_d":"https://www.eurobrussels.com/job_display/299249/Associate_Green_Finance_Climate_Policy_EBRD_European_Bank_for_Reconstruction_and_Development_London_United_Kingdom",
+          "cs_d":"https://www.coordinationsud.org/offre-emploi/coordinateur-rice-du-programme-transfrontalier/","ee_d":"https://www.emploi-environnement.com/offre/artelia-chef-cheffe-projets-strategiques-batiment-h-f-349230.html",
+          "et_d":"https://www.emploi-territorial.fr/offre/o044261224000894-charge-informations-mediation",
+          "sncf_d":"https://emploi.sncf.com/nos-offres/898572","sr_d":"https://api.smartrecruiters.com/v1/companies/OECD/postings?limit=1",
+          "eng_strat":"https://jobs.engie.com/services/rss/job/?locale=fr_FR&keywords=(%22engie%20impact%22)","ecov":"https://api.smartrecruiters.com/v1/companies/ecovadis/postings?limit=100",
+          "imp2":"https://www.impactpool.org/search?q=climate+policy&page=2"}
           def g(kv):
               n,u=kv
               try:
                   r=requests.get(u,headers=H,timeout=25); t=r.text
                   t=re.sub(r"(?s)<style.*?</style>|<svg.*?</svg>|<!--.*?-->","",t)
-                  if n not in("imp","sncf","engie2"): t=re.sub(r"(?s)<script(?![^>]*ld\+json).*?</script>","",t)
+                  if n not in("openc_raw","sncf_kw"): t=re.sub(r"(?s)<script(?![^>]*ld\+json).*?</script>","",t)
                   return n,r.status_code,r.headers.get("content-type"),t[:600000]
               except Exception as e: return n,0,str(e)[:80],""
           with ThreadPoolExecutor(8) as ex: R=list(ex.map(g,U.items()))
