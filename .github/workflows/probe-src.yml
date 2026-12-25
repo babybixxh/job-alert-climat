@@ -14,15 +14,14 @@ jobs:
           import requests,re,gzip,base64
           from concurrent.futures import ThreadPoolExecutor
           H={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36","Accept-Language":"fr-FR,fr;q=0.9"}
-          LI="https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?f_WT=2&f_TPR=r604800&start=0&"
-          U={"li_fr":LI+"keywords=climat&location=France","li_eu":LI+"keywords=climate%20policy&location=European%20Union","li_fr2":LI+"keywords=bilan%20carbone&location=France",
-          "remoteok":"https://remoteok.com/api?tag=climate","himalayas":"https://himalayas.app/jobs/api/search?q=climate&limit=20","himalayas0":"https://himalayas.app/jobs/api?limit=20",
-          "jobicy":"https://jobicy.com/api/v2/remote-jobs?count=50&tag=climate","jobicy_fr":"https://jobicy.com/api/v2/remote-jobs?count=50&geo=france",
-          "wwr":"https://weworkremotely.com/remote-jobs.rss","wnomads":"https://www.workingnomads.com/api/exposed_jobs/",
-          "terrado":"https://www.terra.do/climate-jobs/job-board/?remote=true","ctl":"https://www.climatetechlist.com/jobs","ctl_remote":"https://www.climatetechlist.com/remote-climate-jobs",
-          "idealist":"https://www.idealist.org/en/jobs?q=climate&locationType=REMOTE","euremote":"https://euremotejobs.com/?s=climate","eur_feed":"https://euremotejobs.com/feed/?post_type=job_listing&search_keywords=climate",
-          "imp_home":"https://www.impactpool.org/search?q=climate+home+based","climatejobs":"https://climate.jobs","gjb":"https://www.goodjobs.eu/jobs?q=climate","escapecity":"https://www.escapethecity.org/search/jobs?q=climate",
-          "makesense":"https://jobs.makesense.org/fr/s/jobs/all?s=climat&remote=full","remotefr":"https://remotefr.com/","greenjobs":"https://www.greenjobs.co.uk/browse-jobs/?keywords=climate&location=remote","jobgether":"https://jobgether.com/remote-jobs/climate"}
+          HI="https://himalayas.app/jobs/api/search?"
+          MK="https://jobs.makesense.org/fr/s/jobs/all?remote=full&s="
+          U={"cj_remote":"https://climate.jobs/jobs/work-type/remote","cj_fr":"https://climate.jobs/jobs/location/france","cj_eu":"https://climate.jobs/jobs?q=climate&work_type=remote&region=europe","cj_robots":"https://climate.jobs/robots.txt",
+          "h_fr":HI+"q=climate&country=FR","h_fr2":HI+"q=sustainability&country=France","h_ww":HI+"q=climate&worldwide=true","h_p2":HI+"q=climate&offset=20&limit=20","h_page":HI+"q=climate&page=2",
+          "jy_eu":"https://jobicy.com/api/v2/remote-jobs?count=50&geo=europe&tag=sustainability","jy_eu2":"https://jobicy.com/api/v2/remote-jobs?count=50&geo=europe&tag=climate","jy_emea":"https://jobicy.com/api/v2/remote-jobs?count=50&geo=emea&tag=climate",
+          "mk_all":"https://jobs.makesense.org/fr/s/jobs/all?remote=full","mk_env":MK+"environnement","mk_trans":MK+"transition","mk_clim2":"https://jobs.makesense.org/fr/s/jobs/all?s=climat",
+          "li_paca":"https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?f_TPR=r604800&start=0&keywords=environnement&location=Provence-Alpes-C%C3%B4te%20d%27Azur%2C%20France",
+          "rl":"https://reliefweb.int/jobs?search=climate+remote","ngo":"https://www.idealist.org/en/remote-jobs","ethical":"https://www.charityjob.co.uk/remote-jobs?keywords=climate"}
           def g(kv):
               n,u=kv
               try:
