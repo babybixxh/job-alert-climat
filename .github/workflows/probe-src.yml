@@ -1,0 +1,86 @@
+name: Probe sources (temporaire)
+on:
+  push:
+    branches: [claude/job-alert-climat-access-p6j2cz]
+    paths: [.github/workflows/probe-src.yml]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip -q install requests beautifulsoup4
+      - run: |
+          cat > p.py <<'PY'
+          import requests,re,unicodedata,urllib.robotparser as rp
+          from urllib.parse import urlparse
+          from concurrent.futures import ThreadPoolExecutor
+          from bs4 import BeautifulSoup
+          import scraper as s
+          H={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36","Accept-Language":"fr-FR,fr;q=0.9"}
+          U={
+          "Emploi-Territorial":"https://www.emploi-territorial.fr/emploi-mobilite/?search-mots-cles=climat",
+          "Gazette emploi":"https://emploi.lagazettedescommunes.com/recherche?q=climat",
+          "Emploi-Environnement":"https://www.emploi-environnement.com/news/offres-emploi-environnement/",
+          "Reseau-TEE":"https://www.reseau-tee.net/offres-emploi.html",
+          "Makesense":"https://jobs.makesense.org/fr/jobs?query=climat",
+          "HelloWork":"https://www.hellowork.com/fr-fr/emploi/recherche.html?k=climat&l=Marseille",
+          "Cadremploi":"https://www.cadremploi.fr/emploi/liste_offres?motscles=climat",
+          "WTTJ":"https://www.welcometothejungle.com/fr/jobs?query=climat",
+          "EuroBrussels":"https://www.eurobrussels.com/jobs/environment",
+          "Impactpool":"https://www.impactpool.org/search?q=climate",
+          "EEA":"https://www.eea.europa.eu/en/about/working-at-eea",
+          "EU-Careers":"https://eu-careers.europa.eu/en/job-opportunities/open-vacancies",
+          "Coordination SUD":"https://www.coordinationsud.org/espace-emploi/",
+          "SNCF":"https://emploi.sncf.com/nos-offres/",
+          "EDF":"https://www.edf.fr/edf-recrute/rejoignez-nous/voir-les-offres/nos-offres",
+          "Engie":"https://jobs.engie.com/search/?q=consultant",
+          "AFD":"https://afd.profils.org/offres-emploi",
+          "Climatebase":"https://climatebase.org/jobs",
+          "Terra.do":"https://www.terra.do/climate-jobs/job-board/",
+          "80000Hours":"https://jobs.80000hours.org/",
+          "WorkOnClimate/ClimateTechList":"https://www.climatetechlist.com/jobs",
+          }
+          def t(kv):
+              n,u=kv
+              try:
+                  r=requests.get(u,headers=H,timeout=25); so=BeautifulSoup(r.text,"html.parser")
+                  lk={a["href"] for a in so.find_all("a",href=True) if re.search(r"offre|job|emploi|vacanc|annonce|/o\d",a["href"],re.I) and re.search(r"\d{3,}|-[a-z]+-[a-z]+-",a["href"])}
+                  o=urlparse(u); q=rp.RobotFileParser(); 
+                  rr=requests.get(f"{o.scheme}://{o.netloc}/robots.txt",headers=H,timeout=15); q.parse(rr.text.splitlines() if rr.status_code==200 else [])
+                  rss=[l.get("href") for l in so.find_all("link",type=re.compile("rss|atom"))][:2]
+                  return f"{n:30} HTTP {r.status_code} size={len(r.text)//1000}k liens={len(lk)} climat={len(re.findall('climat',so.get_text(),re.I))} robots={'ok' if q.can_fetch('*',u) else 'INTERDIT'} rss={rss} ex={sorted(lk)[:3]}"
+              except Exception as e: return f"{n:30} ERR {type(e).__name__}"
+          with ThreadPoolExecutor(8) as ex:
+              for x in ex.map(t,U.items()): print(x)
+          print("=== ATS")
+          A={"greenhouse":("https://boards-api.greenhouse.io/v1/boards/{}/jobs",lambda j:len(j["jobs"])),
+             "lever":("https://api.lever.co/v0/postings/{}?mode=json",len),
+             "ashby":("https://api.ashbyhq.com/posting-api/job-board/{}",lambda j:len(j["jobs"])),
+             "workable":("https://apply.workable.com/api/v1/widget/accounts/{}",lambda j:len(j["jobs"])),
+             "recruitee":("https://{}.recruitee.com/api/offers/",lambda j:len(j["offers"])),
+             "smartrecruiters":("https://api.smartrecruiters.com/v1/companies/{}/postings",lambda j:j["totalFound"])}
+          def sl(x):
+              x=unicodedata.normalize("NFKD",x).encode("ascii","ignore").decode().lower()
+              return re.sub(r"[^a-z0-9]+","",x)
+          jobs=[(l,a,c) for l in s.WTTJ_COMPANIES.values() for a in A for c in {sl(l)} if len(c)>2]
+          def g(z):
+              l,a,c=z; u,f=A[a]
+              try:
+                  r=requests.get(u.format(c),headers=H,timeout=12)
+                  n=f(r.json()) if r.status_code==200 else 0
+                  return (l,a,c,n,r.status_code)
+              except Exception: return (l,a,c,0,0)
+          with ThreadPoolExecutor(10) as ex: R=list(ex.map(g,jobs))
+          h=[x for x in R if x[3]>0]; print("entreprises avec offres:",len({x[0] for x in h}),"/",len(s.WTTJ_COMPANIES))
+          for x in h: print("  ",x[0],x[1],x[3])
+          import collections; print(collections.Counter((x[1],x[4]) for x in R).most_common(20))
+          print("=== LinkedIn detail")
+          js=s.search_linkedin("consultant climat","Paris")
+          for j in js[:3]:
+              i=re.search(r"(\d{8,})",j["url"]); 
+              if i:
+                  r=requests.get("https://www.linkedin.com/jobs-guest/jobs/api/jobPosting/"+i.group(1),headers=H,timeout=15)
+                  d=BeautifulSoup(r.text,"html.parser").find(class_=re.compile("show-more-less-html__markup")); print(r.status_code,j["title"][:50],"desc",len(d.get_text()) if d else 0)
+          PY
+          python p.py
