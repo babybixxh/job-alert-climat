@@ -355,7 +355,7 @@ def test_salaire_annonce_prime_et_estimation_signalee(tmp_path, monkeypatch):
     monkeypatch.setattr(s, "llm_config", lambda: ("", "", "", "Claude"))
     monkeypatch.setattr(s, "_llm_chat", fake)
     monkeypatch.setattr(s, "enrich_jobs", lambda jobs: None)
-    mk = lambda: [job(t, t) for t in "ABCD"] + [job("E", "E", salary="45 k€ – 50 k€")]
+    mk = lambda: [job(t, t, full_text="Rémunération : 38 000 € brut annuel") for t in "ABCD"] + [job("E", "E", salary="45 k€ – 50 k€")]
     jobs = mk()
     s.estimate_salaries(jobs)
     assert [s.pay_label(j)[0] for j in jobs] == [
@@ -379,3 +379,13 @@ def test_salaire_predit_par_adzuna_ignore():
     raw = {"salary_min": 45000, "salary_max": 50000}
     assert s._adzuna_salary({**raw, "salary_is_predicted": "1"}) == ""
     assert s._adzuna_salary({**raw, "salary_is_predicted": "0"}) == "45 k€ – 50 k€"
+
+
+def test_annonce_seulement_si_les_chiffres_y_sont():
+    pay = lambda lo, hi, unit="an": {"lo": lo, "hi": hi, "unit": unit, "stated": True}
+    ok = s._check_stated(pay(45, 50), "Salaire 45-50k€ selon profil")
+    assert ok["stated"] and not ok.get("from_only")
+    assert s._check_stated(pay(31, 38), "entre 31 000 € et 38 000 € brut")["hi"] == 38
+    assert s._check_stated(pay(31, 38), "À partir de 31 000 € brut")["from_only"]
+    assert s._check_stated(pay(30, 36), "de 2 500 à 3 000 € brut mensuel")["stated"]
+    assert not s._check_stated(pay(40, 48), "Poste de catégorie A, 35 h par semaine")["stated"]

@@ -119,18 +119,6 @@
     },
     "v": 1
   },
-  "chargé.e de missions amo conseil environnement - marseille (cdi) (h/f)|arep": {
-    "pay": {
-      "lo": 45.0,
-      "hi": 50.0,
-      "unit": "an",
-      "stated": true,
-      "low_conf": false,
-      "net": false,
-      "cur": "€"
-    },
-    "v": 1
-  },
   "12839 - mid-level impact modeller – climate risks, energy systems and socio-economic resilience|cmcc foundation - centro euro mediterraneo sui cambiamenti climatici": {
     "pay": {
       "lo": 34.0,
@@ -173,18 +161,6 @@
       "hi": 44.0,
       "unit": "an",
       "stated": false,
-      "low_conf": false,
-      "net": false,
-      "cur": "€"
-    },
-    "v": 1
-  },
-  "ingénieur(e) énergie et performance du patrimoine immobilier (energy manager)|fonction publique": {
-    "pay": {
-      "lo": 31.0,
-      "hi": 38.0,
-      "unit": "an",
-      "stated": true,
       "low_conf": false,
       "net": false,
       "cur": "€"

@@ -3354,6 +3354,34 @@ def _clean_pay(raw):
             "net": bool(raw.get("net")), "cur": raw.get("devise") if raw.get("devise") in ("$", "£") else "€"}
 
 
+def _amount_in(text, value, unit):
+    """Le montant (en milliers) figure-t-il dans l'annonce, tel quel ou en mensuel ?"""
+    numbers = []
+    for m in re.finditer(r"(\d{1,3}(?:[ .,\u00a0\u202f]\d{3})+|\d+(?:[.,]\d{1,2})?)\s*(k)?", text, re.I):
+        raw = m.group(1)
+        if re.fullmatch(r"\d{1,3}(?:[ .,\u00a0\u202f]\d{3})+", raw):
+            n = float(re.sub(r"\D", "", raw))
+        else:
+            n = float(raw.replace(",", "."))
+        numbers.append(n * 1000 if m.group(2) else n)
+    # « 45-50 k€ », « 45 à 50k » : le premier nombre est aussi en milliers.
+    numbers += [float(m.group(1)) * 1000
+                for m in re.finditer(r"(\d{2,3})\s*(?:€\s*)?(?:-|–|à|et|/)\s*\d{2,3}\s*k", text, re.I)]
+    targets = [value * 1000] + ([value * 1000 / 12] if unit == "an" else [])
+    return any(abs(n - t) <= t * 0.02 for n in numbers for t in targets)
+
+
+def _check_stated(pay, text):
+    """« Annoncé » seulement si les chiffres sont vraiment dans l'annonce. Seul le
+    minimum y figure → « à partir de » ; rien → simple estimation."""
+    if pay and pay["stated"]:
+        if not _amount_in(text, pay["lo"], pay["unit"]):
+            pay["stated"] = False
+        elif not _amount_in(text, pay["hi"], pay["unit"]):
+            pay.update(hi=pay["lo"], from_only=True)
+    return pay
+
+
 def format_pay(pay):
     """« 42–50 k€ brut/an », « 400–550 €/jour »…"""
     if pay["unit"] == "an":
@@ -3374,7 +3402,7 @@ def pay_label(job):
     if not pay:
         return "", False
     if pay["stated"]:
-        return f"💰 {format_pay(pay)} (annoncé)", False
+        return f"💰 {'à partir de ' if pay.get('from_only') else ''}{format_pay(pay)} (annoncé)", False
     return f"💶 ≈ {format_pay(pay)} ({'estimation incertaine' if pay['low_conf'] else 'estimé'})", True
 
 
@@ -3414,7 +3442,7 @@ Réponds UNIQUEMENT avec un JSON, un objet par offre :
     for d in _parse_json_list(_llm_chat(prompt)):
         i = d.get("index")
         if isinstance(i, int) and 0 <= i < len(jobs):
-            out[ai_key(jobs[i])] = {"pay": _clean_pay(d), "v": SALARY_VERSION}
+            out[ai_key(jobs[i])] = {"pay": _check_stated(_clean_pay(d), _ai_text(jobs[i])), "v": SALARY_VERSION}
     return out
 
 
