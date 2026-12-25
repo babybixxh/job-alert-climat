@@ -315,6 +315,8 @@ PRIORITY_SCORE = 80
 # À Paris (hors entreprises suivies), score IA minimal pour retenir une offre :
 # ne garde que le conseil/stratégie senior bien noté, pas le RSE générique.
 PARIS_MIN_SCORE = 70
+INTL_SOURCES = {"Impactpool", "EuroBrussels", "Site carrières"}
+INTL_MIN_SCORE = 55
 # Score par défaut attribué à une offre gardée mais jugée avant l'ajout du
 # scoring (cache hérité sans champ "score").
 DEFAULT_KEPT_SCORE = 60
@@ -2357,6 +2359,12 @@ def search_linkedin(keyword, location):
             "start": 0,
         }
         r = requests.get(url, params=params, headers=headers, timeout=15)
+        if r.status_code == 429:
+            # Trop de requêtes : on attend, puis UNE seule nouvelle tentative
+            # (sans elle, une dizaine de recherches par jour étaient perdues).
+            time.sleep(8)
+            _linkedin_throttle()
+            r = requests.get(url, params=params, headers=headers, timeout=15)
         if r.status_code != 200:
             print(f"  LinkedIn '{keyword}' / '{location}' → HTTP {r.status_code} (anti-bot ?)")
             return []
@@ -2464,6 +2472,13 @@ def search_ess():
     return jobs
 
 
+def split_public_title(title):
+    """« Chef de projet climat - S.M. DU BASSIN DES SORGUES » → (poste, employeur).
+    Sans employeur en majuscules à la fin, renvoie l'employeur générique."""
+    m = re.match(r"^(.{8,}?)\s+-\s+([A-ZÀ-Ý0-9][A-ZÀ-Ý0-9 .,'’()/&-]{5,})$", title)
+    return (m.group(1), m.group(2)) if m else (title, "Fonction publique")
+
+
 def search_service_public():
     """Scrape choisirleservicepublic.gouv.fr (ex-Place de l'emploi public /
     BIEP) : offres des fonctions publiques d'État, territoriale et hospitalière.
@@ -2506,10 +2521,11 @@ def search_service_public():
                 if title_has_exclusion(title, exclusions):
                     log_excluded(title, "Fonction publique", location, "Service Public", "mot-clé exclu")
                     continue
+                title, employer = split_public_title(clean_text(title))
                 jobs.append({
                     "id": job_url,
-                    "title": clean_text(title),
-                    "company": "Fonction publique",
+                    "title": title,
+                    "company": employer,
                     "location": location,
                     "url": job_url,
                     "description": "",
@@ -3892,6 +3908,8 @@ def main():
     # (>= PARIS_MIN_SCORE) — pour attraper les postes type consultant senior sans
     # laisser passer le bruit RSE générique. Entreprises suivies : tous postes.
     # Marseille / PACA / télétravail : aucun filtre supplémentaire.
+    # Nouvelles sources internationales : score minimal, sinon elles noient le mail
+    # sous des viviers (« rosters ») et consultances lointaines à peine liés au profil.
     kept_after_paris = []
     for job in all_jobs:
         if (is_paris_location(job.get("location", "")) and not job.get("company_watch")
@@ -3899,6 +3917,10 @@ def main():
             log_excluded(job["title"], job["company"], job.get("location", ""),
                          job.get("source", ""),
                          f"Paris hors entreprise suivie : score {job.get('score', 0)} < {PARIS_MIN_SCORE}")
+            continue
+        if job.get("source") in INTL_SOURCES and job.get("score", 0) < INTL_MIN_SCORE:
+            log_excluded(job["title"], job["company"], job.get("location", ""), job["source"],
+                         f"international : score {job.get('score', 0)} < {INTL_MIN_SCORE}")
             continue
         kept_after_paris.append(job)
     all_jobs = kept_after_paris

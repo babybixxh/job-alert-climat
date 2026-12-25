@@ -199,3 +199,24 @@ def test_expediteurs_alertes():
     assert p.alert_sender("Apec <offres@diffusion.apec.fr>") == "APEC"
     assert p.alert_sender("Faux <x@apec.fr.evil.com>") is None
     assert p.alert_sender("Faux <x@notapec.fr>") is None
+
+
+def test_employeur_public_extrait_du_titre():
+    assert s.split_public_title("Chef de projet eau et climat - S.M. DU BASSIN DES SORGUES") == (
+        "Chef de projet eau et climat", "S.M. DU BASSIN DES SORGUES")
+    assert s.split_public_title("Chargé de mission climat - air - énergie")[1] == "Fonction publique"
+
+
+def test_linkedin_429_nouvelle_tentative(monkeypatch):
+    calls = []
+
+    class R:
+        def __init__(self, code):
+            self.status_code, self.text = code, ""
+
+    def get(*a, **k):
+        calls.append(1)
+        return R(429)
+    monkeypatch.setattr(s.requests, "get", get)
+    monkeypatch.setattr(s.time, "sleep", lambda _: None)
+    assert s.search_linkedin("climat", "Marseille") == [] and len(calls) == 2
