@@ -15,6 +15,7 @@ from email.mime.text import MIMEText
 from datetime import datetime
 from concurrent.futures import ThreadPoolExecutor
 
+import horaire
 import sources_plus
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
@@ -4051,6 +4052,7 @@ def main():
                   f"{j['title']} — {j['company']} ({j['location']}) | {j.get('reason', '')} | {j.get('alert', '')}")
         return
     send_email(html, len(jobs))
+    horaire.mark_sent()
     send_priority_alert(jobs)
 
 

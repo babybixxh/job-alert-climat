@@ -2,7 +2,9 @@ name: Daily Job Alert
 
 on:
   schedule:
-    - cron: '0 5 * * *'
+    # Réveils fréquents car GitHub les lance avec des heures de retard :
+    # horaire.py n'en retient qu'un par jour, pour un mail vers 9 h (Paris).
+    - cron: '13,43 * * * *'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -13,24 +15,41 @@ on:
 jobs:
   run-scraper:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
+    concurrency:
+      group: alerte-emploi
+      cancel-in-progress: false
     permissions:
       contents: write
       pages: write
       id-token: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}  # dernier état, pas celui du déclenchement
+
+      - name: Est-ce l'heure ?
+        id: heure
+        run: python3 horaire.py >> "$GITHUB_OUTPUT"
+
+      - name: Attendre l'heure de la recherche
+        if: steps.heure.outputs.go && steps.heure.outputs.wait != '0'
+        run: sleep ${{ steps.heure.outputs.wait }}
 
       - name: Set up Python
+        if: steps.heure.outputs.go
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Install dependencies
+        if: steps.heure.outputs.go
         run: pip install requests beautifulsoup4
 
       # CLI Claude Code : juge les offres avec l'abonnement Claude
       # (secret CLAUDE_CODE_OAUTH_TOKEN, généré par `claude setup-token`).
       - name: Install Claude Code
+        if: steps.heure.outputs.go
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: |
@@ -41,6 +60,8 @@ jobs:
           fi
 
       - name: Run scraper
+        id: scraper
+        if: steps.heure.outputs.go
         env:
           DRY_RUN: ${{ inputs.dry_run && '1' || '' }}
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
@@ -70,10 +91,14 @@ jobs:
         run: python scraper.py
 
       - name: Sauvegarder fichiers
+        if: always() && steps.heure.outputs.go
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add seen_jobs.json today_jobs.json rejected_keywords.json rejected_reasons.json ai_verdicts.json source_health.json appels_vus.json enr_marseille_vus.json || true
+          git add mail_state.json || true
+          if [ "${{ steps.scraper.outcome }}" = "success" ]; then
+            git add seen_jobs.json today_jobs.json rejected_keywords.json rejected_reasons.json ai_verdicts.json source_health.json appels_vus.json enr_marseille_vus.json || true
+          fi
           git status
           git diff --staged --quiet || git commit -m "Update jobs data"
           git push origin HEAD

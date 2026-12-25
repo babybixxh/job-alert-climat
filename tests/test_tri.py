@@ -258,3 +258,31 @@ def test_section_teletravail_en_tete():
     html = s.build_email([a, b], "https://x/feedback.html")
     assert html.index("Consultant B") < html.index("Consultant A") and html.count("Consultant B") == 1
     assert "100 % TÉLÉTRAVAIL" in html and "Hybride" in html
+
+
+# ------------------------------------------------------------------ heure du mail
+def test_un_seul_mail_par_jour_vers_9h():
+    import horaire as h
+    from datetime import datetime
+    at = lambda hh, mm, d=26: datetime(2026, 12, d, hh, mm, tzinfo=h.PARIS)
+    assert h.decide(at(6, 0), {}) == (False, 0)            # trop tôt
+    assert h.decide(at(7, 45), {}) == (True, 3600)         # attend 8 h 45
+    assert h.decide(at(13, 0), {}) == (True, 0)            # en retard : tout de suite
+    sent = {"date": "2026-12-26", "tries": 1, "sent": True}
+    assert h.decide(at(9, 30), sent) == (False, 0)         # déjà envoyé
+    assert h.decide(at(8, 0, 27), sent)[0]                 # le lendemain, on repart
+    state = {}
+    for _ in range(h.MAX_TRIES):
+        assert h.decide(at(10, 0), state)[0]
+        state = h.register_try(at(10, 0), state)
+    assert not h.decide(at(10, 0), state)[0]               # panne : on s'arrête
+
+
+def test_mail_manuel_tot_ne_remplace_pas_celui_du_matin(tmp_path, monkeypatch):
+    import horaire as h
+    from datetime import datetime
+    monkeypatch.chdir(tmp_path)
+    h.mark_sent(datetime(2026, 12, 26, 6, 0, tzinfo=h.PARIS))
+    assert h.load_state() == {}
+    h.mark_sent(datetime(2026, 12, 26, 8, 55, tzinfo=h.PARIS))
+    assert h.load_state()["sent"]
