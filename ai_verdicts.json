@@ -14143,12 +14143,12 @@
   },
   "consulting - consultant confirmé / senior energie & industrie - paris (h/f)|talan": {
     "keep": true,
-    "reason": "Conseil confirmé/senior Énergie & Industrie ; annonce indisponible, contenu climat ou décarbonation à vérifier.",
+    "reason": "Conseil énergie et industrie incluant décarbonation et renouvelables, 2 ans de conseil requis, mais aussi des sujets client, digital et supply chain.",
     "borderline": true,
-    "score": 50,
+    "score": 57,
     "alert": "",
-    "read": false,
-    "tries": 1,
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "consultant senior industrie - energie et carbone (cdi) - hf|greenflex": {
@@ -14543,13 +14543,13 @@
     "v": 10
   },
   "consultant energie (h/f)|magellan consulting": {
-    "keep": true,
-    "reason": "Conseil en énergie à Paris ; annonce indisponible, dimension climat et niveau de séniorité à vérifier.",
-    "borderline": true,
-    "score": 40,
-    "alert": "Annonce indisponible",
-    "read": false,
-    "tries": 1,
+    "keep": false,
+    "reason": "Poste de premier emploi orienté business analyse, product management et déploiement, sans mission climat centrale.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "consultant senior energie (h/f)|magellan consulting": {
@@ -15563,12 +15563,12 @@
   },
   "responsable de pôle environnement (h/f)|virya energy france": {
     "keep": false,
-    "reason": "Annonce indisponible et intitulé « pôle environnement » sans lien explicite avec le climat ou la décarbonation, à Paris.",
+    "reason": "Pilotage des études biodiversité, autorisations et conformité ICPE de parcs EnR, sans stratégie climat ni décarbonation.",
     "borderline": false,
     "score": 0,
     "alert": "",
-    "read": false,
-    "tries": 1,
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "assistant(e) de gestion f/h - ecr environnement aix en provence|ecr environnement aix en provence": {
@@ -16427,12 +16427,12 @@
   },
   "responsable sécurité et environnement - site icpe|capsum": {
     "keep": false,
-    "reason": "Responsable sécurité-environnement d'un site ICPE : poste HSE opérationnel sans dimension climat apparente.",
+    "reason": "Responsable sécurité et environnement d'un site ICPE d'après l'intitulé : poste HSE opérationnel sans angle climat.",
     "borderline": false,
     "score": 0,
     "alert": "",
     "read": false,
-    "tries": 1,
+    "tries": 2,
     "v": 12
   },
   "consultant(e) sales rewards h/f|marsh mclennan": {
@@ -17476,13 +17476,13 @@
     "v": 10
   },
   "chef de projet – services à l’environnement international h/f|ortec group": {
-    "keep": true,
-    "reason": "Chef de projet services à l'environnement à Aix ; annonce indisponible, contenu climat non confirmé (possiblement très opérationnel).",
-    "borderline": true,
-    "score": 38,
-    "alert": "Annonce indisponible",
-    "read": false,
-    "tries": 1,
+    "keep": false,
+    "reason": "Projets déchets, dépollution et nettoyage industriel ; expérience Oil & Gas internationale exigée et déplacements en Afrique.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "chargé d’études environnement international (h/f)|systra": {
@@ -20538,12 +20538,12 @@
   },
   "business controller hr & sustainability (m/f/d)|hager": {
     "keep": false,
-    "reason": "Poste de contrôle de gestion RH et durabilité (texte indisponible), qui relève de la finance.",
+    "reason": "Contrôle de gestion RH et durabilité : clôtures mensuelles, budgets et reporting ESG, donc fonction finance.",
     "borderline": false,
     "score": 0,
     "alert": "",
-    "read": false,
-    "tries": 1,
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "ingenieur(e) performance environnementale – infrastructures lineaires et genie civil f/h|vinci": {
@@ -20854,12 +20854,12 @@
   },
   "environmental performance manager (h/f/x)|bel": {
     "keep": true,
-    "reason": "Performance environnementale chez Bel, industriel agroalimentaire ciblé ; annonce indisponible, poids du climat à confirmer.",
+    "reason": "Réduction de l'empreinte environnementale des usines de Bel : KPI, données et projets transverses ; agroalimentaire, mais poids du climat à confirmer.",
     "borderline": true,
     "score": 68,
     "alert": "",
-    "read": false,
-    "tries": 1,
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "cdi - responsable energie et environnement (f/h)|john cockerill": {
@@ -21026,12 +21026,12 @@
   },
   "climate strategy expert|greenly": {
     "keep": true,
-    "reason": "Expert stratégie climat chez Greenly, éditeur carbone ciblé ; annonce indisponible, missions et séniorité à vérifier.",
-    "borderline": true,
-    "score": 80,
-    "alert": "",
-    "read": false,
-    "tries": 1,
+    "reason": "Accompagne les clients Greenly sur bilan carbone, objectifs et trajectoire net zéro, avec onboarding sur la plateforme ; rôle hybride conseil/produit.",
+    "borderline": false,
+    "score": 82,
+    "alert": "Volet développement de comptes",
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "ingénieur décarbonation – industrie|afixen - société d'ingénierie": {
@@ -23183,12 +23183,12 @@
   },
   "financial analyst (all genders)|skyborn renewables": {
     "keep": false,
-    "reason": "Poste d'analyste financier : la finance est exclue, et aucune mission climat n'apparaît dans l'intitulé (texte indisponible).",
+    "reason": "Poste d'analyste financier, fonction finance exclue même dans les énergies renouvelables.",
     "borderline": false,
     "score": 0,
     "alert": "",
     "read": false,
-    "tries": 1,
+    "tries": 2,
     "v": 12
   },
   "ingénieur support aux opérations du methanelive - débutant h/f|totalenergies": {
@@ -23253,12 +23253,12 @@
   },
   "associate credit analyst - based in luxembourg|european investment bank (eib)": {
     "keep": false,
-    "reason": "Analyste crédit : poste de finance, sans mission climat indiquée dans l'intitulé (texte indisponible).",
+    "reason": "Analyse crédit pour le portefeuille de liquidité de la BEI, poste purement financier avec l'ESG en simple atout.",
     "borderline": false,
     "score": 0,
     "alert": "",
-    "read": false,
-    "tries": 1,
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "analyste senior financement de projets enr|mexens ex.technique solaire": {
@@ -23283,12 +23283,12 @@
   },
   "expert industriel et sectoriel electricité - h/f|bnp paribas": {
     "keep": false,
-    "reason": "Expertise sectorielle électricité en banque, sans lien climat explicite dans l'intitulé ; texte indisponible.",
-    "borderline": true,
+    "reason": "Expertise sectorielle électricité en banque d'après le seul intitulé, sans lien explicite avec le climat ou la stratégie bas-carbone.",
+    "borderline": false,
     "score": 0,
     "alert": "",
     "read": false,
-    "tries": 1,
+    "tries": 2,
     "v": 12
   },
   "analyste stratégie (h/f)|hello watt": {
@@ -23353,12 +23353,12 @@
   },
   "responsable du service des études et des relations avec les représentations h/f|institut de recherche pour le developpement": {
     "keep": false,
-    "reason": "Même intitulé que l'offre IRD de Marseille : encadrement d'un service d'études et de relations internationales, sans dimension climat.",
+    "reason": "Encadrement du réseau des représentations de l'IRD à l'étranger, sans mission climat ; diplôme de niveau 8 mentionné.",
     "borderline": false,
     "score": 0,
     "alert": "",
-    "read": false,
-    "tries": 1,
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "senior regenerative agriculture manager (m/f)|givaudan": {
@@ -23639,6 +23639,26 @@
     "alert": "",
     "read": true,
     "tries": 1,
+    "v": 12
+  },
+  "project manager - project repair advisor h/f|innova solutions": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "coach yoga pilate reformer (f/h)|zannier hotels": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur logiciel expérimenté h/f|expleo group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable d'équipe opérationnelle|trane technologies": {
+    "keep": false,
+    "triage": true,
     "v": 12
   }
 }
