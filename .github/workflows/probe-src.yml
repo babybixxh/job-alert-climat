@@ -1,0 +1,37 @@
+name: Probe sources (temporaire)
+on:
+  push:
+    branches: [claude/job-alert-climat-access-p6j2cz]
+    paths: [.github/workflows/probe-src.yml]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - run: pip -q install requests
+      - run: |
+          python - <<'PY'
+          import requests,re,gzip,base64
+          from concurrent.futures import ThreadPoolExecutor
+          H={"User-Agent":"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/124.0 Safari/537.36","Accept-Language":"fr-FR,fr;q=0.9"}
+          U={"et":"https://www.emploi-territorial.fr/emploi-mobilite/?search-mots-cles=climat",
+          "imp":"https://www.impactpool.org/search?q=climate","eb":"https://www.eurobrussels.com/jobs/environment",
+          "csud":"https://www.coordinationsud.org/espace-emploi/","csrss":"https://www.coordinationsud.org/offre-emploi/feed/",
+          "sncf":"https://emploi.sncf.com/nos-offres/?q=consultant","engie":"https://jobs.engie.com/services/rss/job/?locale=fr_FR&keywords=(consultant)",
+          "engie2":"https://jobs.engie.com/search/?q=consultant","openc":"https://fondation-open-c.org/nous-rejoindre/",
+          "quantis":"https://apply.workable.com/api/v1/widget/accounts/quantis?details=true","eebrss":"https://www.emploi-environnement.com/fr/gestion_offre/rss.php4",
+          "reset":"https://api.ashbyhq.com/posting-api/job-board/reset","isometric":"https://api.ashbyhq.com/posting-api/job-board/isometric"}
+          def g(kv):
+              n,u=kv
+              try:
+                  r=requests.get(u,headers=H,timeout=25); t=r.text
+                  t=re.sub(r"(?s)<style.*?</style>|<svg.*?</svg>|<!--.*?-->","",t)
+                  if n not in("imp","sncf","engie2"): t=re.sub(r"(?s)<script(?![^>]*ld\+json).*?</script>","",t)
+                  return n,r.status_code,r.headers.get("content-type"),t[:600000]
+              except Exception as e: return n,0,str(e)[:80],""
+          with ThreadPoolExecutor(8) as ex: R=list(ex.map(g,U.items()))
+          for n,c,ct,t in R:
+              b=base64.b64encode(gzip.compress(t.encode())).decode()
+              print("META",n,c,ct,len(t))
+              for i in range(0,len(b),6000): print("DATA",n,b[i:i+6000])
+          PY
