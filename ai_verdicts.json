@@ -71,10 +71,13 @@
   },
   "business analyst - agile - energy & utilities - île-de-france h/f|n/a": {
     "keep": false,
-    "reason": "Business Analyst agile en énergie/utilities, IT sans lien climat central",
+    "reason": "Business Analyst IT (spécifications, backlog, recettes) dans l'énergie, sans mission climat centrale.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "energy execution manager, europe|prologis": {
     "keep": true,
@@ -1149,10 +1152,8 @@
   },
   "analyste structuration & financement immobilier|tokimo": {
     "keep": false,
-    "reason": "analyste structuration financement immobilier (hors climat/stratégie)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "chef de projet / pilote réversibilité h/f|nexton": {
     "keep": false,
@@ -1527,10 +1528,8 @@
   },
   "consultant(e) transformation numérique – naval & défense - toulon h/f|mc2i": {
     "keep": false,
-    "reason": "Consultant Transformation Numérique – Naval & Défense : pas de lien avec le climat ou la durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "consultant amoa h/f|tnp consultants": {
     "keep": false,
@@ -1856,10 +1855,8 @@
   },
   "vendeur polyvalent 35h (f/h) - cdi temps plein|naturalia": {
     "keep": false,
-    "reason": "Vendeur terrain sans lien avec le climat ou la stratégie.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "chargé de mission qualité & environnement confirmé f/h|vinci energies": {
     "keep": false,
@@ -1877,10 +1874,8 @@
   },
   "chef de projet confirmé h/f|abb": {
     "keep": false,
-    "reason": "Chef de projet confirmé ABB, hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "e.leclerc - chargé d'études énergies nouvelles en cdd - h/f|siplec services centraux": {
     "keep": false,
@@ -4159,10 +4154,13 @@
   },
   "mécanicien parage - equipe maintenance parage h/f|bonduelle": {
     "keep": false,
-    "reason": "Poste de technicien de maintenance",
+    "reason": "Entretien et dépannage des équipements de préparation des légumes : poste de technicien maintenance.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "ingénieur industrialisation f/h|invivo": {
     "keep": false,
@@ -4768,10 +4766,8 @@
   },
   "auditeur stagiaire de fin d'études - marseille f/h|deloitte": {
     "keep": false,
-    "reason": "Auditeur Stagiaire, junior et hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "biostatisticien h/f|qima": {
     "keep": false,
@@ -4817,10 +4813,8 @@
   },
   "consultant expérimenté en transformation de la fonction finance - marseille - f/h|pwc france": {
     "keep": false,
-    "reason": "Consultant Transformation Finance, hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "assistant formation (f/h)|la gazette des communes": {
     "keep": false,
@@ -4873,10 +4867,8 @@
   },
   "ingénieur etudes electricité h/f|assystem": {
     "keep": false,
-    "reason": "Ingénieur procédés technique, hors climat/stratégie.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "ingénieur procédés senior utilités & réseaux raffinerie (h/f)|ineos": {
     "keep": false,
@@ -5230,10 +5222,8 @@
   },
   "service engineer|rehlko": {
     "keep": false,
-    "reason": "Service engineer : technique, pas climate-tech hybride.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "chargé / chargée de mission energie et plan climat|caisse des dépôts et consignations": {
     "keep": true,
@@ -5335,10 +5325,8 @@
   },
   "project manager|cognite": {
     "keep": false,
-    "reason": "Titre trop générique, pas de lien clair avec climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "consultant confirmé cloud (h/f)|cns communications": {
     "keep": false,
@@ -5349,10 +5337,8 @@
   },
   "chargé de projet erp flux interventions h/f|ortec group": {
     "keep": false,
-    "reason": "ERP Flux Interventions, hors cible climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "responsable commercial rénovation de l'habitat|avenir rénovations": {
     "keep": false,
@@ -5405,10 +5391,8 @@
   },
   "chargé d'études ftth (h/f)|davidson consulting": {
     "keep": false,
-    "reason": "Chargé d'études FTTH, hors cible climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "manager d'équipe réseaux électriques f/h|enedis": {
     "keep": false,
@@ -5818,10 +5802,8 @@
   },
   "ingénieur qse (h/f)|davidson consulting": {
     "keep": false,
-    "reason": "QSE, hors climat pur",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "chargé(e) d'études - systèmes de management qse, mase et santé sécurité au travail (h/f)|socotec": {
     "keep": false,
@@ -6441,10 +6423,8 @@
   },
   "consultant senior en transformation rh h/f (paris)|ey": {
     "keep": false,
-    "reason": "Consultant Senior RH : hors scope.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "consultant en changement/consultante en changement|acensi": {
     "keep": false,
@@ -6616,10 +6596,8 @@
   },
   "conducteur/conductrice|brenntag": {
     "keep": false,
-    "reason": "Conducteur logistique ≠ climat/carbone (hors cible)",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "cdi - assistant service douane - h/f|groupe bbl": {
     "keep": false,
@@ -6931,10 +6909,8 @@
   },
   "chef de projets etudes cvc f/h|cap ingelec": {
     "keep": false,
-    "reason": "Chef de projets CVC (Chauffage Ventilation Climatisation) : poste technique terrain, hors climat/stratégie",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "consultant(e) expérimenté(e) - transformation de la fonction finance (faas) h/f|ey": {
     "keep": false,
@@ -7155,10 +7131,8 @@
   },
   "automaticien gtb (h/f)|metiga": {
     "keep": false,
-    "reason": "Automaticien GTB, hors climat/durabilité",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "ingénieur scada - énergies renouvelables - (f/h)|arnest": {
     "keep": false,
@@ -7820,10 +7794,8 @@
   },
   "travailleur social h/f|coallia": {
     "keep": false,
-    "reason": "Travailleur social, hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "consultant.e senior – dialogue social (h/f)|lhh": {
     "keep": false,
@@ -7869,10 +7841,8 @@
   },
   "consultant ingénierie radio (h/f)|davidson consulting": {
     "keep": false,
-    "reason": "Consultant ingénierie radio : hors scope climat, tech pur.",
-    "borderline": false,
-    "score": 0,
-    "v": 9
+    "triage": true,
+    "v": 12
   },
   "éducateur spécialisé h/f|association hospitalière sainte-marie": {
     "keep": false,
@@ -7918,10 +7888,8 @@
   },
   "ingénieur d'études gtb - automaticien (h/f)|metiga": {
     "keep": false,
-    "reason": "Ingénieur GTB/automaticien, hors climat/durabilité (même si transition écologique mentionnée)",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "emea sales manager - saas for renewables|skyvisor": {
     "keep": false,
@@ -7932,10 +7900,13 @@
   },
   "growth marketing specialist - bu energy management and transversal (m/f/d)|hager": {
     "keep": false,
-    "reason": "Growth marketing : hors cible.",
+    "reason": "Poste de growth marketing B2B (génération de demande, campagnes), sans mission climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable de service animation et vie associative (h/f) - commune de marseille|fonction publique territoriale": {
     "keep": true,
@@ -8401,10 +8372,8 @@
   },
   "chargé de support & accompagnement clients saas – tourisme b2b|viaxoft": {
     "keep": false,
-    "reason": "Support clients SaaS tourisme, hors cible.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "product owner ia|we+ france": {
     "keep": false,
@@ -8968,10 +8937,13 @@
   },
   "inside sales contractor|credit wellness, llc": {
     "keep": false,
-    "reason": "Inside sales, commercial pur",
+    "reason": "Vente à la commission pour l'amélioration du crédit à la consommation, sans aucun lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior engineering manager, infrastructure (all genders)|distribusion technologies": {
     "keep": false,
@@ -9171,10 +9143,8 @@
   },
   "consultant transformation si / conduite du changement - assurance|acensi": {
     "keep": false,
-    "reason": "Consultant transformation SI / conduite du changement : pas de lien avec le climat ou la durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "consultant(e) transformation sirh paie & gta|althea": {
     "keep": false,
@@ -9185,10 +9155,8 @@
   },
   "consultant(e) change management h/f|althea": {
     "keep": false,
-    "reason": "Consultant Change Management : pas de lien avec le climat ou la durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "senior associate or consultant, erp digital strategy|boston consulting group (bcg)": {
     "keep": false,
@@ -9255,10 +9223,8 @@
   },
   "manager pole produits professionnels f/h|covéa": {
     "keep": false,
-    "reason": "Manager Pole Produits Professionnels : pas de lien avec le climat ou la durabilité.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "ingénieur confirmé etude hydraulique urbaine h/f|egis en france": {
     "keep": false,
@@ -9941,10 +9907,13 @@
   },
   "midterm evaluation (mte) of the caribbean organizations for a resilient environment (core) project, remote|unjobs (onu/institutions)": {
     "keep": true,
-    "reason": "Évaluation à mi-parcours d'un projet de résilience environnementale aux Caraïbes (ONU), remote, pertinent sur la résilience/adaptation mais format consultance d'évaluation ponctuelle, séniorité à vérifier",
+    "reason": "Évaluation à mi-parcours d'un projet de résilience environnementale aux Caraïbes, à distance ; texte indisponible.",
     "borderline": true,
-    "score": 55,
-    "v": 11
+    "score": 50,
+    "alert": "Appel à consultant",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "sustainability advisor, london, united kingdom|unjobs (onu/institutions)": {
     "keep": true,
@@ -10886,10 +10855,13 @@
   },
   "conseiller spécialisé cyber hf|marsh mclennan": {
     "keep": false,
-    "reason": "Conseiller spécialisé cyber : sans lien climat",
+    "reason": "Conseil et développement commercial en assurance des risques cyber, hors champ climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef d'equipe fabrication|sodiaal": {
     "keep": false,
@@ -11635,10 +11607,8 @@
   },
   "consultant expérimenté stratégie sociale et m&a f/h|deloitte": {
     "keep": false,
-    "reason": "Poste hors climat (stratégie sociale et M&A)",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "93 - coordonateur de parcours (h/f)|cesap pôle oise": {
     "keep": false,
@@ -11649,10 +11619,8 @@
   },
   "consultant atlassian h/f|devoteam": {
     "keep": false,
-    "reason": "Poste hors climat (consultant Atlassian)",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "92 - coordinateur de parcours h/f|cesap pôle oise": {
     "keep": false,
@@ -11740,10 +11708,8 @@
   },
   "cdi – responsable développement calculs scientifiques/simulations - h/f|naval group": {
     "keep": false,
-    "reason": "Poste hors climat (responsable calculs scientifiques)",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "execution engineer|greenvolt group": {
     "keep": false,
@@ -11796,10 +11762,13 @@
   },
   "conducteur d'installation f/h|invivo": {
     "keep": false,
-    "reason": "Conducteur d'installation, poste de production/terrain",
+    "reason": "Conducteur d'installation : poste de production sans mission climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "animateur qualite f/h|invivo": {
     "keep": false,
@@ -12076,10 +12045,13 @@
   },
   "energy markets - france (cdd)|axle energy": {
     "keep": false,
-    "reason": "CDD sur les marchés de l'énergie, sans lien central avec la stratégie climat.",
+    "reason": "Analyse et développement des marchés électriques français, exigeant une forte expertise de ces marchés ; pas de conseil ni de stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "CDD",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé de mission « intégration européenne des marchés de l’électricité » h/f|commission de régulation de l'énergie": {
     "keep": true,
@@ -12775,11 +12747,14 @@
     "v": 10
   },
   "consultant senior - energie f/h|yélé consulting": {
-    "keep": true,
-    "reason": "Consultant senior Energie à Nanterre : conseil senior secteur énergie, lien climat/transition à confirmer",
-    "borderline": true,
-    "score": 50,
-    "v": 11
+    "keep": false,
+    "reason": "Missions centrées sur l'AMOA SI, le PMO et la transformation digitale des énergéticiens, sans contenu climat central.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "sustainability manager - climate plan manager - global corporate responsibility team|station f": {
     "keep": true,
@@ -12803,11 +12778,14 @@
     "v": 10
   },
   "ingénieur projet environnement ferroviaire h/f- 13|ortec group": {
-    "keep": false,
-    "reason": "Ingénieur projet environnement ferroviaire : poste d'ingénierie de projet/terrain, pas conseil ni stratégie climat",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "keep": true,
+    "reason": "Feuille de route développement durable, écoconception et bilan carbone sur projets ferroviaires, mais forte part de conformité réglementaire.",
+    "borderline": true,
+    "score": 43,
+    "alert": "Expérience ferroviaire souhaitée",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "consultante/consultant energy transition & utility h/f|n/a": {
     "keep": true,
@@ -12915,11 +12893,14 @@
     "v": 10
   },
   "consultant carbone senior - german speaker - nooco - cdi - (f/h/x)|deepki": {
-    "keep": true,
-    "reason": "Éditeur climate-tech ciblé (Deepki/Nooco) et rôle parfait de consultant carbone senior, mais prérequis germanophone explicite.",
-    "borderline": true,
-    "score": 65,
-    "v": 10
+    "keep": false,
+    "reason": "Conseil carbone chez Nooco (Deepki), mais l'intitulé demande un germanophone : langue hors français et anglais.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Allemand requis ; démarrage janvier 2027",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable d'affaires thermique et environnement h/f|epi - société à mission": {
     "keep": false,
@@ -12979,10 +12960,13 @@
   },
   "stagiaire en transition écologique (f/h)|mairie de chatillon": {
     "keep": false,
-    "reason": "Stage, hors critères de séniorité",
+    "reason": "Stage en mairie axé sur les déchets abandonnés et le bien-être animal.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Stage",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "che(fe) de projet rse, transition écologique et efficience en santé f/h|aphp hup seine-st-denis - avicenne": {
     "keep": false,
@@ -13007,10 +12991,13 @@
   },
   "responsable d'activité tce - rénovation énergétique f/h|eiffage énergie systèmes": {
     "keep": false,
-    "reason": "Responsable d'activité travaux en rénovation énergétique : gestion de chantier, hors cible.",
+    "reason": "Responsable d'affaires travaux tous corps d'état en rénovation énergétique, avec portefeuille commercial et chantiers.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "pmo secteur énergie|mi-gso": {
     "keep": false,
@@ -13112,10 +13099,13 @@
   },
   "responsable opérations energie (h/f)|syclef": {
     "keep": false,
-    "reason": "Poste d'opérations techniques / maintenance en réfrigération et CVC chez un installateur, hors conseil stratégique.",
+    "reason": "Performance énergétique d'installations frigorifiques et CVC via des CPE : génie climatique et exploitation, pas de stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "climaticien h/f|asap work": {
     "keep": false,
@@ -13574,10 +13564,13 @@
   },
   "chef de projet environnement aménagement et infrastructure|arcadis": {
     "keep": false,
-    "reason": "Chef de projet environnement aménagement/infrastructure : études réglementaires environnementales, pas climat",
+    "reason": "Études d'impact et autorisations réglementaires d'infrastructures, 7 ans requis dans ce domaine : pas de dimension climat centrale.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "country manager - secteur environnement|actual talent spain": {
     "keep": false,
@@ -14078,10 +14071,13 @@
   },
   "ingénieur performance énergie-carbone & commissionnement - (h/f)|briks - recrutement immobilier et construction": {
     "keep": false,
-    "reason": "Performance énergétique et commissionnement de bâtiments : poste technique, hors conseil ou stratégie climat",
+    "reason": "Commissionnement technique de bâtiments (CVC, GTB, essais fonctionnels), ouvert à une première expérience : hors cible.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "managing consultant - product sustainability|erm": {
     "keep": true,
@@ -14092,10 +14088,13 @@
   },
   "consultant.e senior - energie|colombus consulting": {
     "keep": true,
-    "reason": "Consultant senior énergie à Paris chez Colombus Consulting : conseil, mais l'axe énergie n'est pas explicitement climat/décarbonation ; à vérifier",
+    "reason": "Conseil senior en transition énergétique pour grands comptes de l'énergie, 3 ans de conseil requis ; angle climat peu central.",
     "borderline": true,
-    "score": 50,
-    "v": 11
+    "score": 58,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "consultant – energy, utilities & low carbon solutions|sia": {
     "keep": true,
@@ -14113,10 +14112,13 @@
   },
   "chargé d'affaires énergie - contrats de performances énergétiques (h/f)|syclef": {
     "keep": false,
-    "reason": "Chargé d'affaires contrats de performance énergétique : commercial/technique énergie, pas climat stratégique",
+    "reason": "Pilotage énergétique d'installations frigorifiques et CVC, 1 à 3 ans d'expérience : génie climatique technique.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "technico-commercial itinérant génie climatique h/f|tcri group": {
     "keep": false,
@@ -14141,17 +14143,23 @@
   },
   "consulting - consultant confirmé / senior energie & industrie - paris (h/f)|talan": {
     "keep": true,
-    "reason": "Conseil confirmé/senior énergie et industrie à Paris, mais dimension climat ou décarbonation à vérifier",
+    "reason": "Conseil confirmé/senior Énergie & Industrie ; annonce indisponible, contenu climat ou décarbonation à vérifier.",
     "borderline": true,
-    "score": 55,
-    "v": 11
+    "score": 50,
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "consultant senior industrie - energie et carbone (cdi) - hf|greenflex": {
     "keep": true,
-    "reason": "Consultant senior énergie et carbone en cabinet de conseil reconnu (GreenFlex), clients industriels, décarbonation : très bon match",
+    "reason": "Conseil senior en décarbonation industrielle (dont agroalimentaire) : études techniques, économiques et stratégiques énergie-carbone.",
     "borderline": false,
-    "score": 82,
-    "v": 11
+    "score": 85,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable activité économie circulaire & transformation des modèles h/f|ortec group": {
     "keep": true,
@@ -14246,10 +14254,13 @@
   },
   "senior consultant (energy), economic regulation advisory|fti consulting": {
     "keep": false,
-    "reason": "Conseil en régulation économique de l'énergie, sans lien explicite avec le climat.",
+    "reason": "Conseil en régulation économique de l'énergie (contentieux, transactions), sans lien central avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé(e) de projet \"adaptation au changement climatique\" (h/f)|fondation farm": {
     "keep": true,
@@ -14267,10 +14278,8 @@
   },
   "formateur / formatrice en génie climatique (h/f)|centre formation apprentis batiment": {
     "keep": false,
-    "reason": "Formateur en génie climatique (bâtiment), pas climat stratégique",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "triage": true,
+    "v": 12
   },
   "monteur climaticien h/f|anvolia": {
     "keep": false,
@@ -14351,10 +14360,13 @@
   },
   "chef de service adjoint mobilite f/h|ingérop": {
     "keep": false,
-    "reason": "Encadrement d'ingénierie mobilité, sans lien explicite avec le climat",
+    "reason": "Études de mobilité urbaine exigeant 10 à 15 ans d'expérience.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé d'exploitation énergies renouvelables|approach people recruitment": {
     "keep": false,
@@ -14428,17 +14440,23 @@
   },
   "chef(fe) de projets missions environnementales (h/f)|photosol": {
     "keep": false,
-    "reason": "Poste orienté études d'impact environnemental et autorisations réglementaires de projets solaires, hors stratégie climat/bas-carbone.",
+    "reason": "Suivi écologique faune-flore de parcs photovoltaïques avec déplacements sur chantiers : poste terrain hors cible.",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé.e de portefeuille projets f/h|ademe": {
     "keep": true,
-    "reason": "Chargé de portefeuille projets à l'ADEME, agence publique ciblée ; intitulé générique, thématique et localisation à vérifier",
+    "reason": "Gestion d'un portefeuille de projets à l'ADEME, agence ciblée, mais annonce indisponible : thématique, lieu et niveau à vérifier.",
     "borderline": true,
-    "score": 45,
-    "v": 11
+    "score": 50,
+    "alert": "Annonce indisponible",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "chargé.e de mission décarbonation industrie f/h|ademe": {
     "keep": true,
@@ -14526,17 +14544,23 @@
   },
   "consultant energie (h/f)|magellan consulting": {
     "keep": true,
-    "reason": "Consultant énergie en cabinet à Paris, sans mention explicite du climat/carbone dans l'intitulé ; niveau consultant, pertinence à confirmer",
+    "reason": "Conseil en énergie à Paris ; annonce indisponible, dimension climat et niveau de séniorité à vérifier.",
     "borderline": true,
-    "score": 45,
-    "v": 11
+    "score": 40,
+    "alert": "Annonce indisponible",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "consultant senior energie (h/f)|magellan consulting": {
     "keep": true,
-    "reason": "Consultant senior énergie en cabinet de conseil à Paris ; proche du profil mais angle climat/décarbonation non établi",
+    "reason": "Conseil senior auprès de l'industrie de l'énergie en transition, mais missions surtout de transformation et déploiement, climat peu explicite.",
     "borderline": true,
-    "score": 50,
-    "v": 11
+    "score": 47,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "consultant energie (h/f)|magellan": {
     "keep": false,
@@ -14785,10 +14809,13 @@
   },
   "consultant(e) hsee f/h|tennaxia": {
     "keep": false,
-    "reason": "Consultant HSEE à Bordeaux : HSE/conformité réglementaire sans dimension climat clair, hors localisation",
+    "reason": "Conseil HSE centré sur la veille réglementaire et les risques industriels, sans dimension climat centrale.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "psychologue clinicien.ne cognitiviste f/h|odyneo - camsp nelson mandela": {
     "keep": false,
@@ -14974,10 +15001,13 @@
   },
   "responsable d'équipe production minibabybel - week-end x/f/h|groupe bel": {
     "keep": false,
-    "reason": "Responsable d'équipe production : poste industriel/ops, sans lien climat",
+    "reason": "Encadrement d'une équipe de production le week-end en usine, sans mission climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "conducteur de machine - ensacheuse h/f|bonduelle": {
     "keep": false,
@@ -14995,10 +15025,13 @@
   },
   "chef de secteur paris nord h/f|savencia": {
     "keep": false,
-    "reason": "Poste commercial terrain",
+    "reason": "Chef de secteur en produits laitiers : poste commercial sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "animateur commercial fertilisants f/h|invivo": {
     "keep": false,
@@ -15232,11 +15265,14 @@
     "v": 10
   },
   "devenez acteur de la transition écologique des entreprises de votre territoire !|démarche verte": {
-    "keep": true,
-    "reason": "Accompagnement des entreprises du territoire vers la transition écologique à Aix, conseil dans la zone prioritaire; niveau et contenu à confirmer",
-    "borderline": true,
-    "score": 52,
-    "v": 11
+    "keep": false,
+    "reason": "Réseau de partenaires indépendants à développer commercialement, avec au moins 10 ans d'expérience demandés.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé de mission climat (vulnérabilité, air, energie, mobilité) – risques (h/f)|fonction publique": {
     "keep": true,
@@ -15268,38 +15304,53 @@
   },
   "référent(e) familles|employeur ess": {
     "keep": false,
-    "reason": "Référent familles, social, sans lien climat",
+    "reason": "Animation familles et seniors en centre social, la transition écologique y est marginale.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé(e) de mission marchés publics et grands donneurs d’ordres|employeur ess": {
     "keep": false,
-    "reason": "Marchés publics, hors profil et hors zone",
+    "reason": "Prospection d'acheteurs publics et veille des marchés pour des entreprises, sans dimension climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "animateur/trice socio-culturel et référent jardin|employeur ess": {
     "keep": false,
-    "reason": "Animateur socio-culturel jardin partagé, hors profil",
+    "reason": "Animation socio-culturelle et entretien d'un jardin partagé à Paris, poste de terrain.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "coordinateur.trice de projet|employeur ess": {
     "keep": false,
-    "reason": "Coordination de projet de sensibilisation d'habitants en IDF, sensibilisation hors stratégie climat, hors zone prioritaire",
+    "reason": "Coordination de stands de sensibilisation aux écogestes en Île-de-France, sans conseil ni stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "h/f responsable de service vie fédérale – emmaüs france – montreuil (93)|employeur ess": {
     "keep": false,
-    "reason": "Vie fédérale, poste administratif/gouvernance, sans lien climat",
+    "reason": "Gouvernance, juridique et audits de la fédération Emmaüs, sans lien central avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "customer success manager & produktdemos (m/w/d)|docunest gmbh": {
     "keep": false,
@@ -15394,10 +15445,13 @@
   },
   "field operations engineer|tomorrow": {
     "keep": false,
-    "reason": "Poste terrain (Field Operations Engineer), hors profil",
+    "reason": "Installation et maintenance sur site de radars et stations météo, avec environ 60 % de déplacements : poste de terrain.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "sr. manager, us government programs|tomorrow": {
     "keep": false,
@@ -15464,10 +15518,13 @@
   },
   "le programme de stages|oecd": {
     "keep": false,
-    "reason": "Programme de stages, exclu",
+    "reason": "Programme de stages généraliste, exclu d'office.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "ingénieur environnement f/h|université des métiers du nucléaire": {
     "keep": false,
@@ -15506,10 +15563,13 @@
   },
   "responsable de pôle environnement (h/f)|virya energy france": {
     "keep": false,
-    "reason": "Responsable de pôle environnement à Paris, sans angle climat ou carbone explicite.",
+    "reason": "Annonce indisponible et intitulé « pôle environnement » sans lien explicite avec le climat ou la décarbonation, à Paris.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "assistant(e) de gestion f/h - ecr environnement aix en provence|ecr environnement aix en provence": {
     "keep": false,
@@ -15520,10 +15580,13 @@
   },
   "responsable production eau potable h/f|eau d'azur": {
     "keep": false,
-    "reason": "Production eau potable : poste technique/exploitation, pas climat/conseil",
+    "reason": "Exploitation et maintenance de trois usines d'eau potable : poste opérationnel sans stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé(e) de mission environnement (h/f)|sézane": {
     "keep": false,
@@ -15541,10 +15604,13 @@
   },
   "masseur kinésithérapeute — h/f|camsp nelson mandela": {
     "keep": false,
-    "reason": "Kinésithérapeute : hors domaine",
+    "reason": "Poste de kinésithérapeute en établissement médico-social, sans rapport avec le profil.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior events specialist (h/f)|descartes underwriting group": {
     "keep": false,
@@ -15912,10 +15978,8 @@
   },
   "climaticien (h/f)|asap.work": {
     "keep": false,
-    "reason": "Climaticien = installation et maintenance de climatisation, poste technicien/terrain",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "triage": true,
+    "v": 12
   },
   "manager de projet européen cofund - med-transition - f/h|université aix-marseille": {
     "keep": true,
@@ -15953,11 +16017,14 @@
     "v": 11
   },
   "senior product manager|ecovadis": {
-    "keep": true,
-    "reason": "Senior Product Manager chez EcoVadis (cible) : PM dans la liste fermée, mais plateforme de notation RSE/durabilité plus que carbone ; doute sur la dimension climat",
-    "borderline": true,
-    "score": 50,
-    "v": 10
+    "keep": false,
+    "reason": "Product Manager avec usage possible décarbonation, mais environ 10 ans d'expérience et plus attendus.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior product manager|ecovadis sas": {
     "keep": true,
@@ -16360,10 +16427,13 @@
   },
   "responsable sécurité et environnement - site icpe|capsum": {
     "keep": false,
-    "reason": "Responsable sécurité et environnement site ICPE, HSE opérationnel, pas climat",
+    "reason": "Responsable sécurité-environnement d'un site ICPE : poste HSE opérationnel sans dimension climat apparente.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "consultant(e) sales rewards h/f|marsh mclennan": {
     "keep": false,
@@ -16437,10 +16507,13 @@
   },
   "senior data scientist - research eu/uk (m/f/x)|makersite gmbh": {
     "keep": false,
-    "reason": "Data scientist : rôle data science/dev rejeté par les règles, même si Makersite touche à la durabilité produit",
+    "reason": "Data science et entraînement de modèles ML/LLM : poste technique pur, malgré le contexte durabilité de l'éditeur.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "solutions engineer, veeam data cloud vault|veeamsoftware": {
     "keep": false,
@@ -16450,18 +16523,24 @@
     "v": 10
   },
   "responsable de projets - transition énergétique et innovation (transport de voyageurs)|réunir": {
-    "keep": true,
-    "reason": "Pilotage de projets de transition énergétique dans le transport de voyageurs, un angle décarbonation en entreprise. Sans description, le niveau et la place du climat restent à vérifier.",
-    "borderline": true,
-    "score": 66,
-    "v": 11
+    "keep": false,
+    "reason": "Réponses aux appels d'offres de transport de voyageurs, dimensionnement de flottes et maintenance : pas du conseil climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé(e) de projet évaluation environnementale en milieu marin h/f|setec énergie environnement": {
     "keep": false,
-    "reason": "Évaluation environnementale en milieu marin : études d'impact écologique, pas climat/stratégie",
+    "reason": "Évaluations environnementales marines et dossiers d'autorisation littoraux, sans axe climat ; 5 ans dans cette spécialité demandés.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé d'appui commercial conseil climat f/h (entreprise handi-accueillante - rqth)|bpifrance": {
     "keep": true,
@@ -16471,11 +16550,14 @@
     "v": 10
   },
   "senior customer success manager (data & esg)|weefin": {
-    "keep": true,
-    "reason": "Customer Success senior sur une plateforme data ESG pour la finance, à Paris. Le rôle est hybride, mais le poids du climat et du carbone reste à vérifier.",
-    "borderline": true,
-    "score": 52,
-    "v": 11
+    "keep": false,
+    "reason": "Customer Success sur une plateforme de données et reporting réglementaire ESG pour la finance, sans angle climat ou carbone explicite.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef.fe de projet énergie et digital senior (h/f)|citron®": {
     "keep": false,
@@ -16556,10 +16638,13 @@
   },
   "chargé de performance matière f/h|sodiaal": {
     "keep": false,
-    "reason": "Performance matière (achats/ops), sans angle climat",
+    "reason": "Performance industrielle axée sur la réduction des pertes matière en usine, sans mission climat ou carbone.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "contrôleur de gestion international senior - fhx|sodiaal": {
     "keep": false,
@@ -16591,17 +16676,23 @@
   },
   "chef de projet eau et climat - s.m. du bassin des sorgues|fonction publique": {
     "keep": true,
-    "reason": "Chef de projet eau et climat en établissement public, Avignon (PACA), adaptation/résilience, proche du sweet spot",
+    "reason": "Actions d'adaptation climatique, ressource en eau et inondations pour un syndicat de bassin du Vaucluse, en catégorie A.",
     "borderline": false,
-    "score": 72,
-    "v": 11
+    "score": 70,
+    "alert": "Profil hydraulique/génie civil attendu",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior crm manager (m/w/d)|a-level": {
     "keep": false,
-    "reason": "CRM et rétention pour une marque de compléments alimentaires : marketing, hors cible.",
+    "reason": "CRM et fidélisation pour une marque de compléments alimentaires : marketing sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "accounting operations manager|fal ai": {
     "keep": false,
@@ -16696,17 +16787,23 @@
   },
   "mécanicien vl et pl h/f|terrena": {
     "keep": false,
-    "reason": "Poste de mécanicien",
+    "reason": "Mécanicien véhicules, poste de technicien de maintenance exclu.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "ingénieur(e) énergie et performance du patrimoine immobilier (energy manager)|fonction publique": {
     "keep": true,
-    "reason": "Energy Manager patrimoine immobilier à Marseille, transition énergétique en collectivité, mais plus technique/opérationnel",
+    "reason": "Analyse des consommations et plans d'action énergie pour le patrimoine de Centrale Méditerranée à Marseille ; poste très orienté bâtiment.",
     "borderline": true,
-    "score": 55,
-    "v": 11
+    "score": 48,
+    "alert": "Dès 31 k€ brut/an",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "business development manager - new customer acquisition|signode": {
     "keep": false,
@@ -17095,10 +17192,13 @@
   },
   "electrotechnicien f/h f/h|invivo": {
     "keep": false,
-    "reason": "Électrotechnicien, poste technicien",
+    "reason": "Électrotechnicien : poste technique de terrain hors cible.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "bi development (m/w/d) mit schwerpunkt ki-enablement|externum ug (haftungsbeschränkt)": {
     "keep": false,
@@ -17186,10 +17286,13 @@
   },
   "energy-water manager airbus helicopters marignane h/f|airbus helicopters": {
     "keep": true,
-    "reason": "Poste qualifié énergie et eau en entreprise à Marignane, dans la zone prioritaire. La dimension décarbonation ou stratégie reste à confirmer face à un risque de gestion technique de site.",
+    "reason": "Pilotage énergie et eau du site de Marignane avec objectifs CO2 SBTi, mais orienté gestion technique des bâtiments.",
     "borderline": true,
-    "score": 58,
-    "v": 11
+    "score": 60,
+    "alert": "8 ans d'expérience exigés",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "energy data analyst h/f|gazelenergie": {
     "keep": false,
@@ -17333,17 +17436,23 @@
   },
   "économiste/analyste des politiques - politique numérique - services et infrastructures de connectivité|oecd": {
     "keep": false,
-    "reason": "Économiste politique numérique / connectivité, sans lien climat",
+    "reason": "Analyse des politiques numériques et des infrastructures de connectivité, sans angle climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "economist/policy analyst – digital policy - connectivity services and infrastructures|oecd": {
     "keep": false,
-    "reason": "Économiste politique numérique / connectivité, sans lien climat",
+    "reason": "Économie des politiques de connectivité numérique, sans mission climat ou durabilité.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable d'activité energie & climat|egis en france": {
     "keep": true,
@@ -17367,11 +17476,14 @@
     "v": 10
   },
   "chef de projet – services à l’environnement international h/f|ortec group": {
-    "keep": false,
-    "reason": "Gestion de projet de services environnementaux industriels, a priori opérationnelle, sans lien explicite avec le climat ou la stratégie.",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "keep": true,
+    "reason": "Chef de projet services à l'environnement à Aix ; annonce indisponible, contenu climat non confirmé (possiblement très opérationnel).",
+    "borderline": true,
+    "score": 38,
+    "alert": "Annonce indisponible",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "chargé d’études environnement international (h/f)|systra": {
     "keep": false,
@@ -17452,10 +17564,13 @@
   },
   "expert méthodes & performance industrielle f/h|groupe bel": {
     "keep": false,
-    "reason": "Méthodes et performance industrielle en usine, hors climat",
+    "reason": "Amélioration continue en usine (BMM, indicateurs SMQCDE) : l'environnement n'est qu'un critère parmi d'autres.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable flotte automobile f/h|savencia normandie services": {
     "keep": false,
@@ -17515,10 +17630,13 @@
   },
   "un conseiller(e) energie - climat (h/f)|agence locale de l'énergie et du climat de paris oue": {
     "keep": false,
-    "reason": "Conseiller énergie-climat en ALEC (Suresnes, IDF) : poste de conseil de proximité aux particuliers/copropriétés, pas conseil/stratégie climat senior ; hors zone prioritaire",
+    "reason": "Conseil en éco-rénovation aux particuliers et copropriétés, accessible à Bac+2 avec 1 an d'expérience : niveau trop junior.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef de projets performances energétiques à lyon ou paris - (f/h) ant210|antea group - france": {
     "keep": false,
@@ -17620,17 +17738,23 @@
   },
   "sap business modules functional consultant f/h (cdi)|afd technologies": {
     "keep": false,
-    "reason": "Consultant fonctionnel SAP, IT, sans lien climat",
+    "reason": "Consultant fonctionnel SAP dans les télécoms et l'IT, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "automaticien(ne) f/h (cdi)|groupe bel": {
     "keep": false,
-    "reason": "Automaticien, poste technique",
+    "reason": "Automaticien en fromagerie : poste technique de maintenance et de dépannage des machines.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "promoteur merchandiseur 93 - 95 h/f|savencia": {
     "keep": false,
@@ -17662,10 +17786,13 @@
   },
   "cdi - responsable de ruche / responsable pédagogique à marseille|alveus": {
     "keep": false,
-    "reason": "Responsable de ruche/pédagogique, poste de structure locale sans dimension climat stratégique",
+    "reason": "Gestion d'un centre de soutien scolaire avec développement commercial, sans lien climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "detection engineer|artemis": {
     "keep": false,
@@ -17767,10 +17894,13 @@
   },
   "ingénieur infrastructure f/h|tennaxia": {
     "keep": false,
-    "reason": "Ingénieur infrastructure / maintien en condition opérationnelle SI : poste IT/devops, hors liste fermée",
+    "reason": "Poste DevOps de maintien en conditions opérationnelles de l'infrastructure : technique IT pur, sans mission climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "customer success associate - sweep h/f|sweep": {
     "keep": true,
@@ -17788,24 +17918,33 @@
   },
   "commercial santé individuelle - cdi h/f|wtw": {
     "keep": false,
-    "reason": "Commercial santé individuelle, hors profil",
+    "reason": "Commercial en santé individuelle, poste de vente pur.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "manager reserving - cdi h/f|wtw": {
     "keep": false,
-    "reason": "Reserving actuariat/provisionnement IFRS 17, sans angle climat, proche finance",
+    "reason": "Provisionnement actuariel non-vie (IFRS 17), sans risque climatique dans les missions citées.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable data f/h (cdi)|icf habitat": {
     "keep": false,
-    "reason": "Responsable Data logement, pas climat et profil data/IT",
+    "reason": "Responsable Data chez un bailleur social à Paris : l'extrait n'indique aucune mission climat ou décarbonation.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef de projet études ferroviaires h/f|wsp en france": {
     "keep": false,
@@ -17977,10 +18116,13 @@
   },
   "contrôleur(se) de gestion f/h|bonduelle": {
     "keep": false,
-    "reason": "Contrôleur de gestion, finance, hors localisation",
+    "reason": "Contrôle de gestion et pilotage de la performance commerciale : finance, hors cible.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "animateur ressources laitières jurançon h/f|savencia": {
     "keep": false,
@@ -18026,17 +18168,23 @@
   },
   "conseiller juridique|oecd": {
     "keep": false,
-    "reason": "Poste juridique, hors profil",
+    "reason": "Conseil juridique au personnel en droit de la fonction publique internationale, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "legal advisor|oecd": {
     "keep": false,
-    "reason": "Poste juridique, hors profil",
+    "reason": "Conseil juridique à l'association du personnel et gestion de recours, hors champ climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "conseiller en transition énergétique et écologique en santé f/h|dgafp": {
     "keep": false,
@@ -18075,10 +18223,13 @@
   },
   "chargé de clientèle assurance de personnes - cdi h/f|wtw": {
     "keep": false,
-    "reason": "Chargé de clientèle assurance de personnes : commercial, sans lien climat",
+    "reason": "Gestion et développement d'un portefeuille clients en assurance de personnes, poste commercial.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "reporting standards specialist|scor": {
     "keep": false,
@@ -18089,10 +18240,13 @@
   },
   "chargé(e) de commercialisation - f/h|icf habitat": {
     "keep": false,
-    "reason": "Commercialisation immobilière, commercial pur",
+    "reason": "Commercialisation de logements : poste commercial sans lien central avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "stagiaire ingénieur r&d packaging - fhx|sodiaal": {
     "keep": false,
@@ -18124,10 +18278,13 @@
   },
   "conseiller en transition énergétique et écologique en santé f/h|paris saclay - bicetre": {
     "keep": false,
-    "reason": "Conseiller transition énergétique en hôpital (Kremlin-Bicêtre) : gestion patrimoniale/énergétique interne, hors zone, pas conseil stratégique",
+    "reason": "Énergétique des bâtiments hospitaliers : installations CVC, contrats d'exploitation et travaux, profil génie technique et non stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "conseiller en transition énergétique et écologique en santé f/h|n/a": {
     "keep": false,
@@ -18145,17 +18302,23 @@
   },
   "ecologue fauniste lyon - marseille h/f|systra": {
     "keep": false,
-    "reason": "Écologue fauniste : expertise naturaliste de terrain, hors profil.",
+    "reason": "Poste d'écologue fauniste : expertise naturaliste de terrain, hors stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "ecologue botaniste lyon - marseille h/f|systra": {
     "keep": false,
-    "reason": "Écologue botaniste : expertise naturaliste de terrain, hors profil.",
+    "reason": "Poste d'écologue botaniste : expertise naturaliste de terrain, hors stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "dgt-macro1-p-lg - chef(fe) de bureau adjoint(e) en charge du pôle transition écologique h/f|direction générale du trésor": {
     "keep": true,
@@ -18222,10 +18385,13 @@
   },
   "gestionnaire sap et expéditions h/f|savencia": {
     "keep": false,
-    "reason": "Gestion SAP et expéditions, poste opérationnel hors climat",
+    "reason": "Gestion SAP et expéditions : poste opérationnel sans mission climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "referent it solution anaplan h/f|sodiaal": {
     "keep": false,
@@ -18250,10 +18416,13 @@
   },
   "sg-defi - traitement et création de bases de données financières et extra-financières - h/f|banque de france": {
     "keep": false,
-    "reason": "Stage, données financières, hors profil",
+    "reason": "Stage de traitement de bases de données financières et extra-financières.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Stage",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "content creator & backoffice-assistenz (m/w/d) - teilzeit, 100 % remote|healthucate gmbh": {
     "keep": false,
@@ -18278,17 +18447,23 @@
   },
   "spécialistes en support informatique|oecd": {
     "keep": false,
-    "reason": "Support informatique, hors profil",
+    "reason": "Administration des postes de travail et assistance informatique à l'AIE ; support IT sans mission climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "information system support specialists|oecd": {
     "keep": false,
-    "reason": "Support informatique, hors profil",
+    "reason": "Gestion des postes Windows, bureaux virtuels et incidents à l'AIE ; support IT sans mission climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "consultant confirmé ingénieur génie climatique cvcd pb h/f|egis en france": {
     "keep": false,
@@ -18425,10 +18600,13 @@
   },
   "referent it solution anaplan f/h|sodiaal": {
     "keep": false,
-    "reason": "Référent IT Anaplan, poste IT sans lien climat",
+    "reason": "Référent IT sur les solutions de planification Anaplan, hors climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "pmo programme h/f|sodiaal": {
     "keep": false,
@@ -18439,10 +18617,13 @@
   },
   "vendeur conseil f/h|terrena": {
     "keep": false,
-    "reason": "Vendeur conseil, commercial sans lien climat",
+    "reason": "Vendeur conseil en magasin agricole, poste commercial hors cible.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "CDD 12 mois",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "contrôleur de gestion h/f|banque de france": {
     "keep": false,
@@ -18453,10 +18634,13 @@
   },
   "customer success manager (m/w/d) enova-editor|n12h digital gmbh": {
     "keep": false,
-    "reason": "Customer Success pour un éditeur de digitalisation à Berlin, sans lien avec le climat.",
+    "reason": "Support client et vente d'un éditeur pour les échanges notariat-communes, en allemand, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable commercial epi h/f|rh partners": {
     "keep": false,
@@ -18474,10 +18658,13 @@
   },
   "ecofi investissements - analyste isr/esg (f/h)|crédit coopératif": {
     "keep": false,
-    "reason": "Analyste ISR/ESG en gestion d'actifs : métier financier sans dominante climat explicite.",
+    "reason": "Analyse ISR/ESG et financière d'émetteurs en société de gestion, sans dominante climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "CDD 12 mois",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé de missions bilan carbone h/f|vyv 3": {
     "keep": true,
@@ -18572,10 +18759,13 @@
   },
   "responsable du pôle éducation – transition écologique|employeur ess": {
     "keep": false,
-    "reason": "Éducation transition écologique, pédagogie, Grand Est, hors zone",
+    "reason": "Management d'un pôle d'éducation à l'environnement à Troyes, avec terrain et présence sur site, hors zone.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "27,8 k€",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "customer success manager (ai deployments)|logistica os": {
     "keep": false,
@@ -18747,10 +18937,13 @@
   },
   "ingénieur planification matière première laitière cdd f/h|sodiaal": {
     "keep": false,
-    "reason": "Planification supply chain matière laitière, sans lien climat, hors localisation",
+    "reason": "Planification supply chain des matières premières laitières, sans dimension climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "werkstudent customer support erneuerbare energien (m/w/d)|pluginenergy gmbh": {
     "keep": false,
@@ -18852,10 +19045,13 @@
   },
   "chargé-e de gestion rh|cerema": {
     "keep": false,
-    "reason": "Gestion RH, exclu",
+    "reason": "Gestion RH et recrutements, hors cible.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "manager gxp & digital transformation | life sciences (all genders)|adex beratungs gmbh": {
     "keep": false,
@@ -18908,17 +19104,23 @@
   },
   "spécialiste de l'audiovisuel|oecd": {
     "keep": false,
-    "reason": "Audiovisuel, technique, hors profil",
+    "reason": "Support technique audiovisuel des réunions de l'OCDE ; aucun lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "audio-visual specialist|oecd": {
     "keep": false,
-    "reason": "Audiovisuel, technique, hors profil",
+    "reason": "Installation et exploitation de systèmes audiovisuels et de conférence ; poste technique sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "ingénieur environnement f/h|altiora rh": {
     "keep": false,
@@ -18964,10 +19166,13 @@
   },
   "oliver wyman - analyst/senior analyst - dna- paris|marsh mclennan": {
     "keep": false,
-    "reason": "Analyst Oliver Wyman Data & Analytics : pas de lien explicite avec le climat, poste data/analytique générique",
+    "reason": "Analyste data et analytics généraliste chez Oliver Wyman : les secteurs et missions décrits ne mentionnent pas le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "coordinateur operations clients h/f|marsh mclennan": {
     "keep": false,
@@ -18978,24 +19183,33 @@
   },
   "généraliste senior des opérations rh - paris|marsh mclennan": {
     "keep": false,
-    "reason": "Généraliste RH : rejet absolu",
+    "reason": "Poste d'opérations RH, fonction explicitement exclue.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "consultant(e) commercial(e) santé/prévoyance h/f|marsh mclennan": {
     "keep": false,
-    "reason": "Consultant commercial santé/prévoyance à Lille : commercial, sans lien climat",
+    "reason": "Développement commercial en santé et prévoyance, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé de comptes indemnisation rc - cdd (5 mois) h/f|wtw": {
     "keep": false,
-    "reason": "Gestion de sinistres RC en CDD, sans lien climat",
+    "reason": "Indemnisation de sinistres en responsabilité civile, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "operations analyst, global transaction team (gtt)|world bank group": {
     "keep": false,
@@ -19076,17 +19290,23 @@
   },
   "regional industry manager, fig, europe|world bank group": {
     "keep": false,
-    "reason": "Regional Industry Manager FIG, finance/investissement, basé à Washington, sans angle climat",
+    "reason": "Manager régional IFC sur le secteur des institutions financières : niveau élevé, sans mission climat indiquée.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef de secteur brest (h/f)|groupe savencia": {
     "keep": false,
-    "reason": "Chef de secteur commercial terrain, sans lien climat",
+    "reason": "Commercialisation et animation de produits laitiers en grande distribution : poste commercial.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "référent ssi f/h|sodiaal": {
     "keep": false,
@@ -19125,10 +19345,13 @@
   },
   "gestionnaire d'informations économiques et financières - h/f|banque de france": {
     "keep": false,
-    "reason": "Stage, gestion d'informations économiques, hors profil",
+    "reason": "Stage de gestion d'informations économiques et financières.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Stage",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "cdi - energy manager|advizeo": {
     "keep": false,
@@ -19167,10 +19390,13 @@
   },
   "chargé de comptes indemnisation rc - cdd h/f|wtw": {
     "keep": false,
-    "reason": "Gestion de sinistres RC, sans lien avec le climat",
+    "reason": "Gestion de sinistres en responsabilité civile pour grands comptes, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "gestionnaire clientèle - h/f|icf habitat": {
     "keep": false,
@@ -19202,10 +19428,13 @@
   },
   "financial analyst and project coordinator – temporary|oecd": {
     "keep": false,
-    "reason": "Finance / coordination de projet temporaire, hors profil",
+    "reason": "Analyse financière, calculs de coûts et recouvrement budgétaire, sans dimension climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "program associate, superhot rock geothermal|clean air task force": {
     "keep": true,
@@ -19244,17 +19473,23 @@
   },
   "senior gca infrastructure engineer (m/w/d)|virtual7 gmbh": {
     "keep": false,
-    "reason": "Poste d'ingénieur infrastructure IT, sans lien climat",
+    "reason": "Déploiement et exploitation d'infrastructure cloud isolée pour le secteur public, sans dimension climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Freelance, moins de 12 mois ; allemand probable",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "cloud devsecops engineer – software supply chain security (m/w/d)|virtual7 gmbh": {
     "keep": false,
-    "reason": "DevSecOps, développement/infra pur sans lien climat",
+    "reason": "DevSecOps sur la sécurité de la chaîne logicielle, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Freelance, moins de 12 mois ; allemand probable",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior service mesh engineer – linkerd & multicluster (m/w/d)|virtual7 gmbh": {
     "keep": false,
@@ -19286,17 +19521,23 @@
   },
   "formateur en agriculture urbaine à l'ecole de la transition écologique de paris  (h/f)|ecole de la transition écologique de paris": {
     "keep": false,
-    "reason": "Formateur en agriculture urbaine, pédagogie/terrain, CDD remplacement",
+    "reason": "Poste de formateur en agriculture urbaine et métiers du bois pour des jeunes, sans stratégie ni conseil climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "CDD 7,5 mois",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "un chef de projet stratégie énergie climat (h/f)|alec-mve": {
     "keep": true,
-    "reason": "Chef de projet stratégie énergie climat en agence locale, pertinent sur le fond mais Montreuil (Île-de-France) et niveau/positionnement conseil senior incertain",
-    "borderline": true,
-    "score": 58,
-    "v": 11
+    "reason": "Chef de projet stratégie énergie-climat en CDI à l'ALEC, accompagnant les collectivités sur l'atténuation et l'adaptation.",
+    "borderline": false,
+    "score": 76,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef.fe de projet infrastructures et mobilités f/h|setec organisation": {
     "keep": false,
@@ -19356,10 +19597,13 @@
   },
   "concepteur technico-fonctionnel crm f/h|banque de france": {
     "keep": false,
-    "reason": "CRM technico-fonctionnel, IT sans lien climat",
+    "reason": "Conception technico-fonctionnelle d'applications CRM à la DSI, sans lien climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "un·e chef·fe de projet stratégie énergie climat|alec-mve": {
     "keep": true,
@@ -19391,45 +19635,63 @@
   },
   "médecin|oecd": {
     "keep": false,
-    "reason": "Poste de médecin, hors profil",
+    "reason": "Médecine du travail et examens médicaux des agents ; sans rapport avec le profil.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "medical doctor|oecd": {
     "keep": false,
-    "reason": "Poste de médecin, hors profil",
+    "reason": "Médecin du travail pour le personnel de l'OCDE, diplôme de médecine requis ; sans rapport avec le profil.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "compensation and benefits officer|oecd": {
     "keep": false,
-    "reason": "Compensation and Benefits Officer : RH, rejet absolu",
+    "reason": "Enquêtes de rémunération et mise à jour des indemnités ; poste RH sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé(e) des rémunération et des avantages sociaux|oecd": {
     "keep": false,
-    "reason": "RH / rémunération, sans lien climat",
+    "reason": "Poste RH d'enquêtes de rémunération et d'avantages sociaux, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "gestionnaires de projet – stratégie relative à l’environnement de travail et maintenance des sites|oecd": {
     "keep": false,
-    "reason": "Gestion de projet workplace / maintenance des sites, poste facilities sans dimension climat",
+    "reason": "Gestion de projets immobiliers, d'aménagement et de maintenance des sites ; aucun rôle central climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "project managers – workplace strategy and site maintenance units|oecd": {
     "keep": false,
-    "reason": "Workplace strategy / maintenance des sites, facilities sans dimension climat",
+    "reason": "Stratégie des espaces de travail et maintenance technique des sites ; environnement seulement accessoire.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "ingénieur·e(s) de projet|oecd": {
     "keep": false,
@@ -19447,10 +19709,13 @@
   },
   "ingénieur process – valorisation énergétique des déchets (uve) – h/f|egis en france": {
     "keep": false,
-    "reason": "Ingénieur process UVE : technique exploitation déchets, pas climat/stratégie",
+    "reason": "Ingénierie process d'unités de valorisation énergétique des déchets (PFD, PID, travaux) : pas de stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé de projet agricole risques climatiques h/f|crédit agricole assurances": {
     "keep": true,
@@ -19482,17 +19747,23 @@
   },
   "dgso - responsable du pôle juridique f/h|banque de france": {
     "keep": false,
-    "reason": "Poste juridique, sans lien climat",
+    "reason": "Responsable d'un pôle juridique aux activités de marché, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "project engineer|oecd": {
     "keep": false,
-    "reason": "Project Engineer à l'OCDE sans lien climat explicite",
+    "reason": "Projets de travaux et de maintenance des bâtiments avec suivi de chantier ; poste technique hors cible.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "consultant.e eau et climat|hydros": {
     "keep": true,
@@ -19657,10 +19928,13 @@
   },
   "consultant(e) en risques industriels (f/h/x)|ramboll": {
     "keep": false,
-    "reason": "Risques industriels (sécurité/HSE) à Lyon, hors localisation et sans angle climat",
+    "reason": "Études réglementaires ICPE, dangers et risques sanitaires, sans angle climat central.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "programme management officer, p3|unep inc": {
     "keep": true,
@@ -19845,11 +20119,14 @@
     "v": 11
   },
   "ingénieur·e de projet|oecd": {
-    "keep": true,
-    "reason": "Ingénieur·e de projet à l'OCDE (entreprise ciblée, Paris) : intitulé vague, pertinent seulement si le projet porte sur l'énergie/climat ; à vérifier",
-    "borderline": true,
-    "score": 50,
-    "v": 11
+    "keep": false,
+    "reason": "Ingénierie de travaux et maintenance bâtimentaire en site occupé ; poste terrain sans dimension climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "consultant senior - expert - économie circulaire & transition ecologique h/f|in extenso": {
     "keep": true,
@@ -19874,10 +20151,13 @@
   },
   "gestionnaire données environnementales f/h (cdi)|gazocean": {
     "keep": true,
-    "reason": "Gestionnaire données environnementales à Marseille (Allauch), en entreprise : lien avec reporting émissions/données, niveau gestionnaire possiblement junior",
+    "reason": "Suivi et analyse de la performance environnementale d'une flotte GNL/GPL près de Marseille ; niveau et contenu carbone à vérifier.",
     "borderline": true,
-    "score": 45,
-    "v": 11
+    "score": 50,
+    "alert": "Secteur gaz",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "vendeur - santé prévoyance (h/f)|aon corporation": {
     "keep": false,
@@ -19985,32 +20265,39 @@
     "v": 11
   },
   "manager de projet environnement aménagement et infrastructure|arcadis": {
-    "keep": true,
-    "reason": "Manager projet environnement à Marseille chez Arcadis : conseil environnement, dimension climat incertaine",
-    "borderline": true,
-    "score": 55,
-    "v": 11
+    "keep": false,
+    "reason": "Direction de projets environnementaux d'infrastructures exigeant au moins 12 ans d'expérience : hors de portée.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "ingénieur génie climatique confirmé – betem cote d’azur (h/f)|territorial consultants - groupe betem": {
     "keep": false,
-    "reason": "Ingénieur génie climatique (CVC/bureau d'études technique), pas conseil climat",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "triage": true,
+    "v": 12
   },
   "alec sud parisienne - conseiller/conseillère « transition énergétique des entreprises » (h/f)|agences locales de l'énergie et du climat": {
     "keep": false,
-    "reason": "Poste ALEC en Essonne : accompagnement TPME hors zone, Île-de-France, conseil de terrain peu stratégique",
+    "reason": "Conseil de terrain en économies d'énergie auprès de TPME en Essonne, niveau Bac+2/3, sous la séniorité visée.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "consultant stagiaire - finance & environnement|bearingpoint france": {
     "keep": false,
-    "reason": "Stage, rejet absolu",
+    "reason": "Stage de consultant en finance et environnement.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Stage",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef de projet animation de la politique de transition écologique dans le parc immobilier|choisir le service public": {
     "keep": false,
@@ -20035,17 +20322,23 @@
   },
   "consultant bilan carbone (cdd ou freelnce, 10 mois) - paris, france (h/f)|azoco": {
     "keep": true,
-    "reason": "Consultant bilan carbone en cabinet de conseil à Paris, cœur de métier (CDD/freelance, 10 mois)",
+    "reason": "Bilans carbone, plans de transition bas-carbone et ateliers climat en cabinet spécialisé ; 3 à 5 ans d'expérience demandés.",
     "borderline": false,
-    "score": 72,
-    "v": 11
+    "score": 74,
+    "alert": "CDD ou freelance 10 mois, 36-38 k€",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "local divison manager automation - energy industries|abb": {
     "keep": false,
-    "reason": "Direction de division automation, poste commercial/opérationnel sans lien climat",
+    "reason": "Direction d'une division automation avec P&L et vente : poste trop haut et commercial, hors climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "adjoint(e) au chef du bureau du climat scolaire et relations parents dgesco c2-2|choisir le service public": {
     "keep": false,
@@ -20147,31 +20440,43 @@
   },
   "chef de projet animation de la politique de transition écologique dans le parc immobilier|ministère de la justice": {
     "keep": true,
-    "reason": "Chef de projet transition écologique dans le parc immobilier du Ministère de la justice : politique publique de transition, mais Paris, secteur public et orientation bâtiment",
+    "reason": "Suivi du plan de transformation écologique du parc immobilier de la Justice (énergie, lien avec l'adaptation climatique).",
     "borderline": true,
-    "score": 50,
-    "v": 11
+    "score": 58,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé de produits assurance de personnes - cdi h/f|wtw": {
     "keep": false,
-    "reason": "Produits assurance de personnes, sans lien avec le climat",
+    "reason": "Pilotage d'offres d'assurance de personnes (WiTiWell), sans dimension climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "hr specialist (h/f)|roquette": {
     "keep": false,
-    "reason": "Poste RH, rejet absolu",
+    "reason": "Poste RH lié à un projet de transformation d'entreprise, sans dimension climat visible.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "assistant(e) logistique|sodiaal": {
     "keep": false,
-    "reason": "Assistant logistique, sans lien avec le climat",
+    "reason": "Assistanat logistique, poste non qualifié pour le profil et sans lien climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "vendeur conseil - f/h|terrena": {
     "keep": false,
@@ -20182,17 +20487,23 @@
   },
   "analyste financier h/f|banque de france": {
     "keep": false,
-    "reason": "Stage en analyse financière, rejet absolu",
+    "reason": "Stage d'analyse financière pour la cotation des entreprises.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Stage",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "product manager|skycell ag": {
     "keep": false,
-    "reason": "Product Manager en logistique pharma, sans lien avec le climat",
+    "reason": "Product Manager en logistique pharma, où la durabilité n'est qu'un critère parmi d'autres ; résidence au Royaume-Uni, en Espagne ou en Suisse.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "incident responder (cert) (m/w/d)|c.cure - geschäftsbereich der megamaris gmbh": {
     "keep": false,
@@ -20210,10 +20521,13 @@
   },
   "chef·fe de division, analyse, données et modélisation|oecd": {
     "keep": false,
-    "reason": "Chef·fe de division = poste de direction (niveau Head/Director), hors de portée en séniorité malgré l'OCDE et la zone modélisation/données ; intitulé sans angle climat explicite.",
+    "reason": "Direction d'une division commerce international et chaînes d'approvisionnement, 10 ans exigés ; trop senior et sans lien climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "postdoctoral researcher – modelling methane emissions and microbial processes in northern peatlands h/f|cea": {
     "keep": false,
@@ -20224,17 +20538,23 @@
   },
   "business controller hr & sustainability (m/f/d)|hager": {
     "keep": false,
-    "reason": "Business controller RH/finance, pas de dimension climat stratégique",
+    "reason": "Poste de contrôle de gestion RH et durabilité (texte indisponible), qui relève de la finance.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "ingenieur(e) performance environnementale – infrastructures lineaires et genie civil f/h|vinci": {
-    "keep": true,
-    "reason": "Ingénieur performance environnementale chez VINCI : environnemental/carbone en entreprise, mais le lien avec la décarbonation reste à confirmer et le poste peut être orienté chantier",
-    "borderline": true,
-    "score": 50,
-    "v": 11
+    "keep": false,
+    "reason": "Écoconception de génie civil exigeant au moins 5 ans sur de grands projets d'infrastructures au contact des chantiers.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "pmo data analyst marchés énergie|prime engineering": {
     "keep": false,
@@ -20266,17 +20586,23 @@
   },
   "electromécanicien h/f|bonduelle": {
     "keep": false,
-    "reason": "Électromécanicien, poste technicien/maintenance",
+    "reason": "Électromécanicien chargé de la maintenance préventive et curative : poste de technicien.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "juriste commercial et marketing confirmé f/h|sodiaal": {
     "keep": false,
-    "reason": "Juriste commercial, hors profil",
+    "reason": "Juriste en droit commercial et marketing : aucune mission climat ou durabilité.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé de missions qualité sécurité h/f|terrena": {
     "keep": false,
@@ -20300,11 +20626,14 @@
     "v": 11
   },
   "consultant ingénieur énergie & finance|galileo rh": {
-    "keep": false,
-    "reason": "Consultant ingénieur énergie & finance via cabinet RH, sans angle climat explicite ; finance, pas stratégie climat",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "keep": true,
+    "reason": "Conseil aux élus du personnel sur la décarbonation et l'adaptation de sites industriels, 3 à 10 ans ; forte composante économique et financière.",
+    "borderline": true,
+    "score": 66,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "dgt-polezerocarbone- phtk - adjoint(e) au chef de bureau h/f|choisir le service public": {
     "keep": true,
@@ -20315,17 +20644,23 @@
   },
   "dgt-polezerocarbone- fc - adjoint(e) au chef de bureau h/f|choisir le service public": {
     "keep": true,
-    "reason": "Pôle Zéro Carbone de la DGT : politiques publiques climat, adjoint chef de bureau, Paris, poste public stratégique en phase avec le profil",
-    "borderline": false,
-    "score": 72,
-    "v": 11
+    "reason": "Adjoint au chef de bureau au pôle zéro carbone de la DG Trésor : politiques publiques climat probables, mais missions absentes de l'extrait.",
+    "borderline": true,
+    "score": 65,
+    "alert": "Candidature avant le 04/01/2027",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé(e) d'études empreinte carbone – siège ap-hp f/h|choisir le service public": {
-    "keep": true,
-    "reason": "Chargé d'études empreinte carbone à l'AP-HP : forte dominante carbone, Paris, mais niveau et séniorité incertains",
-    "borderline": true,
-    "score": 55,
-    "v": 11
+    "keep": false,
+    "reason": "L'annonce décrit un stage, classé en catégorie C, malgré l'intitulé de chargé d'études empreinte carbone.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Stage",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé(e) d'études empreinte carbone – siège ap-hp f/h|assistance hôpitaux de paris": {
     "keep": false,
@@ -20342,11 +20677,14 @@
     "v": 11
   },
   "responsable transition écologique et environnement (h/f)|mairie": {
-    "keep": false,
-    "reason": "Poste en Essonne (Juvisy-sur-Orge), hors zone cible ; mairie, hors Paris et PACA",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "keep": true,
+    "reason": "Stratégie climat, bilan carbone et adaptation d'une ville, mais avec une forte part patrimoine bâti, travaux et espaces verts.",
+    "borderline": true,
+    "score": 50,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior regenerative agriculture/agroecology manager (m/f)|givaudan": {
     "keep": false,
@@ -20357,10 +20695,13 @@
   },
   "vsc - chargé-e de mission transition ecologique f/h|ademe": {
     "keep": false,
-    "reason": "VSC (volontariat service civique) : statut junior/volontariat, assimilé à un poste junior",
+    "reason": "L'intitulé VSC désigne un volontariat de service civique, exclu malgré le thème de la transition écologique.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "senior sre h/f|sweep": {
     "keep": false,
@@ -20385,17 +20726,23 @@
   },
   "gestionnaire production en assurances - cdd h/f|wtw": {
     "keep": false,
-    "reason": "Gestionnaire production en assurances : poste ops, sans lien climat",
+    "reason": "Gestion de production en assurance, poste opérationnel sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "développeur immobilier - f/h|icf habitat": {
     "keep": false,
-    "reason": "Développeur immobilier : sans lien climat, ICF Habitat n'est pas du conseil interne ciblé",
+    "reason": "Développement immobilier de logements, sans mission climat ou décarbonation centrale visible dans l'annonce.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "cdd - internal auditor (m/f)|danone": {
     "keep": false,
@@ -20406,10 +20753,13 @@
   },
   "electromécanicien mécanicien h/f|bonduelle": {
     "keep": false,
-    "reason": "Électromécanicien : technicien maintenance, rejet absolu",
+    "reason": "Maintenance en poste et dépannage de lignes de fabrication : poste de terrain sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "operateur circuit de fabrication 6x8 (h/f)|roquette": {
     "keep": false,
@@ -20420,10 +20770,13 @@
   },
   "assistant(e) commercial adv f/h|invivo": {
     "keep": false,
-    "reason": "Assistant commercial ADV, poste administratif/commercial sans lien climat",
+    "reason": "Assistanat commercial et administration des ventes, hors cible.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "assistant(e) administratif f/h|invivo group": {
     "keep": false,
@@ -20434,31 +20787,43 @@
   },
   "contrôleur de gestion senior fp&a france - fhx|sodiaal": {
     "keep": false,
-    "reason": "Contrôleur de gestion FP&A, poste finance sans lien climat",
+    "reason": "Contrôle de gestion et FP&A, métier finance explicitement exclu.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "appui valorisation carbone-animation dispositif info contribution carbone (h/f|geres": {
     "keep": true,
-    "reason": "Geres, ONG climat à Aubagne, sur la contribution carbone : thème et lieu pertinents. L'intitulé « appui » laisse craindre un niveau junior ou un service civique, à vérifier.",
+    "reason": "Anime et fait évoluer le dispositif InfoCC sur la contribution carbone au Geres, avec appui à des expertises ; intitulé d'appui, niveau à confirmer.",
     "borderline": true,
-    "score": 64,
-    "v": 11
+    "score": 70,
+    "alert": "Niveau et contrat à vérifier",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "animation d'une communaute sur l'adaptation de l'habitat a la chaleur extreme|geres": {
     "keep": true,
-    "reason": "Geres à Aubagne, adaptation à la chaleur extrême, proche de la cible prioritaire. Le poste semble surtout porter sur l'animation, et le niveau et le type de contrat sont à vérifier.",
+    "reason": "Adaptation de l'habitat à la chaleur extrême : animation d'une communauté, protocole de suivi-évaluation et capitalisation (Bénin, Maroc).",
     "borderline": true,
-    "score": 66,
-    "v": 11
+    "score": 68,
+    "alert": "Niveau et contrat à vérifier",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "manager de transition data science & ia - supply chain (h/f)|ciorane": {
     "keep": false,
-    "reason": "Data science et IA appliquées à la supply chain, sans lien avec le climat.",
+    "reason": "Management de transition d'équipes Data et IA en supply chain retail, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "ingenieur(e) performance environnementale – infrastructures lineaires et genie civil f/h|vinci construction": {
     "keep": true,
@@ -20469,31 +20834,43 @@
   },
   "chargé(e) sécurité environnement f/h|bertin technologies": {
     "keep": false,
-    "reason": "Poste sécurité et environnement (HSE) opérationnel, sans dimension climat.",
+    "reason": "Poste sécurité-environnement (HSE) sur site industriel lié à la défense, sans dimension stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef de projet études confirmé environnement - cdi (f/h)|grand paris aménagement": {
     "keep": false,
-    "reason": "Études environnementales d'aménagement à Paris, sans dominante climat ou décarbonation.",
+    "reason": "Poste centré sur les procédures réglementaires environnementales et loi sur l'eau, l'adaptation climatique restant secondaire.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "environmental performance manager (h/f/x)|bel": {
     "keep": true,
-    "reason": "Performance environnementale en interne chez Bel, industriel agroalimentaire ciblé. Probable lien avec la décarbonation, le scope 3 et le FLAG, à confirmer dans la description.",
-    "borderline": false,
-    "score": 74,
-    "v": 11
+    "reason": "Performance environnementale chez Bel, industriel agroalimentaire ciblé ; annonce indisponible, poids du climat à confirmer.",
+    "borderline": true,
+    "score": 68,
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "cdi - responsable energie et environnement (f/h)|john cockerill": {
     "keep": false,
-    "reason": "Responsable énergie et environnement à Versailles, profil technique de site sans dominante climat explicite.",
+    "reason": "Pilotage d'un système de management énergie-environnement (ISO 14001, conformité, audits) dans la défense, climat marginal.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior knowledge graph engineer h/f|ecovadis": {
     "keep": false,
@@ -20518,80 +20895,113 @@
   },
   "juriste commercial et marketing f/h|sodiaal": {
     "keep": false,
-    "reason": "Poste juridique commercial et marketing.",
+    "reason": "Poste juridique sécurisant les activités commerciales et marketing, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé(e) de mission recherche (h/f) « ecologie urbaine et adaptation aux effets du changement\"|office français de la biodiversité": {
     "keep": false,
-    "reason": "Thème adaptation intéressant, mais poste de recherche près de Montpellier, hors Paris et PACA et sans télétravail intégral mentionné.",
+    "reason": "Recherche en écologie urbaine et adaptation près de Montpellier : profil scientifique écologue, hors zone Marseille/PACA/Paris.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "ingénieur qeb / bâtiment durable, commissionnement, performances - chef de projet (f/h)|surya ingenierie": {
     "keep": false,
-    "reason": "Ingénierie technique du bâtiment et commissionnement, sans rôle de stratégie ou de conseil climat.",
+    "reason": "QEB et commissionnement de bâtiments à Marseille, mais environ 10 ans d'expérience en QEB sont attendus : hors de portée.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "field engineer|aim": {
     "keep": false,
-    "reason": "Field Engineer sur des engins autonomes : poste terrain et technique, sans lien avec le climat.",
+    "reason": "Ingénieur terrain déployant des engins de chantier autonomes, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior value engineer - police / bundeswehr|celonis": {
     "keep": false,
-    "reason": "Value Engineer avant-vente pour la police et la Bundeswehr chez un éditeur de process mining, sans dimension climat.",
+    "reason": "Avant-vente et prototypage d'agents IA pour la police et l'armée allemandes, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior process intelligence & ai transformation consultant - public sector|celonis": {
     "keep": false,
-    "reason": "Conseil en process intelligence et IA pour le secteur public, sans lien avec le climat ou la durabilité.",
+    "reason": "Conseil en process intelligence et IA pour le secteur public germanophone, sans dimension climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior presales and solution consultant - public sector|celonis": {
     "keep": false,
-    "reason": "Avant-vente chez un éditeur non climatique, sans angle climat ou carbone.",
+    "reason": "Avant-vente de logiciels de process et d'IA pour le secteur public, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior management & technology consultant (ai-focus) - public sector|celonis": {
     "keep": false,
-    "reason": "Conseil en management et technologie axé IA, sans lien avec le climat.",
+    "reason": "Conseil en management et technologie IA pour le secteur public, sans dimension climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior digital transformation & process optimisation consultant - public sector|celonis": {
     "keep": false,
-    "reason": "Conseil en transformation digitale et optimisation de processus, sans lien avec le climat.",
+    "reason": "Transformation digitale et optimisation de processus publics, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "conseiller(ère) en gestion des ressources - cabinet du secrétaire général|oecd": {
     "keep": false,
-    "reason": "Gestion des ressources au Secrétariat général de l'OCDE : poste administratif, sans angle climat visible dans l'intitulé.",
+    "reason": "Gestion budgétaire, achats et ressources humaines au Secrétariat général de l'OCDE, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "resource management advisor|oecd": {
     "keep": false,
-    "reason": "Resource Management Advisor à l'OCDE : gestion des ressources internes, sans angle climat visible dans l'intitulé.",
+    "reason": "Gestion financière, contributions volontaires et recrutement à l'OCDE, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé d'études signalisation (f/h) - cdi - nantes|sncf réseau": {
     "keep": false,
@@ -20616,45 +21026,58 @@
   },
   "climate strategy expert|greenly": {
     "keep": true,
-    "reason": "Expertise stratégie climat chez un éditeur carbone de référence (Greenly), très bonne adéquation avec son expérience conseil et GHG Protocol",
-    "borderline": false,
-    "score": 86,
-    "v": 11
+    "reason": "Expert stratégie climat chez Greenly, éditeur carbone ciblé ; annonce indisponible, missions et séniorité à vérifier.",
+    "borderline": true,
+    "score": 80,
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "ingénieur décarbonation – industrie|afixen - société d'ingénierie": {
     "keep": true,
-    "reason": "Décarbonation industrielle, angle climat central, mais profil d'ingénierie technique dont le niveau stratégie ou conseil reste à vérifier",
-    "borderline": true,
-    "score": 57,
-    "v": 11
+    "reason": "Bilans d'émissions de sites industriels, chiffrage des leviers et scénarios de décarbonation : en plein dans son profil ingénieur carbone.",
+    "borderline": false,
+    "score": 80,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "consultant explorateur - energie & environnement h/f|alcimed": {
-    "keep": true,
-    "reason": "Conseil en innovation énergie et environnement : angle climat non garanti et niveau de séniorité à vérifier",
-    "borderline": true,
-    "score": 48,
-    "v": 11
+    "keep": false,
+    "reason": "Conseil en innovation généraliste, poste de niveau premier emploi : trop junior.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "ingénieur efficacité energétique cee (f-h-x)|impactiva": {
     "keep": false,
-    "reason": "Ingénierie CEE : poste technique d'efficacité énergétique, hors stratégie climat",
+    "reason": "Ingénierie CEE, audits d'avant-vente et appui commercial en efficacité énergétique, basé près de Lyon.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "42-45 k€",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé d'exploitation des installations de génie climatique (h/f)|bat administratif - 6 a 8 av porte ivry-": {
     "keep": false,
-    "reason": "Exploitation d'installations de génie climatique : poste terrain",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "triage": true,
+    "v": 12
   },
   "sb - energie - contrôleur de gestion opérationnel h/f|spie batignolles": {
     "keep": false,
-    "reason": "Contrôle de gestion : finance, rejet absolu",
+    "reason": "Contrôle de gestion opérationnel : finance, sans mission climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "cdi - spécialiste senior en optimisation mathématique pour les systèmes énergétiques (h/f/x)|totalenergies": {
     "keep": false,
@@ -20672,17 +21095,23 @@
   },
   "professor, global environmental policy (based in nice area)|ciee nice": {
     "keep": false,
-    "reason": "Poste d'enseignement universitaire, profil académique (doctorat probablement attendu)",
+    "reason": "Vacation d'enseignement de 45 h à des étudiants américains, ni conseil ni stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "gestionnaire prévoyance incapacité/invalidité - cdi h/f|wtw": {
     "keep": false,
-    "reason": "Gestion de prévoyance, sans lien avec le climat",
+    "reason": "Gestion des prestations prévoyance incapacité et invalidité, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable de site h/f|icf habitat": {
     "keep": false,
@@ -20693,10 +21122,13 @@
   },
   "employé d'immeubles - f/h|icf habitat": {
     "keep": false,
-    "reason": "Employé d'immeubles : poste terrain",
+    "reason": "Employé d'immeubles près de Bordeaux : poste de terrain sans dimension climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "cdd - responsable equipe projet h/f|agence française de développement afd": {
     "keep": false,
@@ -20721,10 +21153,13 @@
   },
   "employé de vente f/h|terrena": {
     "keep": false,
-    "reason": "Même poste d'employé de vente, hors cible.",
+    "reason": "Employé de vente avec encaissement en magasin agricole, hors cible.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "CDD",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé-e d'études en risques géologiques - géomaticien|cerema": {
     "keep": true,
@@ -20735,94 +21170,128 @@
   },
   "un(e) instructeur /accueil orientation rsa (h/f) - conseil départemental du vaucluse|fonction publique": {
     "keep": false,
-    "reason": "Instruction et accueil RSA, poste social et administratif sans lien avec le climat.",
+    "reason": "Instruction et accueil RSA, poste administratif sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Catégorie C",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "educateur.trice à l'environnement|employeur ess": {
     "keep": false,
-    "reason": "Animation et éducation à l'environnement, poste peu qualifié par rapport au profil, en Bourgogne-Franche-Comté.",
+    "reason": "Animation scolaire sur l'eau et la biodiversité en Bourgogne-Franche-Comté, hors profil et hors zone.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "CDD",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "associate counsel|fieldguide": {
     "keep": false,
-    "reason": "Poste juridique sans lien avec le climat.",
+    "reason": "Poste de juriste en contrats commerciaux chez un éditeur de logiciels d'audit, sans lien climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior it training & adoption specialist (microsoft dynamics 365)|signode": {
     "keep": false,
-    "reason": "Formation et adoption IT sur Microsoft Dynamics, hors cible.",
+    "reason": "Formation et conduite du changement sur Microsoft Dynamics 365, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "teamleiter kalkulation schlüsselfertiger hochbau (m/w/d)|hypertrics gmbh": {
     "keep": false,
-    "reason": "Chef d'équipe en chiffrage de construction, hors cible.",
+    "reason": "Direction d'une équipe de chiffrage pour des projets de construction à Berlin, hors cible.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Allemand probable",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior network engineer (m/w/d)|virtual7 gmbh": {
     "keep": false,
-    "reason": "Ingénierie réseau, poste purement IT.",
+    "reason": "Ingénierie réseau et sécurité cloud (routeurs, pare-feu, Kubernetes), sans lien climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Freelance, moins de 12 mois ; allemand probable",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior data engineer - modern data platform & ai (all genders) | berlin, hybrid or remote|aroundhome": {
     "keep": false,
-    "reason": "Data engineering, développement technique pur sans lien avec le climat.",
+    "reason": "Data engineering pour une plateforme de services aux propriétaires, 10+ ans d'expérience exigés, sans lien climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "program manager, perfect protein prize (6 month term)|conservation x labs": {
     "keep": true,
-    "reason": "Gestion de programme en ONG, en télétravail, sur un prix d'innovation autour des protéines (angle agro et durabilité). Le lien climat n'est pas détaillé faute de description, et le contrat ne dure que 6 mois.",
+    "reason": "Gestion d'un prix d'innovation sur les protéines en télétravail ; angle agro-durabilité probable mais lien climat non confirmé.",
     "borderline": true,
-    "score": 45,
-    "v": 11
+    "score": 40,
+    "alert": "Contrat de 6 mois",
+    "read": false,
+    "tries": 1,
+    "v": 12
   },
   "referent - chef de produits cvc / genie climatique (h/f/d)|n/a": {
     "keep": false,
-    "reason": "Chef de produits CVC : génie climatique au sens chauffage et ventilation, sans stratégie climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "triage": true,
+    "v": 12
   },
   "ingénieur environnement - énergie|mane": {
-    "keep": true,
-    "reason": "Poste environnement et énergie en industrie en PACA, critères élargis. Sans description, le niveau et la dimension décarbonation ou stratégie sont à vérifier.",
-    "borderline": true,
-    "score": 52,
-    "v": 11
+    "keep": false,
+    "reason": "Pilotage HSE d'un site industriel : conformité ICPE/SEVESO et certifications ISO 14001/50001, sans stratégie climat ou carbone.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargée de mission in situ/développement durable h/f|paprec": {
     "keep": false,
-    "reason": "Développement durable générique en Île-de-France, sans angle climat ou carbone apparent.",
+    "reason": "Gestion déléguée des déchets chez des clients, à forte composante commerciale et opérationnelle, sans dimension climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "programme officer – carbon markets, policy and market transitions|oecd-ocde": {
     "keep": true,
-    "reason": "Programme Officer à l'OCDE sur les marchés carbone et les politiques de transition : grande institution internationale, cœur de cible.",
+    "reason": "Marchés carbone, article 6, NDC et analyse des politiques climat à l'OCDE/AIE ; 4 à 7 ans d'expérience demandés.",
     "borderline": false,
-    "score": 90,
-    "v": 11
+    "score": 88,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef / cheffe de projet finance durable f/h|caisse des dépôts groupe": {
     "keep": true,
-    "reason": "Finance durable à la CDC, au sein du pôle stratégie durable et évaluation extra-financière. Institution publique pertinente, mais poste ancré en direction financière et poids du climat à vérifier.",
+    "reason": "Conçoit et déploie les démarches de finance durable à la Banque des Territoires ; la place du climat reste à vérifier.",
     "borderline": true,
     "score": 52,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef / cheffe de projet finance durable f/h|choisir le service public": {
     "keep": true,
@@ -20833,59 +21302,83 @@
   },
   "chargé·e d'affaires thermique/fluides/carbone f/h|senova": {
     "keep": false,
-    "reason": "Chargé d'affaires thermique et fluides : ingénierie technique à Paris, pas du conseil en stratégie climat.",
+    "reason": "Chargé d'affaires thermique/fluides en bâtiment pour des promoteurs : relève du génie climatique, pas de la stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "business development manager - energie & environnement h/f|alcimed": {
     "keep": false,
-    "reason": "Business Development : poste commercial.",
+    "reason": "Business development pur : conquête et fidélisation de clients dans l'énergie et la mobilité.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "kering analyste spécialiste décarbonation h/f|kering": {
     "keep": true,
-    "reason": "Décarbonation en interne chez Kering, sujet très pertinent. La durée de 6 mois peut indiquer un stage (à rejeter alors) ou un CDD : à vérifier.",
-    "borderline": true,
-    "score": 55,
-    "v": 11
+    "reason": "Orchestre la stratégie de décarbonation des marques et du Corporate chez Kering, avec modélisation : poste interne à forte dominante climat.",
+    "borderline": false,
+    "score": 76,
+    "alert": "CDD 6 mois (remplacement maternité)",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "customer marketing sustainability manager (m/f)|essity": {
     "keep": false,
-    "reason": "Marketing client orienté durabilité : poste marketing.",
+    "reason": "Exige 10 ans d'expérience ou plus, pour un poste de marketing client orienté commercial.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "conseiller spécialisé énergies renouvelables h/f|marsh mclennan": {
     "keep": false,
-    "reason": "Conseil en assurance sur le marché des énergies renouvelables : courtage et développement client, sans stratégie climat ni rôle explicite sur le risque climatique physique",
+    "reason": "Conseil en courtage d'assurance pour des acteurs des EnR : métier assurantiel, pas de stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior client advisor h/f credit specialties insurance - corporate|marsh mclennan": {
     "keep": false,
-    "reason": "Assurance-crédit, sans lien avec le climat",
+    "reason": "Développement commercial en assurance crédit et risque politique, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior client advisor h/f structured credit insurance|marsh mclennan": {
     "keep": false,
-    "reason": "Assurance crédit structuré et risque politique, sans lien avec le climat",
+    "reason": "Assurance-crédit et risque politique : développement commercial auprès des banques, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "senior rewards consultant – remote|aon corporation": {
     "keep": false,
-    "reason": "Conseil en rémunération (RH), hors cible",
+    "reason": "Conseil en rémunération (Rewards), domaine RH sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "gestionnaire administratif charges locatives h/f|icf habitat": {
     "keep": false,
@@ -20896,38 +21389,53 @@
   },
   "chef de groupe systèmes ferroviaires & signalisation|wsp en france": {
     "keep": false,
-    "reason": "Ingénierie ferroviaire et signalisation, sans dimension climat explicite",
+    "reason": "Direction d'équipe en signalisation ferroviaire exigeant environ 20 ans d'expérience, sans angle climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef de secteur limoges h/f|savencia": {
     "keep": false,
-    "reason": "Poste commercial terrain",
+    "reason": "Chef de secteur en grande distribution : développement commercial de terrain.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef de secteur nantes h/f|savencia": {
     "keep": false,
-    "reason": "Poste commercial terrain",
+    "reason": "Chef de secteur chargé de la performance des produits en magasin : poste commercial de terrain.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "consultant senior sap mm/le/wm (f/h)|sodiaal": {
     "keep": false,
-    "reason": "Consultant SAP, poste IT sans lien avec le climat",
+    "reason": "Consultant SAP supply chain chargé du paramétrage, hors climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable secteur production agriculture biologique ab et atelier fraisiers - jeunes plants h/f|terrena": {
     "keep": false,
-    "reason": "Responsable de production agricole, poste terrain sans stratégie climat",
+    "reason": "Encadrement de terrain d'un atelier de production de fraisiers et jeunes plants, sans stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable d'activité eclairage et nuisances lumineuses|cerema": {
     "keep": false,
@@ -20944,11 +21452,14 @@
     "v": 11
   },
   "responsable d'études - ingénierie de crise|cerema": {
-    "keep": false,
-    "reason": "Ingénierie de crise, sans lien explicite avec le climat ou l'adaptation",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "keep": true,
+    "reason": "Référent ingénierie de crise au Cerema : projets complexes et appui post-crise à l'État, proche de la résilience ; climat non cité.",
+    "borderline": true,
+    "score": 45,
+    "alert": "Lieu non précisé",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chef de projets aménagement routier multimodal|cerema": {
     "keep": false,
@@ -20966,10 +21477,13 @@
   },
   "consultant(e) gitlab senior, freelance (h/f)|demicon gmbh": {
     "keep": false,
-    "reason": "Administration GitLab en freelance, poste technique IT sans lien avec le climat",
+    "reason": "Administration et migration d'instances GitLab en freelance : métier DevOps hors profil.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Freelance",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "programme officer – carbon markets, policy and market transitions|oecd": {
     "keep": true,
@@ -20979,11 +21493,14 @@
     "v": 11
   },
   "programme manager – partnerships, capacity building and knowledge exchange|oecd": {
-    "keep": false,
-    "reason": "Poste de partenariats et de renforcement de capacités, sans lien explicite avec le climat ou la durabilité dans l'intitulé, malgré l'employeur ciblé.",
-    "borderline": false,
-    "score": 0,
-    "v": 11
+    "keep": true,
+    "reason": "Secrétariat à l'AIE sur la cuisson propre : gouvernance, partenariats et notes de politique ; lien énergie-climat, mais surtout de la coordination.",
+    "borderline": true,
+    "score": 55,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé d'études génie électrique - spécialité signalisation ferroviaire - plans techniques (f/h) - cdi - chambéry|sncf réseau": {
     "keep": false,
@@ -20998,5 +21515,2130 @@
     "borderline": false,
     "score": 0,
     "v": 11
+  },
+  "ingénieur(e) études cvc (h/f) – marseille|madeca": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur etudes fluides infrastructures et bâtiments h/f|assystem": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "infrastructures - chef de projet géotechnique à aubagne - proche marseille (13) - (f/h) - ant230|antea group - france": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "infrastructures - chef de projet géotechnique à aubagne - proche marseille (13) - (f/h)|antea group - france": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur étude électrique hta f/h|b-hive engineering": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur etudes génie civil h/f|assystem": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "plombier chauffagiste f/h|eiffage énergie systèmes": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "infrastructures - chef de projet géotechnique à aubagne - proche marseille (13) - (f/h) - ant230|irh ingenieur conseil": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "technico-commercial nice h∕f|veolia": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chef de projet bâtiment/ hvac/cvc - h/f|parlym": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior commercial (financial) asset manager|stern energy": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant senior (h/f)|magellan": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur d'affaires industrie - meyreuil (13)|grdf": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "sofc business development & product manager – europe|baudouin": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "expert en gestion d'entreprise h/f|gcl - l'innovation dans l'accompagnement des entreprises": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur gestion des exigences h/f|assystem": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant change management erp – f/h|onepoint": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant senior transformation et organisation f/h|kern consulting": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant en conduite du changement - levallois-perret - h/f|neos-sdi": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant senior en change management f/h - paris|ey": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant(e) senior sirh transfo rh f/h cdi|hrconseil": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "manager en change management h/f|julhiet sterwen": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant(e) en change management - secteur finance f/h|cgi": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior consultant transformation digitale h/f|thales": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant pmo transformation (f/h)|migso-pcubed": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant conduite au changement sécurité (h/f)|magellan": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "treasury project manager|ceva logistics": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant fonctionnel plm h/f|expleo group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "cdi - chef de projet si - manufacturing 4.0 - h/f|naval group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "cloud customer success engineer (f/h)|thales": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant(e) méthodes et outils ingénierie système - h/f|lgm": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "cdi - devsecops engineer – customer success - h/f|naval group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable excellence et performance industrielle (business efficiency manufacturing manager) - (f/h)|thales": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant conduite au changement (h/f)|magellan": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chef de projets cloud (h/f)|davidson consulting": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chef de projet it expérimenté (h/f)|magellan": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "conseiller emploi formation pme f/h|akto": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "global l&d projects specialist (h/f)|robertet group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "pmo confirmé - nice|consultys": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant(e) hubspot|mi4": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chef de projet bâtiments existants & patrimoine h/f|socotec": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable de projets en prévention incendie & ssi h/f|eurofeu": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "bénévolat : je suis expert(e) en gestion des risques et sécurité civile (pcs, pics, dicrim) – h/f|jeveuxaider.gouv.fr": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur hvac - bureau d'études h/f|assystem": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "global business control specialist|cma cgm": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "auditeur stagiaire de fin d'études - nice sophia antipolis f/h|deloitte": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chimiste h/f|veolia": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "data scientist - équipe risk modeling (h/f)|citalid": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "group risk manager h/f|otc flow": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur structure génie civil h/f|paprec": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "cadre technique technique ascenseurs h/f|elogie-siemp": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "cadre technique gpa-do h/f|elogie-siemp": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable de secteur h/f (agence 10ème-11 ème)|elogie-siemp": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "founding revops - cdi (m/f)|revolt.eco": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior iot/cloud engineer (f/m/d)|decathlon digital": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "référent analyse des activités scientifiques h/f|choisir le service public": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable du service des études et des relations avec les représentations|choisir le service public": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior surface aero designer h/f|oreca": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior composite design engineer – motorsport h/f|oreca": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "the core engineering - wholesale credit strats - associate - paris|goldman sachs": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "data scientist (f/h) - ingénieur statisticien risque de crédit|crédit mutuel alliance fédérale": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "2027 credit graduate program- paris|s&p global": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant référent - actuariat iard (h/f)|seabird": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "airbus protect - ingénieur(e) risques industriels confirmé (all gender)|airbus": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur.e sites et sols pollués h/f|wsp en france": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "content specialist - corée du sud (h/f)|n/a": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "conseiller en insertion professionelle|chantiers-yvelines": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "référent parcours -agence départementale d'insertion - f/h|groupe ares (association pour la réinsertion economique et sociale)": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé.e d'accompagnement social et professionnel - f/h|groupe ares (association pour la réinsertion economique et sociale)": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé d’insertion professionnelle (h/f)|sauvegarde du val d'oise": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "psychologue du travail / orientation pro. cdi (h/f)|talents santé": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant senior - stratégie sociale et m&a f/h|deloitte": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant.e carrière f/h/x+|essec business school": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "conseiller création / reprise d'entreprise|cci aix marseille provence": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "forward deployed engineer - french speaking|happyrobot": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "assistant(e) conduite du changement sirh h/f|groupe sos": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "assistant.e social.e / educateur (rice) specialise(e)/cesf h/f|groupe sos": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "formation & support métier - customer success manager - logiciel saas immobilier (syndic / gestion locatif)|katchme": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "educateur(rice) spécialisé(e) coordonnateur f/h|associationphar83": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "psychologue de l'éducation nationale second degré (h/f)|rectorat de l'academie de nice": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "masseur-kinésithérapeute (h/f)|app'ines": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "conseiller(ère) en séjour / animateur(rice) du patrimoine (h/f)|office de tourisme pays d'aubagne": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "coordinateur/coordinatrice pédagogique (h/f)|sasp rugby club toulon provence mediterr": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur méthodes industrialisation composites h/f|oreca": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "educateur spécialisé (h/f)|fondation perce-neige": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "kinésithérapeute|groupe hospitalier de la riviera française": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur(e) production et industrialisation ia (h/f)|digway": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "kinésithérapeute|la palmosa": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "analyste financière/financier (f/h) - h/f analyste financements de projets|cic corporate & institutional banking": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "global financial solutions analyst|mufg": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "cdi - responsable financement corporate f/h|totalenergies": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "investor relations and rfp manager (f/h) - mirova|mirova": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "gestionnaire financier de projet ferroviaire h/f - 13|ortec group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable recouvrement (h/f)|la bellenergie": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "sid 2498 charge de projet finances et maintenance f/h|civils de la défense": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "pricing & forecasting analyst|plenitude": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé d'études de prix f/h|eiffage énergie systèmes": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé d'études cvc h/f|fauché": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur d'études fluides h/f|assystem": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable études de prix f/h|eiffage énergie systèmes": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur mesures électrique - f/h|eiffage énergie systèmes": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable produit cvc|yack": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "adjoint chef d'équipe (f/h)|engie solutions france": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "coordinateur de région ile de france - f/h|anveol 2.0": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "balenciaga – gestionnaire customer service wholesale (f/h)|balenciaga": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "balenciaga - mécanicien (f/h)|balenciaga": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "group cash controller|bic": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "human resources manager commercial france|bic": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "mécanicien machines tournantes h/f|boccard": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "charge(e) de planification interventions h/f/x|bergerat monnoyeur": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé d’affaires structures métalliques pétrochimie (h/f)|baudin chateauneuf": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable bureau d’etudes mécanique|coperion": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "planificateur(rice) / ingénieur(e) planning - h/f|boccard": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable service client grand compte b2b (h/f)|la bellenergie": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "contrôleur financier senior groupe & industriel (h/f)|centre pharma - p&b group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "agent(e) technique d'unité de production (h/f) - le lavandou (83) - cdi|cemex": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "tôlier(e) f/h|cegelec défense": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "balenciaga - cdi sales associate cannes|balenciaga": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "import shipping coordinator|croda": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "key account manager|croda": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "auxiliaire de puériculture|babilou": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "structural mooring designer|celestal": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior structural mooring engineer|celestal": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé(e) de support applicatif oracle fusion cloud f/h (cdi)|compagnie des alpes": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur expert gtb/automatisme f/h|metiga": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "marketing manager|thermosphr": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "product manager (h/f)|hello watt": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "customer operations engineer|streem energy": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé d'opérations - métropole aix-marseille-provence (recrutements)|fonction publique territoriale": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "cheffe / chef d'équipe - métropole aix-marseille-provence (cadre de vie)|fonction publique territoriale": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "formateur.trice contrôle technique f/h|brawo search": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "assistant / assistante au responsable d'unité - métropole aix-marseille-provence (cadre de vie)|fonction publique territoriale": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "gestionnaire financier - métropole aix-marseille-provence (recrutements)|fonction publique territoriale": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "conseiller commercial formation f/h|cmar paca": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargée/chargé d'opérations - métropole aix-marseille-provence (recrutements)|fonction publique territoriale": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "développeuse économique territoriale / développeur économique territorial|fonction publique territoriale": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "assistant administratif opérations h/f|ortec group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable de production industrielle h/f|optimum tracker": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable des ventes (h/f)|o2 toit": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "leader technique design composite motorsport h/f|oreca": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "assistant administratif confirmé h/f|equans france": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "coordinateur études multimétiers h/f|assystem": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé d'affaires - responsable de lot electricité h/f|assystem": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé qse h/f|demathieu bard": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingenieur/chargé d'affaires|eau d'azur": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "data analyste informatique confirmé – data quality & data flows (sql / etl / api) (it)|signe +": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur ivvq f/h|eviden": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur contrôle qualité intégration (raqi) f/h|bertin technologies": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "cdi - magasinier -h/f-7|ge vernova": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé d'affaires irisolaris store f/h|irisolaris groupe": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur en facteurs organisationnels et humains (foh) h/f|assystem": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable production f/h|csti groupe": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur projet h/f|assystem": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur conception mécanique motorsport h/f|oreca": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable d'affaires cfo/hta f/h|edf business services": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "support advocacy gaz débutant h/f|totalenergies": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable relations publiques territoriales|rhône energies": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "professeur agrégé de physique f/h|le mouton à 5 pattes - recruteurs de talents": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé d'affaires h/f|banque populaire rives de paris": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur qualité / ged h/f|assystem": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chef de secteur equipements de la route h/f|aximum (groupe colas)": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "référent qualité et surveillance fournisseurs h/f|paprec": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur système de management de la qualité|thales": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable du développement (h/f)|n/a": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable qualité en établissements médico-sociaux f/h - emera mougins|emera mougins": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable d'antenne h/f|aed groupe": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable qualité en établissements médico-sociaux f/h|groupe emera": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "mécénat de compétences : chargé·e de mission pilotage, contrôle interne et qualité pour une association de défense des océans|tous bénévoles": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "interim : chargé de la promotion du don : 1 poste aubagne - poste marseille f/h|efs": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "assistant.e de direction|dreal": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "legal counsel (private sector roster)|gcf - green climate fund": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "project management support senior officer|unops - united nations office for project services": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "wild animals programme leader|eurogroup for animals": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "secretary general|eera - european energy research alliance": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "international inward investment specialist (bel26-024613)|scottish government": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "protection officer – roster position|ong (coordination sud)": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "maître de maison/employé de collectivité f/h – cdd – boissy saint leger – réf.…|ong (coordination sud)": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "intervenant social socio éducatif f/h – cdd – creteil – réf. : 04112026-4022|ong (coordination sud)": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chef / cheffe de projets confirmé moex tce et opc bâtiment h/f|artelia": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "infrastructures - chef de projets déconstruction, désamiantage, déplombage h/f|antea group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "référent méthodes et administrateur fonctionnel gmao h/f|val vanoise tarentaise": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "infrastructures - ingénieur projet et planification opc - h/f|antea group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chef / cheffe de projet confirmé / confirmée bâtiment h/f|artelia": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "ingénieur structure confirmé h/f|artelia": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chef de projets hydrogéologue h/f|ginger burgeap": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "infrastructures - chef de projet génie civil et structures - h/f|antea group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "infrastructures - ingénieur de projet en maîtrise d'oeuvre, spécialisation ouvrages hydrauliques h/f|antea group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "infrastructures - chef de projet géotechnique - h/f|antea group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "automaticien h/f|saur europe": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé d'affaires mesures qualité de l'air des lieux de travail h/f|ginger leces": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable de dalle h/f|paprec group": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "manager de transition-responsable paie et expertise sociale h/f|eau d'azur": {
+    "keep": false,
+    "reason": "Management de transition en paie et droit social, plus de 10 ans d'expérience souhaités, sans lien avec le climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé(e) environnement chantier – ouvrages d’art / infrastructures f/h|worksafe consulting": {
+    "keep": false,
+    "reason": "Suivi environnemental d'un chantier d'ouvrage d'art : poste de terrain.",
+    "borderline": false,
+    "score": 0,
+    "alert": "32 k€",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "commercial - projet environnemental h/f|abeilles & environnement": {
+    "keep": false,
+    "reason": "Poste à dominante commerciale autour de l'installation de ruches en entreprise et collectivité.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "gestionnaire sinistres adp cdi - (h/f)|wtw": {
+    "keep": false,
+    "reason": "Gestion de dossiers d'assurance emprunteur, sans lien avec le climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "cdd conseiller service client – branche construction – h/f – paris la défense|marsh mclennan": {
+    "keep": false,
+    "reason": "Gestion administrative de contrats d'assurance construction, sans lien avec le climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "gardien d'immeubles - f/h|icf habitat": {
+    "keep": false,
+    "reason": "Gardien d'immeubles : poste de terrain sans lien avec le conseil ou la stratégie climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé-e de logistique immobilière et technique|cerema": {
+    "keep": false,
+    "reason": "Maintenance, travaux et logistique des bâtiments : poste technique sans dimension stratégique climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chef-fe de projet « transition écologique »|cerema": {
+    "keep": true,
+    "reason": "Projets et plans d'action en transition écologique, énergétique et littoral, avec orientations stratégiques ; lieu et niveau exacts à vérifier.",
+    "borderline": true,
+    "score": 62,
+    "alert": "Lieu non précisé",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé.e d`études infrastructures et données de sécurité routière|cerema": {
+    "keep": false,
+    "reason": "Études et avis de sécurité routière sur les infrastructures, sans mission climat centrale.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chef de projet \"techniques d'entretien et gestion infra routière\"|cerema": {
+    "keep": false,
+    "reason": "Doctrine technique d'entretien routier avec chargés d'études et techniciens d'essais, sans angle climat central.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior product engineer (m/f/x)|makersite gmbh": {
+    "keep": false,
+    "reason": "Développement logiciel et support L3/L4 (correctifs, architecture) chez un éditeur durabilité : poste d'ingénierie pure.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chef de projet eau et climat|s.m. du bassin des sorgues": {
+    "keep": true,
+    "reason": "Chef de projet eau et climat dans un établissement public de bassin en Vaucluse ; dominante gestion de l'eau à vérifier.",
+    "borderline": true,
+    "score": 67,
+    "alert": "Catégorie A/B ; 5 ans en poste similaire exigés",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé(e) de mission adaptation au changement climatique|communauté d'agglomération sud ste baume - la cadiere d'azur": {
+    "keep": true,
+    "reason": "Anime et suit le PCAET et la politique d'adaptation et d'atténuation d'une agglomération située entre Marseille et Toulon.",
+    "borderline": false,
+    "score": 86,
+    "alert": "Trajet vers La Cadière-d'Azur à vérifier",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "responsable du service mobilité|communaute de communes monts du lyonnais": {
+    "keep": false,
+    "reason": "Responsable d'un service mobilité près de Lyon, hors zone cible et sans dimension climat centrale.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "consultant climate adaptation finance specialist|unep - united nations environment programme": {
+    "keep": false,
+    "reason": "Stratégie de financement de l'adaptation au Panama, mais la maîtrise de l'espagnol est exigée.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "climate investment associate – latin america and the caribbean region (roster)|gcf - green climate fund": {
+    "keep": false,
+    "reason": "Investissements climat du GCF pour l'Amérique latine, mais l'espagnol courant est exigé en plus de l'anglais.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "climate investment associate - africa region (roster)|gcf - green climate fund": {
+    "keep": true,
+    "reason": "Structuration d'investissements climat GCF en Afrique, français apprécié ; 5 ans en investissement ou finance climat et modélisation financière demandés.",
+    "borderline": true,
+    "score": 52,
+    "alert": "Vivier (roster) ; expatriation Corée",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "climate finance specialist, country platform (home based, retainer) - maseru, lesotho|unops - united nations office for project services": {
+    "keep": true,
+    "reason": "Mobilise la finance climat au Lesotho à distance (pipelines, bailleurs, article 6) ; 5 ans en finance climat ou développement durable demandés.",
+    "borderline": true,
+    "score": 58,
+    "alert": "Consultant sous retainer ; déplacements possibles",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "climate investment analyst – eastern europe, central asia and the middle east region (roster)|gcf - green climate fund": {
+    "keep": true,
+    "reason": "Analyse et due diligence d'investissements climat GCF (Europe de l'Est, Asie centrale, Moyen-Orient) ; 3 ans en finance d'investissement requis.",
+    "borderline": true,
+    "score": 40,
+    "alert": "Vivier ; vérifier l'exigence arabe/russe",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "climate investment analyst – africa region (roster)|gcf - green climate fund": {
+    "keep": true,
+    "reason": "Analyste d'investissements climat GCF Afrique (préparation de projets, portefeuille), français apprécié ; profil finance demandé.",
+    "borderline": true,
+    "score": 48,
+    "alert": "Vivier (roster) ; expatriation Corée",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "climate investment analyst – latin america and the caribbean region (roster)|gcf - green climate fund": {
+    "keep": false,
+    "reason": "Analyste d'investissements climat GCF Amérique latine, mais l'espagnol courant est exigé.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "climate investment analyst – asia and the pacific region (roster)|gcf - green climate fund": {
+    "keep": true,
+    "reason": "Appui analytique aux investissements climat GCF en Asie-Pacifique ; 3 ans en finance d'investissement ou du développement requis.",
+    "borderline": true,
+    "score": 42,
+    "alert": "Vivier (roster) ; expatriation Corée",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "consultant on regional economic assessment of climate and clean air action|unescap - united nations economic and social commission for asia and the pacific": {
+    "keep": false,
+    "reason": "Évaluation économique climat et air : doctorat et 10 ans d'expérience exigés, candidatures closes.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "national climate-smart agriculture (csa) specialist|fao - food and agriculture organization of the united nations": {
+    "keep": false,
+    "reason": "Poste de terrain en agronomie du riz, réservé aux nationaux ou résidents indonésiens et exigeant la langue locale.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "spécialiste en finance climatique (basé(e) à domicile - modalité - retainer, bénin)|unops - united nations office for project services": {
+    "keep": true,
+    "reason": "Finance climat et NDC 3.0 au Bénin à distance, en français : projets, marchés carbone, politiques ; Master et 5 ans d'expérience demandés.",
+    "borderline": true,
+    "score": 66,
+    "alert": "Consultant sous retainer",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "impact report development consultant|unep - united nations environment programme": {
+    "keep": false,
+    "reason": "Rédaction et design d'un rapport d'impact : mission majoritairement de communication.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé de projets transversaux transition écologique f/h|lyon": {
+    "keep": false,
+    "reason": "Projet transition écologique pertinent, mais basé à Lyon, hors Marseille, PACA, Paris et sans télétravail complet annoncé.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "responsable du service transition ecologique|st jean de vedas": {
+    "keep": false,
+    "reason": "Direction du service transition écologique à Saint-Jean-de-Védas (Hérault), hors zones visées.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé de mission transition énergétique|communaute de communes vallons du lyonnais": {
+    "keep": false,
+    "reason": "Mission transition énergétique à Vaugneray (Rhône), hors zones visées, pour un profil débutant.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "conseiller en transition énergétique f/h|commun agglo ventoux comtat venaissin": {
+    "keep": true,
+    "reason": "Énergie en agglo à Carpentras : performance des bâtiments, EnR et photovoltaïque ; très technique, peu stratégique, avec suivi de travaux.",
+    "borderline": true,
+    "score": 48,
+    "alert": "Catégorie A/B",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé de missions en développement durable (h/f)|syndicat intercommunal de valberg": {
+    "keep": false,
+    "reason": "Poste de terrain en station : relevés sur site, suivi de la faune et préservation des milieux, sans stratégie climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chef du service urbanisme et développement durable|mairie de villeneuve-lès-maguelone": {
+    "keep": false,
+    "reason": "Chef de service urbanisme et aménagement à Villeneuve-lès-Maguelone (Hérault), hors zone et hors cœur climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "assistant(e) de direction dga aménagement durable et assistant(e) de projet développement durable|cte comm du clermontais": {
+    "keep": false,
+    "reason": "Assistanat de direction en remplacement de 3 mois, poste administratif dans l'Hérault.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "coordonnateur animateur environnement développement durable|commune de vitrolles": {
+    "keep": false,
+    "reason": "Animation pédagogique environnement auprès des écoles et enfants, sans stratégie climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé(e) de mission résilience des pratiques rizicoles|syndicat mixte de gestion du parc naturel régional de camargue": {
+    "keep": true,
+    "reason": "Adaptation de la riziculture camarguaise au changement climatique, agroécologie et programmes avec la filière ; agro x climat en PACA.",
+    "borderline": true,
+    "score": 68,
+    "alert": "Clôture aujourd'hui 25/12 ; contrat de projet 24 mois",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "climate investment associate – asia and the pacific region (roster)|gcf - green climate fund": {
+    "keep": true,
+    "reason": "Structure des investissements climat Asie-Pacifique au GCF ; 5 ans en investissement ou finance climat et modélisation financière demandés.",
+    "borderline": true,
+    "score": 47,
+    "alert": "Vivier (roster), Corée ; profil très finance",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "climate investment associate – eastern europe, central asia and the middle east region (roster)|gcf - green climate fund": {
+    "keep": true,
+    "reason": "Investissements climat du GCF en Europe de l'Est, Asie centrale et Moyen-Orient ; 5 ans en finance ou investissement climat demandés.",
+    "borderline": true,
+    "score": 44,
+    "alert": "Vivier (roster), Corée ; arabe ou russe souhaité",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "climate application scientist|ecmwf - european centre for medium-range weather forecasts": {
+    "keep": true,
+    "reason": "Traduit les prévisions climatiques Copernicus en indicateurs de risque (méthodes quantitatives, IA), mais exige un solide bagage en climatologie.",
+    "borderline": true,
+    "score": 42,
+    "alert": "Clôture 03/01 ; contrat 18 mois ; Reading ou Bonn",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "expert.e en ingénierie et structuration financière de projets d’adaptation –cdn 3.0 maroc|unep - united nations environment programme": {
+    "keep": false,
+    "reason": "Structuration financière de projets d'adaptation, mais au moins 12 ans d'expérience exigés : hors de portée.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "nature-based solutions (nbs) consortia coordinator|drc - danish refugee council": {
+    "keep": true,
+    "reason": "Coordination d'un programme NbS et adaptation multi-pays ; exige 5 ans en adaptation et une gestion de projets et subventions en contexte humanitaire ou développement.",
+    "borderline": true,
+    "score": 42,
+    "alert": "Programme de 2 ans, expatriation Copenhague",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "consultant - policy engagement on corporate renewable energy in pakistans textile sector, mitigation division|unfccc - united nations climate change": {
+    "keep": false,
+    "reason": "Mission de décarbonation du textile exigeant un réseau établi et une forte connaissance du secteur des renouvelables au Pakistan.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "environmental policy advisor (roster – multiple locations)|ctg - committed to good": {
+    "keep": false,
+    "reason": "Simple vivier de conseillers en environnement pour missions futures non définies, orienté Asie et humanitaire, sans poste concret.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "ai-informed energy policy analysis consultant|gggi - global green growth institute": {
+    "keep": false,
+    "reason": "Exige 8 ans en politique énergétique dont 7 en big data ou IA, avec pratique du topic modeling BERTopic.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "referent (w/m/d) eu-energiepolitik, schwerpunkt strommarktdesign|bdew - bundesverband der energie- und wasserwirtschaft": {
+    "keep": false,
+    "reason": "Poste d'affaires publiques sur le marché de l'électricité pour une fédération allemande, annonce en allemand : langue vraisemblablement exigée.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "eu environmental policy advisor/in/manager/in (f/m/d)|zvei - zentralverband der elektro- und digitalindustrie": {
+    "keep": false,
+    "reason": "Lobbying pour l'industrie de l'outillage électrique (batteries, déchets, emballages), sans dimension climat centrale.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé d'affaires mesures environnementales h/f|ginger leces": {
+    "keep": false,
+    "reason": "Contrôles de rejets atmosphériques sur site, poste de terrain ouvert à un technicien.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "eau - responsable de pôle gestion des services publics h/f|irh": {
+    "keep": false,
+    "reason": "Direction d'un pôle services publics de l'eau avec plus de 10 ans d'expérience requis ; offre indiquée comme n'étant plus disponible.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "sustainability manager - pharma - central europe|quantis": {
+    "keep": false,
+    "reason": "Gestion de grands comptes et développement commercial dans la pharma, avec réseau sectoriel exigé.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "customer operations|watershed": {
+    "keep": false,
+    "reason": "Poste d'opérations Customer Success et RevOps (prévisions, reporting, outils), hors des rôles climat hybrides visés.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "strategic customer success manager (all genders)|klim": {
+    "keep": true,
+    "reason": "CSM agriculture régénérative : pilote des comptes agroalimentaires, 4-8 ans demandés ; sweet spot agro-climat mais forte part commerciale.",
+    "borderline": true,
+    "score": 70,
+    "alert": "Remote rattaché à Berlin",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior agronomist - digital agronomist products (all genders)|klim": {
+    "keep": false,
+    "reason": "Agronome produit exigeant 5 ans et plus de gestion ou de conseil agricole sur exploitations, hors du profil ingénieur conseil carbone.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "(senior) finance manager (all genders)|klim": {
+    "keep": false,
+    "reason": "Poste de finance et comptabilité HGB avec allemand courant, exclu.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior product designer (m/f/d)|klim": {
+    "keep": false,
+    "reason": "Product design UX/UI et design system, sans rôle climat ou conseil.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "people operations senior associate - german speaker|ecovadis": {
+    "keep": false,
+    "reason": "Poste RH (People Operations, comité d'entreprise allemand), exclu.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "it risk expert|ecovadis": {
+    "keep": false,
+    "reason": "Audit et risques IT (CISA/CRISC, SOX), sans lien avec le climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior knowledge graph engineer|ecovadis": {
+    "keep": false,
+    "reason": "Développement logiciel pur : pipelines de graphes de connaissances en Python.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior web tracking engineer (product analytics)|ecovadis": {
+    "keep": false,
+    "reason": "Ingénierie de tracking web (HTML, JavaScript), développement pur.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior product data scientist (analytics)|ecovadis": {
+    "keep": false,
+    "reason": "Data scientist produit centré sur l'adoption et la rétention, sans mission climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "ingénieur agronome (h/f)|métiga": {
+    "keep": false,
+    "reason": "Études préalables agricoles pour projets agrivoltaïques : expertise agronomique réglementaire, pas de stratégie climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "sustainability data advisor|watershed": {
+    "keep": true,
+    "reason": "Conseil client sur la mesure d'empreintes carbone via la plateforme Watershed ; bon profil hybride, mais basé à Londres.",
+    "borderline": true,
+    "score": 62,
+    "alert": "Londres, 4 j/sem au bureau",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "data specialist|watershed": {
+    "keep": false,
+    "reason": "Nettoyage et import de données clients sur Excel, profil 1 à 3 ans d'expérience : poste trop junior et peu stratégique.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "forward deployed engineer, energy|watershed": {
+    "keep": true,
+    "reason": "Rôle hybride énergie, conseil et construction produit pour réduire consommations et émissions ; part de code à vérifier.",
+    "borderline": true,
+    "score": 50,
+    "alert": "Londres, 4 j/sem au bureau",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "enterprise account manager, northern europe|watershed": {
+    "keep": false,
+    "reason": "Account Manager chargé du renouvellement et de l'expansion d'un portefeuille clients : poste commercial.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "sustainability solutions consultant (french & german speaking)|watershed": {
+    "keep": false,
+    "reason": "Avant-vente climat pertinente, mais l'intitulé exige l'allemand en plus du français.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "sustainability data advisor, financial services|watershed": {
+    "keep": true,
+    "reason": "Conseil en émissions financées auprès d'institutions financières ; expérience PCAF et secteur financier attendue.",
+    "borderline": true,
+    "score": 50,
+    "alert": "Londres, présence au bureau probable",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "product manager, energy management|watershed": {
+    "keep": true,
+    "reason": "Product Manager d'un produit énergie-émissions, très technique ; demande d'avoir déjà livré des produits IA.",
+    "borderline": true,
+    "score": 50,
+    "alert": "Londres, présence au bureau probable",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "partnerships manager|isometric": {
+    "keep": false,
+    "reason": "Acquisition de porteurs de projets et gestion des leads entrants : poste majoritairement commercial.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "business development manager|isometric": {
+    "keep": false,
+    "reason": "Vente B2B en cycle complet de certificats carbone et énergie : poste purement commercial.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "registry operations manager|isometric": {
+    "keep": true,
+    "reason": "Pilote la validation et la vérification de projets de certification carbone avec les fournisseurs ; surtout gestion de projet.",
+    "borderline": true,
+    "score": 45,
+    "alert": "Londres, 3 j/sem, pas de visa UK",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "ceo office|isometric": {
+    "keep": false,
+    "reason": "Poste généraliste auprès du CEO, sans missions climat définies.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "(senior) certification specialist (all genders)|klim": {
+    "keep": true,
+    "reason": "Pilote la certification de crédits carbone agricoles (PDD, vérification GES, méthodologie) : cœur de cible agro, climat et data.",
+    "borderline": false,
+    "score": 82,
+    "alert": "Berlin, télétravail à confirmer",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "financial analyst (all genders)|skyborn renewables": {
+    "keep": false,
+    "reason": "Poste d'analyste financier : la finance est exclue, et aucune mission climat n'apparaît dans l'intitulé (texte indisponible).",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
+  },
+  "ingénieur support aux opérations du methanelive - débutant h/f|totalenergies": {
+    "keep": false,
+    "reason": "Poste débutant de suivi des alertes méthane chez un pétrogazier : niveau junior, orienté support aux opérations.",
+    "borderline": false,
+    "score": 0,
+    "alert": "CDD 12 mois",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "cs27 - bac+5 - automobile 2035 : l’ia et la data au service des projections co₂ du marché - h/f|renault group": {
+    "keep": false,
+    "reason": "Stage de data science sur les projections CO₂ du marché automobile : les stages sont exclus.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Stage",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior natural catastrophe risk analyst|vig re": {
+    "keep": false,
+    "reason": "Modélisation catastrophes naturelles en réassurance, dans sa cible, mais 10 ans d'expérience minimum exigés.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "ingénieur chercheur modélisation chimie-transport h/f|cea": {
+    "keep": false,
+    "reason": "R&D en géochimie et transport réactif pour le stockage de déchets nucléaires, doctorat exigé.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chef de projet trackers france et international f/h|goodrecruiter": {
+    "keep": false,
+    "reason": "Pilotage technique, chantier et financier de déploiements de trackers solaires, sans dimension stratégie ou conseil climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "cheffe / chef de projets en maîtrise d'oeuvre hydraulique fluviale|artelia canada": {
+    "keep": false,
+    "reason": "Maîtrise d'œuvre d'ouvrages hydrauliques avec suivi de travaux : ingénierie de génie civil, hors stratégie climat ou développement durable.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "associate credit analyst - based in luxembourg|european investment bank (eib)": {
+    "keep": false,
+    "reason": "Analyste crédit : poste de finance, sans mission climat indiquée dans l'intitulé (texte indisponible).",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
+  },
+  "analyste senior financement de projets enr|mexens ex.technique solaire": {
+    "keep": false,
+    "reason": "Analyse de financement de projets EnR : métier de finance, exclu malgré le secteur renouvelable.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "responsable support pilotage métier financier et extra financier f/h|groupe bpce": {
+    "keep": false,
+    "reason": "Direction d'une équipe de 8 personnes axée finance et reporting extra-financier (CSRD) : niveau trop haut et hors cible.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "expert industriel et sectoriel electricité - h/f|bnp paribas": {
+    "keep": false,
+    "reason": "Expertise sectorielle électricité en banque, sans lien climat explicite dans l'intitulé ; texte indisponible.",
+    "borderline": true,
+    "score": 0,
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
+  },
+  "analyste stratégie (h/f)|hello watt": {
+    "keep": false,
+    "reason": "Analyste stratégie rattaché au CFO : business plan, marché et performance commerciale, sans mission climat centrale.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "ingénieure/ingénieur projets f/h|engie solutions france": {
+    "keep": false,
+    "reason": "Suivi des CAPEX, OPEX et business plans de réseaux de chaleur à Saint-Denis : analyse économique de projets, pas de conseil ni de stratégie climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "cdd - ingénieur agronome – filières cuir amont et sourcing responsable (h/f/x)|chanel": {
+    "keep": false,
+    "reason": "Expertise des filières d'élevage et du sourcing cuir exigée en prérequis ; le climat n'est qu'un volet secondaire, à Paris.",
+    "borderline": false,
+    "score": 0,
+    "alert": "CDD 12 mois",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "responsable de programme faune paca|lpo provence-alpes-côte d'azur - paca": {
+    "keep": false,
+    "reason": "Animation d'une base de données faune et expertises ornithologiques de terrain : poste naturaliste sans angle climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "un(e) chargé(e) de mission affaires publiques|chambres d'agriculture": {
+    "keep": false,
+    "reason": "Affaires publiques agricoles (veille, amendements, foncier, phytosanitaires) sans mission climat explicite.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "responsable du service études et relations avec les représentations h/f|ird": {
+    "keep": false,
+    "reason": "Direction d'un service de relations internationales de l'IRD, avec diplôme de niveau 8 demandé ; pas de mission climat centrale.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "responsable du service des études et des relations avec les représentations h/f|institut de recherche pour le developpement": {
+    "keep": false,
+    "reason": "Même intitulé que l'offre IRD de Marseille : encadrement d'un service d'études et de relations internationales, sans dimension climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": false,
+    "tries": 1,
+    "v": 12
+  },
+  "senior regenerative agriculture manager (m/f)|givaudan": {
+    "keep": true,
+    "reason": "Pilote la stratégie d'agriculture régénératrice sur les filières Givaudan (MRV, scope 3, données), de préférence depuis Avignon.",
+    "borderline": true,
+    "score": 68,
+    "alert": "Forte expertise agronomique attendue",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "ingénieur développement d'exutoires et renaturation de sites h/f|ortec group": {
+    "keep": false,
+    "reason": "Il s'agit d'un stage sur la valorisation des terres et la renaturation de sites, avec une part de prospection.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Stage",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé(e) de projet valorisation du patrimoine maritime du bassin d'arcachon (h/f)|office français de la biodiversité": {
+    "keep": false,
+    "reason": "Valorisation du patrimoine maritime du Bassin d'Arcachon : hors zone cible et sans lien central avec le climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "charge(e) de projet dfci et agriculture|communauté de communes \"méditerranée porte des maures\" - la londe les maures": {
+    "keep": false,
+    "reason": "Poste de technicien consacré à 70 % au maintien en conditions opérationnelles des ouvrages DFCI, avec animation d'un PAT en complément.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Catégorie B",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé de mission habitat (h/f)|communaute com pays sorgues mts vaucluse": {
+    "keep": false,
+    "reason": "Politique de l'habitat et du logement en intercommunalité, sans mission climat ou transition.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Catégorie B",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé de recherche, d'instruction et de suivi des dossier de financements (h/f)|syndicat intercommunal pour le gaz et l'électricité en ile-de-france": {
+    "keep": false,
+    "reason": "Recherche, instruction et suivi de dossiers de financement à Paris : gestion administrative et financière, pas de conseil ni de stratégie climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "anticipatory action (aa) programme manager, p4|wfp - world food programme": {
+    "keep": true,
+    "reason": "Pilote le portefeuille mondial d'action anticipatoire du PAM (risques climatiques, alerte précoce), mais 8 ans d'expérience spécialisée exigés.",
+    "borderline": true,
+    "score": 52,
+    "alert": "8 ans exigés, clôture 03/01",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "icat ndc, mitigation and mrv expert|unep - united nations environment programme": {
+    "keep": false,
+    "reason": "Expertise NDC/MRV pertinente pour Cuba, mais la maîtrise de l'espagnol est exigée.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "manager, governance and partnerships (santiago network)|unops - united nations office for project services": {
+    "keep": true,
+    "reason": "Gouvernance et partenariats sur les pertes et préjudices climatiques ; 7 ans et une expérience des négociations CCNUCC exigés.",
+    "borderline": true,
+    "score": 42,
+    "alert": "Expérience CCNUCC exigée, clôture 03/01",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "policy assistant|ec - european commission": {
+    "keep": false,
+    "reason": "Poste d'assistant avec appui administratif sur le CBAM, dont la candidature est close depuis le 23/12.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "ccac air quality and health specialist for the super pollutants accelerator in mexico (re-advertised)|unep - united nations environment programme": {
+    "keep": false,
+    "reason": "Spécialiste santé environnementale et qualité de l'air au Mexique, espagnol courant exigé, candidature close.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "legal researcher|milieu consulting srl": {
+    "keep": false,
+    "reason": "Poste de juriste exigeant un master en droit et une expertise d'un droit national de l'UE.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "project manager (m/f/d)|vdma - verband deutscher maschinen- und anlagenbau": {
+    "keep": false,
+    "reason": "Gestion de projets européens pour une association d'industriels à Bruxelles, hors zone et sans rôle de stratégie climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "regulatory and public affairs consultant|schuttelaar & partners": {
+    "keep": false,
+    "reason": "Affaires publiques centrées sur la réglementation numérique et l'IA, sans lien central avec le climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior officer, government relations|pew charitable trusts": {
+    "keep": false,
+    "reason": "Relations gouvernementales auprès de l'UE exigeant généralement dix ans d'expérience, sans focus climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "project manager cdd 6 months|ong (coordination sud)": {
+    "keep": false,
+    "reason": "Gestion de projets droits humains et médias à Lyon, sans lien avec le climat ou la durabilité.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "charge de mission renovation des groupes scolaires (h/f)|métropole du grand paris": {
+    "keep": false,
+    "reason": "Rénovation énergétique de groupes scolaires à Paris, poste de projet bâtimentaire attendant un expert, hors conseil ou stratégie climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "coordinateur(trice) du comité risques et urbanisme (h/f)|commune de marseille": {
+    "keep": false,
+    "reason": "Animation d'un comité risques et instruction d'urbanisme à dominante administrative et juridique, sans lien explicite avec le climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "responsable de mission projets de valorisations données territoriales|region occitanie": {
+    "keep": false,
+    "reason": "Projets data et IA (résilience, climat) pertinents, mais poste à Montpellier, hors zone, sans télétravail complet annoncé.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "liaison officer for uganda (re-advertised)|gcf - green climate fund": {
+    "keep": false,
+    "reason": "Exige au moins 8 ans en investissement et finance climat, avec une expérience des enjeux climatiques en Ouganda.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "liaison officer for saint vincent and the grenadines (re-advertised)|gcf - green climate fund": {
+    "keep": false,
+    "reason": "Exige au moins 8 ans d'expérience, dont la finance climat et le montage de propositions, hors de portée du profil.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "evaluation and capacity development manager|gcf - green climate fund": {
+    "keep": false,
+    "reason": "Poste de management de l'évaluation exigeant 15 ans d'expérience, avec une échéance du 23 décembre déjà passée.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "build your role|crux climate": {
+    "keep": false,
+    "reason": "Candidature ouverte sans poste défini sur une plateforme de financement d'énergie propre, sans mission de conseil climat identifiable.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "consultant - private sector, resource mobilization and partnerships unit|unfccc - united nations climate change": {
+    "keep": true,
+    "reason": "Développe les partenariats privés de l'UNFCCC à Bonn (analyses, propositions) ; 2 ans requis, mais axé mobilisation de ressources.",
+    "borderline": true,
+    "score": 45,
+    "alert": "Consultance",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "gef-9 sccf project development consultant – bahamas|unep - united nations environment programme": {
+    "keep": false,
+    "reason": "Montage d'un projet d'adaptation GEF exigeant 7 ans en adaptation et 3 ans de propositions aux fonds verticaux.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "concept note development consultant|unep - united nations environment programme": {
+    "keep": false,
+    "reason": "Rédaction d'un PIF adaptation pour Cuba exigeant 7 ans en adaptation et 3 ans de propositions aux fonds verticaux.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "early warning expert- uganda|undrr - united nations office for disaster risk reduction": {
+    "keep": true,
+    "reason": "Appui à l'alerte précoce et à la résilience climatique en Ouganda ; thème adaptation ciblé, mais 5 ans en risques de catastrophe requis.",
+    "borderline": true,
+    "score": 42,
+    "alert": "Consultance",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "clim ate change specialist|unep - united nations environment programme": {
+    "keep": false,
+    "reason": "Formations NDC pour des responsables irakiens exigeant la maîtrise de l'arabe, langue bloquante.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "read": true,
+    "tries": 1,
+    "v": 12
   }
 }
