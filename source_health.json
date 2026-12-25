@@ -6,10 +6,18 @@
   "JTMS": 0,
   "ESS": 0,
   "Remote EU": 0,
-  "APEC": 9,
+  "APEC": 10,
   "Greenhouse": 0,
   "Service Public": 0,
   "SmartRecruiters": 0,
   "UNjobs": 0,
-  "Remote Climate Jobs": 0
+  "Remote Climate Jobs": 0,
+  "Climatebase": 1,
+  "Emploi-Environnement": 0,
+  "Emploi-Territorial": 0,
+  "EuroBrussels": 0,
+  "Himalayas": 0,
+  "Impactpool": 0,
+  "Site carrières": 0,
+  "climate.jobs": 0
 }
