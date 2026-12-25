@@ -44,15 +44,30 @@ def decide(now, state):
 def register_try(now, state):
     today = now.date().isoformat()
     tries = state.get("tries", 0) if state.get("date") == today else 0
-    return {"date": today, "tries": tries + 1, "sent": False}
+    return {**state, "date": today, "tries": tries + 1, "sent": False}
 
 
-def mark_sent(now=None):
-    """Appelé juste après l'envoi. Un mail demandé à la main avant l'heure ne
+def should_mail(state=None):
+    """En pause (« paused » dans mail_state.json), la recherche continue sans mail ;
+    un lancement à la main envoie toujours le récapitulatif."""
+    state = load_state() if state is None else state
+    return not state.get("paused") or os.environ.get("GITHUB_EVENT_NAME") != "schedule"
+
+
+def mark_done(mailed, now=None):
+    """Appelé en fin de recherche. Un mail demandé à la main avant l'heure ne
     remplace pas celui du matin."""
-    now = now or datetime.now(PARIS)
+    now, state = now or datetime.now(PARIS), load_state()
+    if mailed:
+        state["last_mail"] = now.isoformat(timespec="minutes")
     if (now.hour, now.minute) >= WINDOW_START:
-        save_state({**load_state(), "date": now.date().isoformat(), "sent": True})
+        state.update(date=now.date().isoformat(), sent=True)
+    save_state(state)
+
+
+def last_mail_label(state=None):
+    raw = (load_state() if state is None else state).get("last_mail")
+    return f"{datetime.fromisoformat(raw):%d/%m à %H h %M}" if raw else ""
 
 
 def main():

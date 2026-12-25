@@ -141,6 +141,7 @@ SOFT_EXCLUSIONS = {
 
 SEEN_FILE = "seen_jobs.json"
 TODAY_FILE = "today_jobs.json"
+PENDING_FILE = "a_envoyer.json"  # nouveautés pas encore envoyées par mail
 REJECTED_FILE = "rejected_keywords.json"
 REJECTED_REASONS_FILE = "rejected_reasons.json"
 # Cache des décisions du filtre IA (clé titre|entreprise → garder/rejeter).
@@ -3313,6 +3314,20 @@ def mark_seen(jobs, seen_ids):
     return jobs
 
 
+def add_pending(jobs, pending):
+    """Rattrape les nouveautés trouvées depuis le dernier mail (pause, panne…) :
+    toujours en ligne → « nouveau » ; absentes de la recherche du jour → ajoutées
+    avec un avertissement, car elles ont pu être retirées."""
+    by_key = {ai_key(j): j for j in jobs}
+    missing = []
+    for old in pending:
+        if ai_key(old) in by_key:
+            by_key[ai_key(old)]["is_new"] = True
+        else:
+            missing.append({**old, "is_new": True, "absent": True})
+    return jobs + missing
+
+
 def categorize(jobs):
     marseille, paca, paris = [], [], []
     for job in jobs:
@@ -3406,6 +3421,8 @@ def section_html(title, emoji, jobs, color, sink=None):
             badges += _pill("🤖 NON VÉRIFIÉ IA", "#8a6d3b")
         elif job.get("borderline"):
             badges += _pill("⚠️ À VÉRIFIER", "#d99000")
+        if job.get("absent"):
+            badges += _pill("⏳ peut-être retirée", "#f3e9d2", "#7a5b00")
         if job.get("remote") == "complet":
             badges += _pill("🏠 100 % TÉLÉTRAVAIL", "#1f7a99")
         elif job.get("remote") == "partiel":
@@ -3663,6 +3680,8 @@ def build_email(jobs, feedback_url, excluded_log=None, disappeared=None,
     appels = appels or []
     enr = enr or []
     today = datetime.now().strftime("%d/%m/%Y")
+    last = horaire.last_mail_label()
+    since = f" · nouveautés depuis le mail du {last}" if last else ""
     # Le télétravail total confirmé par l'annonce passe avant tout le reste.
     full_remote = [j for j in jobs if j.get("remote") == "complet"]
     others = [j for j in jobs if j.get("remote") != "complet"]
@@ -3707,7 +3726,7 @@ def build_email(jobs, feedback_url, excluded_log=None, disappeared=None,
     <div style="max-width:660px;margin:auto;background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.08)">
       <div style="background:linear-gradient(135deg,#0f6e56,#2d8a4e);padding:22px 22px 20px;color:#fff">
         <div style="font-size:21px;font-weight:700;letter-spacing:.2px">🌱 Alerte emploi climat</div>
-        <div style="font-size:13px;opacity:.9;margin:4px 0 16px">{today}</div>
+        <div style="font-size:13px;opacity:.9;margin:4px 0 16px">{today}{since}</div>
         <table role="presentation" cellpadding="0" cellspacing="0" style="width:100%;table-layout:fixed"><tr>{stats}</tr></table>
       </div>
       <div style="padding:18px 20px 26px">
@@ -4000,6 +4019,15 @@ def main():
         j.pop("full_text", None)
     save_json(TODAY_FILE, jobs)
 
+    # Tout ce qui est apparu depuis le dernier mail, sans dépendre d'une date.
+    fresh_jobs = [dict(j) for j in jobs]  # nouveautés du jour seul, pour Telegram
+    pending = load_json(PENDING_FILE, [])
+    jobs = add_pending(jobs, pending)
+    pending_keys = {ai_key(p) for p in pending}
+    disappeared = [d for d in disappeared if ai_key(d) not in pending_keys]
+    mailing = dry_run or horaire.should_mail()
+    save_json(PENDING_FILE, [] if mailing else [j for j in jobs if j.get("is_new")])
+
     repo = os.environ.get("GITHUB_REPOSITORY", "babybixxh/job-alert-climat")
     feedback_url = f"https://{repo.split('/')[0]}.github.io/{repo.split('/')[1]}/feedback.html"
 
@@ -4024,7 +4052,8 @@ def main():
         a["is_new"] = a["url"] not in appels_seen
     # Nouveaux d'abord, puis par source, pour la lisibilité.
     appels.sort(key=lambda a: (not a.get("is_new"), a["source"]))
-    save_json(APPELS_SEEN_FILE, list(appels_seen | {a["url"] for a in appels}))
+    if mailing:  # sinon ils doivent rester « nouveaux » pour le prochain mail
+        save_json(APPELS_SEEN_FILE, list(appels_seen | {a["url"] for a in appels}))
     print(f"Appels à contribution : {len(appels)} ({sum(1 for a in appels if a.get('is_new'))} nouveaux)")
 
     # Énergies renouvelables à Marseille : catégorie séparée, sans filtrage IA.
@@ -4039,7 +4068,8 @@ def main():
         key = f"{j['title'].lower()}|{j['company'].lower()}"
         j["is_new"] = key not in enr_seen
     enr.sort(key=lambda j: (not j.get("is_new"), j["company"]))
-    save_json(ENR_SEEN_FILE, list(enr_seen | {f"{j['title'].lower()}|{j['company'].lower()}" for j in enr}))
+    if mailing:
+        save_json(ENR_SEEN_FILE, list(enr_seen | {f"{j['title'].lower()}|{j['company'].lower()}" for j in enr}))
     print(f"EnR Marseille : {len(enr)} ({sum(1 for j in enr if j.get('is_new'))} nouveaux)")
     # Volontairement discret pour l'instant (trop d'offres EnR) : on n'en montre
     # qu'une poignée (nouvelles en priorité). Le reste reste mémorisé comme vu.
@@ -4051,9 +4081,12 @@ def main():
             print(f"  RETENUE {j.get('score')} [{j['source']}]{' NOUVEAU' if j['is_new'] else ''} <{j.get('remote', '?')}> "
                   f"{j['title']} — {j['company']} ({j['location']}) | {j.get('reason', '')} | {j.get('alert', '')}")
         return
-    send_email(html, len(jobs))
-    horaire.mark_sent()
-    send_priority_alert(jobs)
+    if mailing:
+        send_email(html, len(jobs))
+    else:
+        print(f"Mails en pause : {sum(1 for j in jobs if j.get('is_new'))} nouveauté(s) gardée(s) pour le prochain")
+    horaire.mark_done(mailed=mailing)
+    send_priority_alert(fresh_jobs)
 
 
 if __name__ == "__main__":

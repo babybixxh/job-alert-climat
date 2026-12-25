@@ -282,7 +282,59 @@ def test_mail_manuel_tot_ne_remplace_pas_celui_du_matin(tmp_path, monkeypatch):
     import horaire as h
     from datetime import datetime
     monkeypatch.chdir(tmp_path)
-    h.mark_sent(datetime(2026, 12, 26, 6, 0, tzinfo=h.PARIS))
-    assert h.load_state() == {}
-    h.mark_sent(datetime(2026, 12, 26, 8, 55, tzinfo=h.PARIS))
-    assert h.load_state()["sent"]
+    h.mark_done(True, datetime(2026, 12, 26, 6, 0, tzinfo=h.PARIS))
+    assert not h.load_state().get("sent") and h.last_mail_label() == "26/12 à 06 h 00"
+    h.mark_done(False, datetime(2026, 12, 27, 8, 55, tzinfo=h.PARIS))  # en pause
+    assert h.load_state()["sent"] and h.last_mail_label() == "26/12 à 06 h 00"
+
+
+def test_pause_et_recap(monkeypatch):
+    import horaire as h
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "schedule")
+    assert h.should_mail({}) and not h.should_mail({"paused": True})
+    from datetime import datetime
+    kept = h.register_try(datetime(2026, 12, 26, 9, 0, tzinfo=h.PARIS), {"paused": True, "last_mail": "x"})
+    assert kept["paused"] and kept["last_mail"] == "x"
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "workflow_dispatch")
+    assert h.should_mail({"paused": True})
+
+
+def test_rattrapage_depuis_le_dernier_mail():
+    today = [job("Consultant A", is_new=False), job("Consultant B", is_new=False)]
+    out = s.add_pending(today, [job("Consultant A", is_new=True), job("Consultant C", is_new=True)])
+    assert [(j["title"], j["is_new"], j.get("absent", False)) for j in out] == [
+        ("Consultant A", True, False), ("Consultant B", False, False), ("Consultant C", True, True)]
+    assert "peut-être retirée" in s.build_email(out, "https://x/f.html")
+
+
+def test_parcours_complet_pause_puis_recap(tmp_path, monkeypatch):
+    """main() sans réseau : 2 jours en pause, puis « récap » à la main."""
+    import horaire as h
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.delenv("DRY_RUN", raising=False)
+    found, mails, pings = [], [], []
+    for name in [n for n in dir(s) if n.startswith("search_")]:
+        monkeypatch.setattr(s, name, lambda *a, **k: [])
+    monkeypatch.setattr(s.sources_plus, "ALL_SOURCES", [("Test", lambda: [dict(j) for j in found])])
+    monkeypatch.setattr(s, "prefilter_jobs", lambda jobs: jobs)
+    monkeypatch.setattr(s, "filter_jobs_with_ai", lambda jobs: jobs)
+    monkeypatch.setattr(s, "send_email", lambda html, n: mails.append(html))
+    monkeypatch.setattr(s, "send_priority_alert",
+                        lambda jobs: pings.append([j["title"] for j in jobs if j["is_new"]]))
+    offer = lambda t: job(t, t + " SA", "Marseille", score=90)
+    h.save_state({"paused": True, "last_mail": "2026-12-25T11:31+01:00"})
+
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "schedule")
+    found[:] = [offer("Consultant climat Alpha")]
+    s.main()
+    found[:] = [offer("Consultant climat Beta")]
+    s.main()
+    assert mails == [] and pings == [["Consultant climat Alpha"], ["Consultant climat Beta"]]
+
+    monkeypatch.setenv("GITHUB_EVENT_NAME", "workflow_dispatch")
+    s.main()
+    assert "Alpha" in mails[0] and "Beta" in mails[0] and "25/12 à 11 h 31" in mails[0]
+    assert "peut-être retirée" in mails[0] and pings[-1] == []
+    assert s.load_json(s.PENDING_FILE, None) == [] and h.load_state()["paused"]
+    s.main()
+    assert "Consultant climat Alpha" not in mails[1]  # déjà envoyé : pas répété
