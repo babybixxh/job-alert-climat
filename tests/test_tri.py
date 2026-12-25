@@ -318,6 +318,7 @@ def test_parcours_complet_pause_puis_recap(tmp_path, monkeypatch):
     monkeypatch.setattr(s.sources_plus, "ALL_SOURCES", [("Test", lambda: [dict(j) for j in found])])
     monkeypatch.setattr(s, "prefilter_jobs", lambda jobs: jobs)
     monkeypatch.setattr(s, "filter_jobs_with_ai", lambda jobs: jobs)
+    monkeypatch.setattr(s, "llm_config", lambda: None)
     monkeypatch.setattr(s, "send_email", lambda html, n: mails.append(html))
     monkeypatch.setattr(s, "send_priority_alert",
                         lambda jobs: pings.append([j["title"] for j in jobs if j["is_new"]]))
@@ -338,3 +339,43 @@ def test_parcours_complet_pause_puis_recap(tmp_path, monkeypatch):
     assert s.load_json(s.PENDING_FILE, None) == [] and h.load_state()["paused"]
     s.main()
     assert "Consultant climat Alpha" not in mails[1]  # déjà envoyé : pas répété
+
+
+# ------------------------------------------------------------------ salaires
+def test_salaire_annonce_prime_et_estimation_signalee(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    calls = []
+
+    def fake(prompt):
+        calls.append(prompt)
+        return """[{"index":0,"bas":42,"haut":50,"unite":"an","devise":"€","source":"estimation","confiance":"bonne"},
+        {"index":1,"bas":0.45,"haut":0.6,"unite":"jour","source":"estimation","confiance":"faible"},
+        {"index":2,"bas":38,"haut":38,"unite":"an","source":"annonce"},
+        {"index":3,"bas":42000,"haut":50000,"unite":"an","source":"estimation"}]"""
+    monkeypatch.setattr(s, "llm_config", lambda: ("", "", "", "Claude"))
+    monkeypatch.setattr(s, "_llm_chat", fake)
+    monkeypatch.setattr(s, "enrich_jobs", lambda jobs: None)
+    mk = lambda: [job(t, t) for t in "ABCD"] + [job("E", "E", salary="45 k€ – 50 k€")]
+    jobs = mk()
+    s.estimate_salaries(jobs)
+    assert [s.pay_label(j)[0] for j in jobs] == [
+        "💶 ≈ 42–50 k€ brut/an (estimé)", "💶 ≈ 450–600 €/jour (estimation incertaine)",
+        "💰 38 k€ brut/an (annoncé)", "", "💰 45 k€ – 50 k€ (annoncé)"]
+    s.estimate_salaries(mk())
+    assert len(calls) == 1  # mémorisé : pas de second appel
+
+
+def test_estimation_en_panne_ne_bloque_pas(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    monkeypatch.setattr(s, "llm_config", lambda: ("", "", "", "Claude"))
+    monkeypatch.setattr(s, "enrich_jobs", lambda jobs: None)
+    monkeypatch.setattr(s, "_llm_chat", lambda prompt: 1 / 0)
+    jobs = [job("A", "A")]
+    s.estimate_salaries(jobs)
+    assert s.pay_label(jobs[0])[0] == "" and s.load_json(s.SALARY_FILE, {}) == {}
+
+
+def test_salaire_predit_par_adzuna_ignore():
+    raw = {"salary_min": 45000, "salary_max": 50000}
+    assert s._adzuna_salary({**raw, "salary_is_predicted": "1"}) == ""
+    assert s._adzuna_salary({**raw, "salary_is_predicted": "0"}) == "45 k€ – 50 k€"
