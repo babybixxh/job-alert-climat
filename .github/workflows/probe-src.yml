@@ -18,21 +18,18 @@ jobs:
           Q=lambda d: up.urlencode(d)
           F="search_offre_form"
           ET="https://www.emploi-territorial.fr/emploi-mobilite/?"
-          U={"et_climat":ET+Q({F+"[advsearch]":"climat"}),"et_adv":ET+Q({"adv-search":"climat"}),
-          "sncf_kw":"https://emploi.sncf.com/nos-offres?query=consultant","sncf_kw2":"https://emploi.sncf.com/nos-offres?keyword=consultant","sncf_s":"https://emploi.sncf.com/nos-offres?search=consultant",
-          "openc_raw":"https://fondation-open-c.org/nous-rejoindre/",
-          "imp_d":"https://www.impactpool.org/jobs/1254690","eb_d":"https://www.eurobrussels.com/job_display/299249/Associate_Green_Finance_Climate_Policy_EBRD_European_Bank_for_Reconstruction_and_Development_London_United_Kingdom",
-          "cs_d":"https://www.coordinationsud.org/offre-emploi/coordinateur-rice-du-programme-transfrontalier/","ee_d":"https://www.emploi-environnement.com/offre/artelia-chef-cheffe-projets-strategiques-batiment-h-f-349230.html",
-          "et_d":"https://www.emploi-territorial.fr/offre/o044261224000894-charge-informations-mediation",
-          "sncf_d":"https://emploi.sncf.com/nos-offres/898572","sr_d":"https://api.smartrecruiters.com/v1/companies/OECD/postings?limit=1",
-          "eng_strat":"https://jobs.engie.com/services/rss/job/?locale=fr_FR&keywords=(%22engie%20impact%22)","ecov":"https://api.smartrecruiters.com/v1/companies/ecovadis/postings?limit=100",
-          "imp2":"https://www.impactpool.org/search?q=climate+policy&page=2"}
+          RSS="https://jobs.engie.com/services/rss/job/?locale=fr_FR&keywords=(%s)"
+          U={"r_ember":"https://ember.recruitee.com/api/offers/","r_te":"https://transportenvironment.recruitee.com/api/offers/","a_klim":"https://api.ashbyhq.com/posting-api/job-board/klim",
+          "a_watershed":"https://api.ashbyhq.com/posting-api/job-board/watershed","g_metron":"https://boards-api.greenhouse.io/v1/boards/metron/jobs",
+          "e1":RSS%"conseil","e2":RSS%"strat%C3%A9gie","e3":RSS%"d%C3%A9carbonation","e4":RSS%"consulting",
+          "az_robots":"https://www.adzuna.fr/robots.txt","imp_robots":"https://www.impactpool.org/robots.txt","et_robots":"https://www.emploi-territorial.fr/robots.txt","sncf_p2":"https://emploi.sncf.com/nos-offres?page=2",
+          "et_pcaet":"https://www.emploi-territorial.fr/emploi-mobilite/?adv-search=pcaet","cs_env":"https://www.coordinationsud.org/espace-emploi/?s=climat","li_robots":"https://www.linkedin.com/robots.txt"}
           def g(kv):
               n,u=kv
               try:
                   r=requests.get(u,headers=H,timeout=25); t=r.text
                   t=re.sub(r"(?s)<style.*?</style>|<svg.*?</svg>|<!--.*?-->","",t)
-                  if n not in("openc_raw","sncf_kw"): t=re.sub(r"(?s)<script(?![^>]*ld\+json).*?</script>","",t)
+                  if True: t=re.sub(r"(?s)<script(?![^>]*ld\+json).*?</script>","",t)
                   return n,r.status_code,r.headers.get("content-type"),t[:600000]
               except Exception as e: return n,0,str(e)[:80],""
           with ThreadPoolExecutor(8) as ex: R=list(ex.map(g,U.items()))
