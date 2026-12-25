@@ -1,0 +1,201 @@
+"""Tests du tri et des lecteurs de sources (sans réseau).
+Lancer : python -m pytest -q tests"""
+import json
+import os
+import sys
+
+import pytest
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import scraper as s  # noqa: E402
+import sources_plus as p  # noqa: E402
+
+EXCL = list(s.EXCLUSIONS)
+
+
+@pytest.fixture(autouse=True)
+def isolated_files(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    for k in ("CLAUDE_CODE_OAUTH_TOKEN", "GROQ_API_KEY", "GEMINI_API_KEY", "MISTRAL_API_KEY"):
+        monkeypatch.delenv(k, raising=False)
+
+
+def job(title, company="X", location="Marseille", source="LinkedIn", **k):
+    return {"id": title, "title": title, "company": company, "location": location,
+            "url": "https://ex.org/1", "description": "", "source": source, **k}
+
+
+# ------------------------------------------------------------------ exclusions
+@pytest.mark.parametrize("title", [
+    "Chef de Projet – Services à l’Environnement International H/F",  # « intern »
+    "Chargé de mission climat et communication",
+    "Consultant décarbonation achats responsables",
+    "Consultant comptabilité carbone",
+    "Consultant senior énergie solaire et climat",
+])
+def test_titres_acceptes(title):
+    assert not s.title_has_exclusion(title, EXCL)
+
+
+@pytest.mark.parametrize("title", [
+    "Stage consultant climat", "Alternance chargé de mission climat", "Data Science Internship",
+    "Chargé de Communication Digitale", "Technicien génie climatique", "Canaliseur",
+    "Chargé de travaux génie climatique", "Comptable", "Junior Climate Analyst",
+])
+def test_titres_exclus(title):
+    assert s.title_has_exclusion(title, EXCL)
+
+
+def test_rse():
+    assert s.is_rse_title("Responsable RSE")
+    assert not s.is_rse_title("Responsable RSE & Décarbonation")
+
+
+@pytest.mark.parametrize("title,ok", [
+    ("Chargé de mission PCAET", True), ("Analyste risques physiques", True), ("Consultant ACV", True),
+    ("Expert GEMAPI inondations", True), ("Dessinateur génie climatique", False),
+    ("Développeur Java", False)])
+def test_signal_climat(title, ok):
+    assert s.has_climate_signal(title) is ok
+
+
+def test_conseil_interne():
+    ok = p.CONSEIL_TITLE_RE.search
+    assert ok("Consultant interne transformation") and ok("Chargé d'études stratégiques")
+    assert not ok("Chargé d'études maintenance EALE")
+    assert not ok("Conseiller clientèle voyageurs")
+
+
+# ------------------------------------------------------------------ doublons
+@pytest.mark.parametrize("a,b,n", [
+    (("Programme Officer – Carbon Markets", "OECD-OCDE"), ("Programme Officer - Carbon Markets", "OECD"), 1),
+    (("Consultant senior Industrie (CDI) - HF", "GreenFlex"), ("Consultant senior Industrie (CDI) - F/H", "GreenFlex"), 1),
+    (("Chargé de mission climat", "Fonction publique"), ("Chargé de mission climat", "Ville de Marseille"), 1),
+    (("Consultant climat", "Sami"), ("Consultant climat", "Samsic"), 2),
+    (("Consultant climat", "EY"), ("Consultant climat", "EYSINES"), 2),
+])
+def test_doublons(a, b, n):
+    assert len(s.deduplicate([job(*a), job(*b)])) == n
+
+
+def test_doublon_garde_le_statut_cible():
+    out = s.deduplicate([job("Climate Expert", "Greenly"),
+                         job("Climate Expert", "Greenly SAS", company_watch=True, full_text="abc")])
+    assert len(out) == 1 and out[0]["company_watch"] and out[0]["full_text"] == "abc"
+
+
+def test_offres_publiques_de_lieux_differents_conservees():
+    a = job("Chargé de mission climat", "Fonction publique", "Var")
+    b = job("Chargé de mission climat", "Ville de Lyon", "Rhône")
+    assert len(s.deduplicate([a, b])) == 2
+
+
+# ------------------------------------------------------------------ santé
+def test_sante_signale_une_source_jamais_vue():
+    for _ in range(3):
+        alerts = dict(s.update_source_health({"LinkedIn": 5}))
+    assert alerts["Climatebase"] == 3 and "LinkedIn" not in alerts and "Open-C" not in alerts
+
+
+# ------------------------------------------------------------------ IA
+def fake_claude(monkeypatch, triage, judge):
+    monkeypatch.setattr(s, "llm_config", lambda: ("claude-cli", "", "sonnet", "Claude"))
+    monkeypatch.setattr(s.sources_plus, "fetch_full_text", lambda j, throttle=None: "missions climat " * 40)
+    prompts = []
+
+    def chat(prompt):
+        prompts.append(prompt)
+        return triage if prompt.startswith("Premier tri") else judge(prompt)
+    monkeypatch.setattr(s, "_llm_chat", chat)
+    return prompts
+
+
+def test_tri_repeche_puis_lit_l_annonce(monkeypatch):
+    verdict = [{"index": 0, "keep": True, "score": 82, "reason": "Pilote <b>PCAET</b>", "alerte": "CDD 8 mois"}]
+    prompts = fake_claude(monkeypatch, "```json\n[0]\n```", lambda _: json.dumps(verdict))
+    jobs = s.prefilter_jobs([job("Policy Analyst"), job("Comptable fournisseurs")])
+    assert [j["title"] for j in jobs] == ["Policy Analyst"]
+    kept = s.filter_jobs_with_ai(jobs)
+    assert "missions climat" in prompts[-1]
+    assert kept[0]["score"] == 82 and kept[0]["alert"] == "CDD 8 mois"
+    html = s.section_html("T", "x", [dict(kept[0], is_new=True)], "#000")
+    assert "Pilote &lt;b&gt;PCAET" in html and "CDD 8 mois" in html
+    # 2e passage : tout vient du cache, aucun nouvel appel.
+    n = len(prompts)
+    again = s.filter_jobs_with_ai(s.prefilter_jobs([job("Policy Analyst"), job("Comptable fournisseurs")]))
+    assert len(prompts) == n and again[0]["reason"].startswith("Pilote")
+
+
+def test_tri_en_panne_revient_aux_mots_cles(monkeypatch):
+    fake_claude(monkeypatch, "désolé", lambda _: "[]")
+    jobs = s.prefilter_jobs([job("Policy Analyst"), job("Consultant climat")])
+    assert [j["title"] for j in jobs] == ["Consultant climat"]
+
+
+def test_offre_oubliee_par_l_ia_non_perdue(monkeypatch):
+    fake_claude(monkeypatch, "[]", lambda _: '[{"index": 0, "keep": false, "reason": "x"}]')
+    kept = s.filter_jobs_with_ai([job("Offre A"), job("Consultant climat senior")])
+    assert [j["title"] for j in kept] == ["Consultant climat senior"] and kept[0]["ai_unverified"]
+
+
+def test_condense_garde_le_profil():
+    text = "Missions " + "a " * 3000 + "Profil recherché : 5 ans d'expérience" + " b" * 200
+    out = p.condense(text)
+    assert len(out) < 2600 and "5 ans d'expérience" in out and out.startswith("Missions")
+
+
+# ------------------------------------------------------------------ lecteurs
+def test_emploi_territorial():
+    card = """<div class="detail-offres"><div class="float-right"><span class="badge">{cat}</span></div>
+    <a class="lien-details-offre" href="/offre/o1-x">Chargé de mission PCAET</a>
+    <div class="detail-offre-collectivite"><a href="#">CA Sud Sainte Baume</a>
+    <span class="text-secondary">{dept}</span></div></div>"""
+    html = card.format(cat="A", dept="Var") + card.format(cat="C", dept="Var") + card.format(cat="A", dept="Vendée")
+    out = p.parse_emploi_territorial(html)
+    assert len(out) == 1 and "PACA" in out[0]["location"] and "catégorie A" in out[0]["hint"]
+
+
+def test_impactpool():
+    card = """<div class="job"><a href="/jobs/{i}"><h3>{t}</h3><div type="bodyEmphasis">{o}</div>
+    <div type="bodyEmphasis">{l}</div><div type="bodyEmphasis">{g}</div></a></div>"""
+    rows = [(1, "Climate Policy Officer", "UNEP", "Paris", "P-3"), (2, "Climate Adviser", "UNFPA", "Bangkok", "P-3"),
+            (3, "Climate Adviser", "UNEP", "Paris", "P-5"), (4, "Analyst", "GCF - Green Climate Fund", "Central", "F")]
+    out = p.parse_impactpool("".join(card.format(i=i, t=t, o=o, l=l, g=g) for i, t, o, l, g in rows))
+    assert [j["url"][-1] for j in out] == ["1", "4"]
+
+
+def test_flux_emploi_environnement():
+    xml = """<rss><channel><item><title>Chargeteacute; de mission climat</title>
+    <link>https://www.emploi-environnement.com/offre/x-1.html#xtor=RSS-77</link>
+    <description>ARTELIA - Un poste</description><region>Provence-Alpes-Côte d'Azur</region></item></channel></rss>"""
+    out = p.parse_emploi_environnement(xml)
+    assert out[0]["title"] == "Chargé de mission climat" and out[0]["company"] == "ARTELIA"
+    assert out[0]["url"].endswith("x-1.html")
+
+
+def test_ats_ecarte_les_lieux_hors_europe():
+    data = {"jobs": [{"title": "Climate advisor", "location": loc, "jobUrl": "u" + loc, "isRemote": True}
+                     for loc in ("London", "Mexico City", "Remote, United States", "Remote")]}
+    assert [j["location"] for j in p.parse_ats("ashby", "W", data)] == ["London (Remote)", "Remote"]
+
+
+def test_texte_json_ld():
+    html = """<script type="application/ld+json">{"@graph":[{"@type":"JobPosting",
+    "description":"&lt;p&gt;Piloter le PCAET&lt;/p&gt;"}]}</script>"""
+    assert p.extract_job_text(html) == "Piloter le PCAET"
+
+
+def test_alerte_mail():
+    html = """<table><tr><td><a href="https://t.apec.fr/1"><b>Consultant climat senior F/H</b></a>
+    <p>Carbone 4</p><p>Paris 09 - 75</p><a href="https://t.apec.fr/1b">Voir l'offre</a></td></tr>
+    <tr><td><a href="https://t.apec.fr/2">Chef de projet décarbonation</a><p>Ortec</p><p>Marseille</p></td></tr>
+    <tr><td><a href="https://t.apec.fr/x">Gérer mes alertes</a> <a href="https://t.apec.fr/y">Se désabonner ici</a>
+    </td></tr></table>"""
+    out = p.parse_alert_email(html, "APEC")
+    assert [j["title"] for j in out] == ["Consultant climat senior F/H", "Chef de projet décarbonation"]
+
+
+def test_expediteurs_alertes():
+    assert p.alert_sender("Apec <offres@diffusion.apec.fr>") == "APEC"
+    assert p.alert_sender("Faux <x@apec.fr.evil.com>") is None
+    assert p.alert_sender("Faux <x@notapec.fr>") is None
