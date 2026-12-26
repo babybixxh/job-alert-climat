@@ -265,17 +265,21 @@ def test_un_seul_mail_par_jour_vers_9h():
     import horaire as h
     from datetime import datetime
     at = lambda hh, mm, d=26: datetime(2026, 12, d, hh, mm, tzinfo=h.PARIS)
-    assert h.decide(at(6, 0), {}) == (False, 0)            # trop tôt
-    assert h.decide(at(7, 45), {}) == (True, 3600)         # attend 8 h 45
-    assert h.decide(at(13, 0), {}) == (True, 0)            # en retard : tout de suite
+    assert h.decide(at(3, 22), {}) == ("recherche", 5 * 3600 + 23 * 60)  # réveil réel du 26/12
+    assert h.decide(at(0, 15), {}) == ("relais", 3 * 3600)
+    assert h.decide(at(13, 0), {}) == ("recherche", 0)     # en retard : tout de suite
+    assert h.decide(at(23, 11), {}) == ("rien", 0)         # trop tard pour aujourd'hui
     sent = {"date": "2026-12-26", "tries": 1, "sent": True}
-    assert h.decide(at(9, 30), sent) == (False, 0)         # déjà envoyé
-    assert h.decide(at(8, 0, 27), sent)[0]                 # le lendemain, on repart
+    assert h.decide(at(9, 30), sent) == ("rien", 0)
+    assert h.decide(at(3, 30, 27), sent)[0] == "recherche"  # le lendemain, on repart
+    assert h.decide(at(3, 30), {"paused": True}) == ("recherche", 0)  # pause : pas d'attente
+    for hh in range(24):  # aucune attente ne dépasse la limite de 6 h d'un job
+        assert all(h.decide(at(hh, m), {})[1] <= 5.6 * 3600 for m in (0, 15, 30, 59))
     state = {}
     for _ in range(h.MAX_TRIES):
-        assert h.decide(at(10, 0), state)[0]
+        assert not h.is_done(at(10, 0), state)
         state = h.register_try(at(10, 0), state)
-    assert not h.decide(at(10, 0), state)[0]               # panne : on s'arrête
+    assert h.is_done(at(10, 0), state)                     # panne : on s'arrête
 
 
 def test_mail_manuel_tot_ne_remplace_pas_celui_du_matin(tmp_path, monkeypatch):
@@ -290,12 +294,12 @@ def test_mail_manuel_tot_ne_remplace_pas_celui_du_matin(tmp_path, monkeypatch):
 
 def test_pause_et_recap(monkeypatch):
     import horaire as h
-    monkeypatch.setenv("GITHUB_EVENT_NAME", "schedule")
+    monkeypatch.setenv("AUTO", "1")
     assert h.should_mail({}) and not h.should_mail({"paused": True})
     from datetime import datetime
     kept = h.register_try(datetime(2026, 12, 26, 9, 0, tzinfo=h.PARIS), {"paused": True, "last_mail": "x"})
     assert kept["paused"] and kept["last_mail"] == "x"
-    monkeypatch.setenv("GITHUB_EVENT_NAME", "workflow_dispatch")
+    monkeypatch.setenv("AUTO", "")
     assert h.should_mail({"paused": True})
 
 
@@ -325,14 +329,14 @@ def test_parcours_complet_pause_puis_recap(tmp_path, monkeypatch):
     offer = lambda t: job(t, t + " SA", "Marseille", score=90)
     h.save_state({"paused": True, "last_mail": "2026-12-25T11:31+01:00"})
 
-    monkeypatch.setenv("GITHUB_EVENT_NAME", "schedule")
+    monkeypatch.setenv("AUTO", "1")
     found[:] = [offer("Consultant climat Alpha")]
     s.main()
     found[:] = [offer("Consultant climat Beta")]
     s.main()
     assert mails == [] and pings == [["Consultant climat Alpha"], ["Consultant climat Beta"]]
 
-    monkeypatch.setenv("GITHUB_EVENT_NAME", "workflow_dispatch")
+    monkeypatch.setenv("AUTO", "")
     s.main()
     assert "Alpha" in mails[0] and "Beta" in mails[0] and "25/12 à 11 h 31" in mails[0]
     assert "peut-être retirée" in mails[0] and pings[-1] == []

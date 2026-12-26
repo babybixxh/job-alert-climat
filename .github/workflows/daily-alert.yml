@@ -1,21 +1,25 @@
 name: Daily Job Alert
 
 on:
-  schedule:
-    # Réveils fréquents car GitHub les lance avec des heures de retard :
-    # horaire.py n'en retient qu'un par jour, pour un mail vers 9 h (Paris).
-    - cron: '13,43 * * * *'
+  # Lancé chaque matin par reveil.yml, ou à la main (envoie alors toujours le mail).
   workflow_dispatch:
     inputs:
       dry_run:
         description: "Essai à blanc : pas de mail ni de notification"
         type: boolean
         default: false
+      auto:
+        description: "Réservé au réveil automatique"
+        type: boolean
+        default: false
+
+env:
+  AUTO: ${{ inputs.auto && '1' || '' }}
 
 jobs:
   run-scraper:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 60
     concurrency:
       group: alerte-emploi
       cancel-in-progress: false
@@ -28,13 +32,9 @@ jobs:
         with:
           ref: ${{ github.ref_name }}  # dernier état, pas celui du déclenchement
 
-      - name: Est-ce l'heure ?
+      - name: Pas déjà envoyé aujourd'hui ?
         id: heure
         run: python3 horaire.py >> "$GITHUB_OUTPUT"
-
-      - name: Attendre l'heure de la recherche
-        if: steps.heure.outputs.go && steps.heure.outputs.wait != '0'
-        run: sleep ${{ steps.heure.outputs.wait }}
 
       - name: Set up Python
         if: steps.heure.outputs.go

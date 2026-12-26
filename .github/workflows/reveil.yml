@@ -1,0 +1,57 @@
+name: Réveil
+
+# Fait partir le mail vers 9 h (Paris) malgré les retards de GitHub : voir horaire.py.
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+    inputs:
+      essai:
+        description: "Tester la chaîne sans attendre : relais ou recherche"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  reveil:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      REF: ${{ github.ref_name }}
+      ESSAI: ${{ inputs.essai }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Que faire ?
+        id: quoi
+        run: |
+          python3 horaire.py reveil > sortie.txt
+          # Un réveil plus ancien attend déjà : inutile d'être deux (sauf s'il passe le relais).
+          deja=$(gh api "repos/$REPO/actions/workflows/reveil.yml/runs?status=in_progress&per_page=50" \
+                 --jq "[.workflow_runs[] | select(.id < $GITHUB_RUN_ID)] | length")
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$deja" != "0" ]; then
+            echo "Un autre réveil attend déjà." >&2
+            echo "action=rien" > sortie.txt
+          fi
+          cat sortie.txt >> "$GITHUB_OUTPUT"
+
+      - name: Attendre
+        if: steps.quoi.outputs.action != 'rien'
+        run: sleep ${{ steps.quoi.outputs.wait }}
+
+      - name: Passer le relais
+        if: steps.quoi.outputs.action == 'relais'
+        run: |
+          suite=""; if [ -n "$ESSAI" ]; then suite="recherche"; fi
+          gh api -X POST "repos/$REPO/actions/workflows/reveil.yml/dispatches" -f ref="$REF" -f "inputs[essai]=$suite"
+
+      - name: Lancer la recherche
+        if: steps.quoi.outputs.action == 'recherche'
+        run: gh api -X POST "repos/$REPO/actions/workflows/daily-alert.yml/dispatches" -f ref="$REF" -F "inputs[auto]=true"
