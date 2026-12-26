@@ -13,7 +13,16 @@
     "reason": "Rôle hybride conseil et suivi client chez Greenly : empreinte carbone, objectifs de réduction, trajectoires net zéro et onboarding plateforme.",
     "alert": "",
     "remote": "partiel",
-    "is_new": false
+    "is_new": false,
+    "pay": {
+      "lo": 42.0,
+      "hi": 52.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://fr.linkedin.com/jobs/view/ing%C3%A9nieur-projet-environnement-ferroviaire-h-f-13-at-ortec-group-4408245235",
@@ -28,7 +37,16 @@
     "reason": "Environnement de projets ferroviaires à Martigues : écoconception et bilan carbone, mais très réglementaire et technique, expérience ferroviaire souhaitée.",
     "alert": "",
     "remote": "partiel",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 38.0,
+      "hi": 46.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://fr.linkedin.com/jobs/view/senior-regenerative-agriculture-manager-m-f-at-givaudan-4504803156",
@@ -38,12 +56,22 @@
     "url": "https://fr.linkedin.com/jobs/view/senior-regenerative-agriculture-manager-m-f-at-givaudan-4504803156",
     "description": "",
     "source": "LinkedIn",
+    "hint": "Affiché « à distance » sur LinkedIn (à confirmer dans l'annonce)",
     "borderline": true,
     "score": 68,
     "reason": "Stratégie d'agriculture régénérative des filières Givaudan (MRV, scope 3, data) à Avignon ; expertise agronomique solide exigée.",
     "alert": "",
     "remote": "partiel",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 65.0,
+      "hi": 80.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://fr.linkedin.com/jobs/view/programme-officer-%E2%80%93-carbon-markets-policy-and-market-transitions-at-oecd-ocde-4504923169",
@@ -59,7 +87,16 @@
     "reason": "Marchés carbone, article 6, politiques climat et analyse quantitative à l'OCDE/AIE ; 4 à 7 ans d'expérience demandés.",
     "alert": "",
     "remote": "inconnu",
-    "is_new": false
+    "is_new": false,
+    "pay": {
+      "lo": 65.0,
+      "hi": 80.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "€"
+    }
   },
   {
     "id": "https://fr.linkedin.com/jobs/view/appui-valorisation-carbone-animation-dispositif-info-contribution-carbone-h-f-at-geres-4505109470",
@@ -74,7 +111,16 @@
     "reason": "Animation du dispositif Info Contribution Carbone et appui d'expertise au Geres, à Aubagne ; séniorité à confirmer.",
     "alert": "Séniorité et contrat à vérifier",
     "remote": "inconnu",
-    "is_new": false
+    "is_new": false,
+    "pay": {
+      "lo": 30.0,
+      "hi": 36.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://fr.linkedin.com/jobs/view/animation-d-une-communaute-sur-l-adaptation-de-l-habitat-a-la-chaleur-extreme-at-geres-4505122103",
@@ -89,7 +135,16 @@
     "reason": "Communauté et protocole de suivi-évaluation sur l'adaptation de l'habitat à la chaleur extrême (Bénin, Maroc), au Geres à Aubagne.",
     "alert": "Contrat et séniorité à vérifier",
     "remote": "inconnu",
-    "is_new": false
+    "is_new": false,
+    "pay": {
+      "lo": 30.0,
+      "hi": 37.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "217WDBF",
@@ -104,7 +159,16 @@
     "reason": "Stratégie climat et bilan carbone d'une commune, mais large part de patrimoine bâti, espaces verts et encadrement technique.",
     "alert": "",
     "remote": "inconnu",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 40.0,
+      "hi": 50.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "9805847",
@@ -119,41 +183,16 @@
     "reason": "Stratégie énergie-climat auprès de collectivités de l'Est parisien (atténuation et adaptation) au sein d'une agence locale.",
     "alert": "",
     "remote": "inconnu",
-    "is_new": false
-  },
-  {
-    "id": "6010080694",
-    "title": "Consultant senior Industrie - Energie et carbone (CDI) - HF",
-    "company": "GreenFlex",
-    "location": "9ème Arrondissement, Paris",
-    "url": "https://www.adzuna.fr/details/6010080694?utm_medium=api&utm_source=ae8a5ffa",
-    "description": "GreenFlex accompagne depuis plus de 15 ans ses clients industriels sur leur performance carbone et énergie, avec une approche intégrée allant de la st...",
-    "salary": "45 k€ – 50 k€",
-    "date": "2026-12-18T20:30:32Z",
-    "source": "Adzuna",
-    "borderline": false,
-    "score": 86,
-    "reason": "Conseil senior en décarbonation industrielle (dont agroalimentaire) : études techniques, économiques et stratégiques énergie-carbone.",
-    "alert": "",
-    "remote": "inconnu",
-    "is_new": false
-  },
-  {
-    "id": "6019323555",
-    "title": "Gestionnaire données environnementales F/H (CDI)",
-    "company": "GAZOCEAN",
-    "location": "Allauch, Marseille",
-    "url": "https://www.adzuna.fr/land/ad/6019323555?se=OlkS9U0A8hG9T98GgRMdPQ&utm_medium=api&utm_source=ae8a5ffa&v=836102273DA6352DAFC78EE8898A36C34B87E5B7",
-    "description": "GAZOCEAN, compagnie maritime spécialisée dans le transport de Gaz Liquéfiés (GNL/GPL), arme une flotte de navires et valorise son expertise en proposa...",
-    "salary": "",
-    "date": "2026-12-24T05:54:19Z",
-    "source": "Adzuna",
-    "borderline": true,
-    "score": 45,
-    "reason": "Suivi et analyse de la performance environnementale d'une flotte de méthaniers près de Marseille ; niveau et angle climat à vérifier.",
-    "alert": "Secteur gaz (GNL/GPL)",
-    "remote": "inconnu",
-    "is_new": false
+    "is_new": false,
+    "pay": {
+      "lo": 36.0,
+      "hi": 44.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://fr.linkedin.com/jobs/view/environmental-performance-manager-h-f-x-at-bel-4503105625",
@@ -168,7 +207,16 @@
     "reason": "Réduction de l'empreinte environnementale des usines de Bel (KPI, données, coordination) : agro et data, mais angle carbone peu explicite.",
     "alert": "",
     "remote": "inconnu",
-    "is_new": false
+    "is_new": false,
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "217KQZJ",
@@ -183,7 +231,16 @@
     "reason": "AMO environnement à Marseille pour des projets ferroviaires : surtout procédures réglementaires et études d'impact, peu de climat.",
     "alert": "5 à 10 ans en environnement réglementaire demandés",
     "remote": "partiel",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 45.0,
+      "hi": 50.0,
+      "unit": "an",
+      "stated": true,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://it.linkedin.com/jobs/view/12839-mid-level-impact-modeller-%E2%80%93-climate-risks-energy-systems-and-socio-economic-resilience-at-cmcc-foundation-centro-euro-mediterraneo-sui-cambiamenti-climatici-4444400323",
@@ -199,7 +256,16 @@
     "reason": "Modélisation des impacts climatiques, de l'adaptation et de la résilience dans un centre de recherche reconnu : cœur de cible, mais profil très recherche.",
     "alert": "Milan ; doctorat possiblement attendu, à vérifier",
     "remote": "inconnu",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 34.0,
+      "hi": 42.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://recrutement.ademe.fr/offre-de-emploi/emploi-charge-e-de-portefeuille-projets-f-h_4906.aspx",
@@ -214,23 +280,16 @@
     "reason": "Portefeuille de projets à l'ADEME, agence ciblée ; texte indisponible, thématique et niveau à vérifier.",
     "alert": "Annonce indisponible",
     "remote": "inconnu",
-    "is_new": false
-  },
-  {
-    "id": "6018609402",
-    "title": "Chef-fe de projet « transition écologique »",
-    "company": "CEREMA",
-    "location": "France",
-    "url": "https://www.adzuna.fr/details/6018609402?utm_medium=api&utm_source=ae8a5ffa",
-    "description": "Vos missions en quelques mots Missions : Rattaché-e au-à la Directeur-trice Adjoint-e, le-la chef-fe de projet pilote, ou participe à des projets, tra...",
-    "source": "Adzuna",
-    "company_watch": true,
-    "borderline": true,
-    "score": 65,
-    "reason": "Projets transversaux de transition écologique, énergétique et littorale au Cerema, avec stratégie et plans d'action.",
-    "alert": "Lieu non précisé",
-    "remote": "inconnu",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 39.0,
+      "hi": 47.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://choisirleservicepublic.gouv.fr/offre-emploi/chef-de-projet-eau-et-climat---sm-du-bassin-des-sorgues-reference-O084261123000116/",
@@ -246,7 +305,16 @@
     "reason": "Actions d'adaptation climatique (eau, inondations) dans le Vaucluse ; expérience en hydraulique, aménagement ou génie civil attendue.",
     "alert": "Profil hydraulique/génie civil attendu",
     "remote": "partiel",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 36.0,
+      "hi": 44.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://choisirleservicepublic.gouv.fr/offre-emploi/ingenieure-energie-et-performance-du-patrimoine-immobilier-energy-manager-reference-2026-2405701/",
@@ -261,7 +329,17 @@
     "reason": "Performance énergétique du patrimoine de Centrale Méditerranée à Marseille : analyse des consommations, plans d'action et pilotage d'études.",
     "alert": "À partir de 31 k€ brut",
     "remote": "partiel",
-    "is_new": false
+    "is_new": false,
+    "pay": {
+      "lo": 31.0,
+      "hi": 31.0,
+      "unit": "an",
+      "stated": true,
+      "low_conf": false,
+      "net": false,
+      "cur": "€",
+      "from_only": true
+    }
   },
   {
     "id": "sr-OECD-744000168755800",
@@ -278,7 +356,16 @@
     "reason": "Coordination du secrétariat cuisson propre lié à l'IEA à Paris : gouvernance, partenariats et ateliers, peu d'analyse climat.",
     "alert": "",
     "remote": "inconnu",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 65.0,
+      "hi": 80.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "€"
+    }
   },
   {
     "id": "https://unjobs.org/vacancies/1771950780116",
@@ -293,7 +380,16 @@
     "reason": "Évaluation à mi-parcours d'un projet de résilience environnementale aux Caraïbes ; texte indisponible.",
     "alert": "Appel à consultant / freelance",
     "remote": "inconnu",
-    "is_new": false
+    "is_new": false,
+    "pay": {
+      "lo": 0.45,
+      "hi": 0.6,
+      "unit": "jour",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "$"
+    }
   },
   {
     "id": "https://jobs.gusto.com/postings/conservation-x-labs-inc-program-manager-perfect-protein-prize-6-month-term-1f629be7-5390-46b7-a1d9-da0344854449",
@@ -325,23 +421,16 @@
     "reason": "Coordonne et suit le PCAET et la politique d'adaptation et d'atténuation d'une agglo entre Marseille et Toulon ; poste de catégorie A.",
     "alert": "La Cadière (Var), possiblement excentré ; prise de poste 01/",
     "remote": "partiel",
-    "is_new": true
-  },
-  {
-    "id": "https://www.emploi-territorial.fr/offre/o013261124000252-charge-e-mission-resilience-pratiques-rizicoles",
-    "title": "Chargé(e) de mission résilience des pratiques rizicoles",
-    "company": "SYNDICAT MIXTE DE GESTION DU PARC NATUREL RÉGIONAL DE CAMARGUE",
-    "location": "Bouches-du-Rhône — PACA",
-    "url": "https://www.emploi-territorial.fr/offre/o013261124000252-charge-e-mission-resilience-pratiques-rizicoles",
-    "description": "",
-    "source": "Emploi-Territorial",
-    "hint": "Fonction publique territoriale, catégorie A",
-    "borderline": true,
-    "score": 65,
-    "reason": "Résilience climatique et agroécologie de la filière riz en Camargue : croisement agro-climat, mais avec une forte composante locale et terrain.",
-    "alert": "Contrat de projet 24 mois ; déplacements fréquents ; salaire",
-    "remote": "partiel",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 37.0,
+      "hi": 46.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://www.impactpool.org/jobs/1253058",
@@ -357,7 +446,16 @@
     "reason": "Mobilise la finance climat pour le Lesotho (pipeline, bailleurs, propositions) depuis le domicile ; 5 ans et connaissance des fonds climat demandés.",
     "alert": "Consultance retainer ; déplacements possibles",
     "remote": "complet",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 0.35,
+      "hi": 0.45,
+      "unit": "jour",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "$"
+    }
   },
   {
     "id": "https://www.impactpool.org/jobs/1255022",
@@ -373,7 +471,16 @@
     "reason": "Appuie le Bénin sur la CDN 3.0 : financements, structuration de projets, marchés carbone, politiques climat ; en français et depuis le domicile.",
     "alert": "Consultance retainer ; expérience au Bénin souhaitée ; limit",
     "remote": "complet",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 0.3,
+      "hi": 0.4,
+      "unit": "jour",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "$"
+    }
   },
   {
     "id": "https://www.impactpool.org/jobs/1253113",
@@ -389,7 +496,41 @@
     "reason": "Système d'alerte précoce face aux aléas climatiques en Ouganda, poste home-based ; risque physique ciblé, mais 5 ans en alerte précoce exigés.",
     "alert": "Consultance ; 5 ans alerte précoce exigés",
     "remote": "complet",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 5.5,
+      "hi": 7.0,
+      "unit": "mois",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "$"
+    }
+  },
+  {
+    "id": "https://www.impactpool.org/jobs/1254938",
+    "title": "Project Associate / Researcher",
+    "company": "UNEP - United Nations Environment Programme",
+    "location": "Remote | Geneva",
+    "url": "https://www.impactpool.org/jobs/1254938",
+    "description": "",
+    "source": "Impactpool",
+    "hint": "CON",
+    "borderline": true,
+    "score": 55,
+    "reason": "Consultance UNEP à domicile : gouvernance environnementale et transition résiliente au climat, mais profil droit et politiques en pays en développement attendu.",
+    "alert": "Consultant, 11 mois, clôture 30/12",
+    "remote": "complet",
+    "is_new": false,
+    "pay": {
+      "lo": 4.8,
+      "hi": 6.0,
+      "unit": "mois",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "$"
+    }
   },
   {
     "id": "https://himalayas.app/companies/clean-air-task-force/jobs/program-associate-superhot-rock-geothermal?utm_source=api",
@@ -423,7 +564,16 @@
     "reason": "Conseil senior en stratégies ESG et transformation pour banques et assurances ; cabinet reconnu, mais angle climat peu marqué (CSRD, SFDR).",
     "alert": "ESG plus que climat",
     "remote": "inconnu",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://climate.jobs/company/relae/scientific-project-reviewers",
@@ -440,7 +590,7 @@
     "reason": "Due diligence de projets d'élimination et de réduction du CO2 selon six critères de qualité, avec des scientifiques seniors.",
     "alert": "Annonce très courte : 100 % distance et statut à confirmer",
     "remote": "inconnu",
-    "is_new": true
+    "is_new": false
   },
   {
     "id": "https://climate.jobs/company/rexel/senior-climate-officer",
@@ -457,7 +607,16 @@
     "reason": "Déploie la stratégie climat de Rexel dans les pays : feuilles de route de décarbonation, suivi de performance et outils carbone.",
     "alert": "",
     "remote": "inconnu",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://jobs.ashbyhq.com/klim/3eb92881-ead4-4c0f-ad57-dd73b20f312a",
@@ -473,7 +632,16 @@
     "reason": "Pilote la certification de crédits carbone agricoles (MRV, GHG, ISO 14064, Verra) chez Klim : cœur de cible agro x climat.",
     "alert": "Télétravail UE à confirmer (hybride)",
     "remote": "partiel",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
     "id": "https://jobs.ashbyhq.com/klim/1ababf33-f20c-4d3e-8c85-9a61dddb01cd",
@@ -489,22 +657,65 @@
     "reason": "Customer success sur des programmes d'agriculture régénérative pour grands groupes agroalimentaires (4-8 ans), avec une forte part commerciale.",
     "alert": "Forte composante commerciale ; télétravail UE à confirmer",
     "remote": "partiel",
-    "is_new": true
+    "is_new": false,
+    "pay": {
+      "lo": 60.0,
+      "hi": 75.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
   },
   {
-    "id": "https://www.impactpool.org/jobs/1254981",
-    "title": "Project Associate / Researcher",
-    "company": "UNEP - United Nations Environment Programme",
-    "location": "Remote | Geneva",
-    "url": "https://www.impactpool.org/jobs/1254981",
+    "id": "https://nl.linkedin.com/jobs/view/sustainability-advisor-%E2%80%94-carbon-climate-amsterdam-at-apex-group-ltd-4488924349",
+    "title": "Sustainability Advisor — Carbon & Climate, Amsterdam",
+    "company": "Apex Group Ltd",
+    "location": "Amstelveen, Hollande Septentrionale, Pays-Bas",
+    "url": "https://nl.linkedin.com/jobs/view/sustainability-advisor-%E2%80%94-carbon-climate-amsterdam-at-apex-group-ltd-4488924349",
     "description": "",
-    "source": "Impactpool",
-    "hint": "CON",
+    "source": "LinkedIn",
+    "hint": "Affiché « à distance » sur LinkedIn (à confirmer dans l'annonce)",
     "borderline": true,
-    "score": 55,
-    "reason": "Consultance UNEP à domicile : gouvernance environnementale et transition résiliente au climat, mais profil droit et politiques en pays en développement attendu.",
-    "alert": "Consultant, 11 mois, clôture 30/12",
-    "remote": "complet",
-    "is_new": true
+    "score": 45,
+    "reason": "Intitulé de conseil carbone et climat adapté, mais annonce indisponible et poste affiché à Amsterdam : télétravail depuis la France à vérifier.",
+    "alert": "Amsterdam, à distance à confirmer",
+    "remote": "inconnu",
+    "is_new": true,
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    }
+  },
+  {
+    "id": "6018592682",
+    "title": "Référent-e technique Gestion intégrée de l'espace public",
+    "company": "CEREMA",
+    "location": "France",
+    "url": "https://www.adzuna.fr/details/6018592682?utm_medium=api&utm_source=ae8a5ffa",
+    "description": "Vos missions en quelques mots Votre mission consiste à piloter des projets pluridisciplinaires sur la conception et la gestion intégrée des espaces pu...",
+    "source": "Adzuna",
+    "company_watch": true,
+    "borderline": true,
+    "score": 45,
+    "reason": "Pilotage de projets nationaux au CEREMA sur la résilience des espaces publics ; angle adaptation réel mais surtout aménagement technique.",
+    "alert": "",
+    "remote": "inconnu",
+    "is_new": true,
+    "pay": {
+      "lo": 38.0,
+      "hi": 48.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    }
   }
 ]

@@ -314,5 +314,66 @@
       "cur": "€"
     },
     "v": 1
+  },
+  "chargé.e de missions amo conseil environnement - marseille (cdi) (h/f)|arep": {
+    "pay": {
+      "lo": 45.0,
+      "hi": 50.0,
+      "unit": "an",
+      "stated": true,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "ingénieur(e) énergie et performance du patrimoine immobilier (energy manager)|fonction publique": {
+    "pay": {
+      "lo": 31.0,
+      "hi": 31.0,
+      "unit": "an",
+      "stated": true,
+      "low_conf": false,
+      "net": false,
+      "cur": "€",
+      "from_only": true
+    },
+    "v": 1
+  },
+  "sustainability advisor — carbon & climate, amsterdam|apex group ltd": {
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "référent-e technique gestion intégrée de l'espace public|cerema": {
+    "pay": {
+      "lo": 38.0,
+      "hi": 48.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "ingénieur gestion de projet h/f (cdi)|parlym": {
+    "pay": {
+      "lo": 40.0,
+      "hi": 50.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
   }
 }
