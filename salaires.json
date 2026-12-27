@@ -375,5 +375,41 @@
       "cur": "€"
     },
     "v": 1
+  },
+  "kering analyste spécialiste décarbonation h/f|kering": {
+    "pay": {
+      "lo": 45.0,
+      "hi": 55.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "responsable d'études risques littoraux|cerema": {
+    "pay": {
+      "lo": 35.0,
+      "hi": 43.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "ingénieur·e de recherche en modélisation du climat urbain|cerema": {
+    "pay": {
+      "lo": 32.0,
+      "hi": 40.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
   }
 }
