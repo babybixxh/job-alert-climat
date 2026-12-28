@@ -6458,10 +6458,8 @@
   },
   "consultant(e) senior à manager – stratégie data – aix-en-provence|sopra steria next": {
     "keep": false,
-    "reason": "Stratégie Data sans lien climat.",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "pmo @exalt provence 🌞|exalt": {
     "keep": false,
@@ -6743,10 +6741,14 @@
   },
   "conducteur d'installation h/f|terrena": {
     "keep": false,
-    "reason": "Conducteur d'installation, poste usine/terrain",
+    "reason": "Conduite et réglage d'une installation industrielle : poste opérateur sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "alert": "Saisonnier",
+    "remote": "non",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "mécanicien chariots sédentaire (f/h)|terrena": {
     "keep": false,
@@ -8862,10 +8864,8 @@
   },
   "team leader it h/f|spie ics": {
     "keep": false,
-    "reason": "Poste IT pur (Team Leader IT), hors scope climat/décarbonation",
-    "borderline": false,
-    "score": 0,
-    "v": 10
+    "triage": true,
+    "v": 12
   },
   "expert courant faible/sûreté f/h|idex": {
     "keep": false,
@@ -12719,13 +12719,13 @@
   },
   "ingénieur d’affaires – services à l’environnement - international h/f|ortec group": {
     "keep": false,
-    "reason": "Ingénieur d'affaires en services à l'environnement : intitulé commercial, sans angle climat ou stratégie identifiable.",
+    "reason": "Chargé d'affaires opérationnel et terrain (déchets, dépollution, nettoyage industriel), profil débutant.",
     "borderline": false,
     "score": 0,
     "alert": "",
     "remote": "inconnu",
-    "read": false,
-    "tries": 1,
+    "read": true,
+    "tries": 2,
     "v": 12
   },
   "ingénieur process waste to energy - h/f|l'usine nouvelle": {
@@ -13311,10 +13311,14 @@
   },
   "ingénieur stagiaire mobilité, planification & economie des transports (h/f)|setec international": {
     "keep": false,
-    "reason": "Offre de stage, hors séniorité",
+    "reason": "Stage en mobilité et économie des transports.",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "alert": "Stage",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "gynécologue - paris (75) f/h|dn8 solutions ltd": {
     "keep": false,
@@ -16490,10 +16494,14 @@
   },
   "conseiller laitier h/f|sodiaal": {
     "keep": false,
-    "reason": "Conseiller laitier terrain, poste commercial/technique de terrain",
+    "reason": "Conseil en élevage laitier sur le terrain dans l'Yonne et les départements voisins, sans dimension climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "stagiaire performance - projet matieres h/f|sodiaal": {
     "keep": false,
@@ -17404,10 +17412,14 @@
   },
   "stagiaire sécurité environnement h/f|groupe savencia": {
     "keep": false,
-    "reason": "Stage sécurité environnement, hors profil (stage, HSE terrain)",
+    "reason": "Stage de 6 mois en sécurité-environnement sur site industriel en Charente.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "Stage",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable contrôle de gestion h/f/x - cdi|sodiaal": {
     "keep": false,
@@ -18223,10 +18235,14 @@
   },
   "conseiller en transition énergétique et écologique en santé f/h|dgafp": {
     "keep": false,
-    "reason": "Poste en hôpital (AP-HP) à Paris, transition énergétique en santé : plutôt interne/gestion, pas conseil/stratégie climat senior ni décarbonation en entreprise",
+    "reason": "Pilotage de la performance énergétique de bâtiments hospitaliers (travaux et exploitation), hors conseil ou stratégie climat.",
     "borderline": false,
     "score": 0,
-    "v": 10
+    "alert": "",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "responsable de structure d’éducation à l’environnement littoral et marin - commune de marseille|fonction publique territoriale": {
     "keep": false,
@@ -18887,10 +18903,14 @@
   },
   "consultant sénior en stratégie et transformation - secteur energie h/f|inetum": {
     "keep": true,
-    "reason": "Consultant senior stratégie et transformation secteur énergie ; lien transition énergétique probable mais hors IDF central et pas explicitement climat",
+    "reason": "Conseil Energy & Utilities (3-6 ans demandés) incluant la décarbonation, mais aussi marchés, relation client, data et IA.",
     "borderline": true,
-    "score": 55,
-    "v": 11
+    "score": 50,
+    "alert": "Saint-Ouen-l'Aumône, télétravail à confirmer",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "chargé d'études environnementales|oasiis": {
     "keep": false,
@@ -19347,10 +19367,14 @@
   },
   "consultant ict - cdi h/f|wtw": {
     "keep": false,
-    "reason": "Tarification assurance non-vie classique, sans dimension climat explicite",
+    "reason": "Tarification en assurance non-vie, sans lien avec le climat.",
     "borderline": false,
     "score": 0,
-    "v": 11
+    "alert": "",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
   },
   "gardien d'immeubles h/f|icf habitat": {
     "keep": false,
@@ -25907,6 +25931,247 @@
     "borderline": false,
     "score": 0,
     "alert": "",
+    "remote": "partiel",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "médecin généraliste h/f|keyman": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "éducateur spécialisé / chargé d'insertion (h/f) - ime le bel air|la sauvegarde des yvelines": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "#et22a business analyst - design integration process (dip) 3dexp (m/f)|airbus helicopters": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "responsable erp & applications métiers h/f|calyxia | certified b corp": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargée / chargé d'opérations - métropole aix-marseille-provence (recrutements)|fonction publique territoriale": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "consultant(e) middle office titrisation h/f|quanteam": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chargé qse h/f|nge - btp": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "chef de projet process senior h/f|boccard": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior forward deployed engineer|camunda": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior value engineer - public sector|celonis": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior presales and solution consultant - polizei / bundeswehr|celonis": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior management & technology consultant (ai-focus) - polizei / bundeswehr|celonis": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "senior digital transformation & process optimisation consultant - polizei / bundeswehr|celonis": {
+    "keep": false,
+    "triage": true,
+    "v": 12
+  },
+  "business analyst finance - secteur energie|quadratic": {
+    "keep": false,
+    "reason": "Business analyst sur les processus finance du secteur énergie, sans mission climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "diagnostiqueur en efficacité energétique (f-h-x)|bureau veritas": {
+    "keep": false,
+    "reason": "Intitulé de diagnostiqueur en efficacité énergétique, poste de terrain technique ; texte indisponible.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "remote": "inconnu",
+    "read": false,
+    "tries": 1,
+    "v": 12
+  },
+  "formation certifiante maîtriser les outils de la transition écologique h/f|escp extension": {
+    "keep": false,
+    "reason": "Formation certifiante et non offre d'emploi.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "cadre supérieur de santé en coordination logistique et environnementale f/h|hôpital pitie salpetriere": {
+    "keep": false,
+    "reason": "Poste de cadre de santé en coordination logistique hospitalière, hors profil.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "programme manager – partnerships, capacity building and knowledge exchange|oecd-ocde": {
+    "keep": true,
+    "reason": "Secrétariat de la Clean Cooking Alliance (IEA/OCDE) : gouvernance, partenariats et réunions ministérielles sur la cuisson propre.",
+    "borderline": true,
+    "score": 55,
+    "alert": "",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chef.fe de groupe systèmes ferroviaires (h/f)|wsp group": {
+    "keep": false,
+    "reason": "Chef de groupe en ingénierie des systèmes ferroviaires, hors conseil climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "conducteur de machines h/f|bonduelle": {
+    "keep": false,
+    "reason": "Conducteur de machines en atelier de production.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "remote": "non",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "vsc participer à la protection des milieux naturels h/f|brgm": {
+    "keep": false,
+    "reason": "Volontariat (VSC) au BRGM Martinique, exclu quel que soit le sujet des risques naturels.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Volontariat",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "consultant confirmé & senior – paris & lyon|sideby": {
+    "keep": false,
+    "reason": "Conseil en transformation ERP, SI et organisation, sans mission climat ou durabilité.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé de recherche d'instruction et de suivi des dossiers de financements h/f|syndicat intercommunal pour le gaz et l'": {
+    "keep": false,
+    "reason": "Recherche de subventions et instruction de dossiers pour bornes de recharge, 1 an demandé : pas un poste de stratégie climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "responsable transformation citoyenne périmètre bdd et filiales h/f|la banque postale": {
+    "keep": false,
+    "reason": "Pilotage de feuilles de route ESG et d'engagement citoyen en banque à Paris : RSE large, sans dominante climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "",
+    "remote": "partiel",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior consultant|icf": {
+    "keep": true,
+    "reason": "Conseil en politiques climat UE (Innovation Fund, net zéro) ; 5 ans en politique climat européenne demandés.",
+    "borderline": true,
+    "score": 55,
+    "alert": "Bruxelles, Espagne ou Londres ; télétravail à confirmer",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior consultant natcat-modeller (m/w/d) – naturgefahrenrisiken rückversicherung|r+v versicherung": {
+    "keep": false,
+    "reason": "Modélisation NatCat en réassurance, pertinente sur le fond, mais allemand B2-C1 exigé.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Allemand exigé",
+    "remote": "partiel",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "chargé(e) d'opération plan fraicheur f/h|ville de paris": {
+    "keep": false,
+    "reason": "Conduite de travaux et maintenance de bâtiments au grade de technicien, malgré le volet fraîcheur.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Catégorie B",
+    "remote": "partiel",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "senior policy advisor (roster – multiple locations)|ctg - committed to good": {
+    "keep": false,
+    "reason": "Vivier en gouvernance et réforme institutionnelle exigeant 10 à 20 ans d'expérience, sans angle climat.",
+    "borderline": false,
+    "score": 0,
+    "alert": "10+ ans exigés",
+    "remote": "inconnu",
+    "read": true,
+    "tries": 1,
+    "v": 12
+  },
+  "european government relations adviser|wellcome trust europe office": {
+    "keep": false,
+    "reason": "Affaires publiques climat-santé à Berlin, 3 jours au bureau, avec réseau et expérience de plaidoyer européen requis.",
+    "borderline": false,
+    "score": 0,
+    "alert": "Berlin",
     "remote": "partiel",
     "read": true,
     "tries": 1,

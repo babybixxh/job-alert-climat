@@ -411,5 +411,53 @@
       "cur": "€"
     },
     "v": 1
+  },
+  "consultant sénior en stratégie et transformation - secteur energie h/f|inetum": {
+    "pay": {
+      "lo": 55.0,
+      "hi": 67.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "programme manager – partnerships, capacity building and knowledge exchange|oecd-ocde": {
+    "pay": {
+      "lo": 70.0,
+      "hi": 85.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "senior consultant|icf": {
+    "pay": {
+      "lo": 55.0,
+      "hi": 70.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "ingénieur en gestion de projet h/f (cdi)|parlym": {
+    "pay": {
+      "lo": 40.0,
+      "hi": 48.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
   }
 }
