@@ -459,5 +459,29 @@
       "cur": "€"
     },
     "v": 1
+  },
+  "cdd 24m : responsable de déploiement stratégie d'investissement responsable f/h|caisse des dépôts": {
+    "pay": {
+      "lo": 52.0,
+      "hi": 62.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "consultant senior décarbonation du numérique (h/f) - davidson paris|davidson paris": {
+    "pay": {
+      "lo": 50.0,
+      "hi": 60.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
   }
 }
