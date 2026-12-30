@@ -483,5 +483,65 @@
       "cur": "€"
     },
     "v": 1
+  },
+  "manager transition environnementale et économique h/f|julhiet sterwen": {
+    "pay": {
+      "lo": 65.0,
+      "hi": 80.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "carbon specialist (f/m/x)|tanso": {
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "technical officer (modelling and planning (nznp) (open to internal and external candidates), port of spain|unjobs (onu/institutions)": {
+    "pay": {
+      "lo": 40.0,
+      "hi": 52.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "$"
+    },
+    "v": 1
+  },
+  "project analyst, tashkent|unjobs (onu/institutions)": {
+    "pay": {
+      "lo": 18.0,
+      "hi": 24.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "$"
+    },
+    "v": 1
+  },
+  "coordination specialist [open to internal and external applicants], home based|unjobs (onu/institutions)": {
+    "pay": {
+      "lo": 80.0,
+      "hi": 100.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "$"
+    },
+    "v": 1
   }
 }
