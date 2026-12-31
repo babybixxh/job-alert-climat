@@ -543,5 +543,89 @@
       "cur": "$"
     },
     "v": 1
+  },
+  "animateur transition écologique (h/f) - commune de menton|fonction publique territoriale": {
+    "pay": {
+      "lo": 24.0,
+      "hi": 29.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "chargé de missions chaleur renouvelable (f/h)|borea": {
+    "pay": {
+      "lo": 40.0,
+      "hi": 48.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "programme officer – carbon markets, policy and market transitions|oecd": {
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "consultant(e) interne transports & mobilités|sncf consulting": {
+    "pay": {
+      "lo": 45.0,
+      "hi": 55.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "senior programme officer – climate adaptation and funds (p)|iom - international organization for migration": {
+    "pay": {
+      "lo": 120.0,
+      "hi": 145.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": true,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "programme officer - carbon markets, policy and market transitions|international energy agency": {
+    "pay": {
+      "lo": 55.0,
+      "hi": 68.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "chargé de mission complexe lagunaire de l'étang de berre et bassins versants|fonction publique territoriale": {
+    "pay": {
+      "lo": 34.0,
+      "hi": 42.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
   }
 }
