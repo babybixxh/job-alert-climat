@@ -627,5 +627,17 @@
       "cur": "€"
     },
     "v": 1
+  },
+  "responsable énergie, décarbonation et performance environnementale – ingénierie industrielle h/f|alenta": {
+    "pay": {
+      "lo": 52.0,
+      "hi": 62.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
   }
 }
