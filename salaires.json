@@ -639,5 +639,77 @@
       "cur": "€"
     },
     "v": 1
+  },
+  "ingénieur environnement|ep2c": {
+    "pay": {
+      "lo": 35.0,
+      "hi": 42.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "chef-fe de projets mobilité partagée (covoiturage, autopartage)|cerema": {
+    "pay": {
+      "lo": 40.0,
+      "hi": 50.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": false,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "28004 - uk pact programme officer (pta), pretoria, south africa|unjobs (onu/institutions)": {
+    "pay": {
+      "lo": 28.0,
+      "hi": 36.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "27959 - climate change portfolio manager, nairobi, kenya|unjobs (onu/institutions)": {
+    "pay": {
+      "lo": 45.0,
+      "hi": 57.0,
+      "unit": "an",
+      "stated": false,
+      "low_conf": true,
+      "net": false,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "energy officer (carbon-free energy)|unops - united nations office for project services": {
+    "pay": {
+      "lo": 0.2,
+      "hi": 0.25,
+      "unit": "jour",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "€"
+    },
+    "v": 1
+  },
+  "roster - green digital transformation consultant|itu - international telecommunication union": {
+    "pay": {
+      "lo": 0.35,
+      "hi": 0.45,
+      "unit": "jour",
+      "stated": false,
+      "low_conf": true,
+      "net": true,
+      "cur": "€"
+    },
+    "v": 1
   }
 }
